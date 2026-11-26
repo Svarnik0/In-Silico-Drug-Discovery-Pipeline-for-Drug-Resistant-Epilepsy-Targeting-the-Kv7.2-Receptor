@@ -76,10 +76,8 @@ Full order, inputs and outputs: **[docs/RUNNING.md](docs/RUNNING.md)**. In short
 |---|---|---|---|---|
 | NOT_TRAINED (7 openers, 40 non-openers) | W | 0.975 | 0.71 | 0.00 |
 | | C | 0.943 | 0.57 | 0.05 |
-| | GF (graph model) | 0.846 | 0.43 | 0.17 |
 | ALL (15 openers, 40 non-openers) | W | 0.988 | 0.87 | 0.00 |
 | | C | 0.973 | 0.80 | 0.05 |
-| | GF | 0.857 | 0.53 | 0.17 |
 
 Reading: the NOT_TRAINED rows are the honest ones; ALL includes training compounds. With 7 openers, the W-C difference (0.03 AUC, about 9 of 280 pairs) is within noise. GF is the weakest and works only as an input to C. The panel is a recognition check, easier than ranking hits against decoys inside a library.
 
