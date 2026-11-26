@@ -22,7 +22,7 @@ In silico ranking of vendor-catalogue compounds as potential **Kv7.2 (KCNQ2) ope
 | Path | Contents |
 |---|---|
 | `scripts/` | all pipeline and experiment scripts (`e<number>_*.py` = declared experiments) |
-| `scripts/run_pipeline.py` | step driver: `python scripts\run_pipeline.py --status` |
+| `run_pipeline.py` | step driver: `python run_pipeline.py --status` |
 | `Post_CRO/` | everything to run after the lab results arrive, with `HOW_TO_RUN_POST_CRO.md` |
 | `reports/` | tables, results, hand-extracted source tables (**irreplaceable inputs**) |
 | `models/` | frozen production models (not in git; see below) |
@@ -59,4 +59,14 @@ Full order, inputs and outputs: **`docs/PIPELINE.md`**. In short:
 Do not rerun steps marked ONE-TIME (frozen splits, locked tests, declared experiments). Log changes in `docs/experiment_log.md`. Keep `Post_CRO/` copies in sync with `scripts/`.
 
 ## Licence and data
-Add a licence of your choice. Vendor data, patents and papers keep their own terms and are not redistributed here.
+
+**Code.** Copyright (c) 2026 <Your Name>. All rights reserved. This repository is private and shared only with the people you invite. No licence is granted to copy, modify or redistribute the code unless a separate agreement says so.
+
+**Third-party data and literature.** The following are not covered by any licence on this repository and are not redistributed here:
+- PubChem HTS data and ChEMBL records, which are public databases used under their own terms (ChEMBL is CC BY-SA 3.0; check the PubChem source's terms).
+- Patents and journal articles. Only compound structures and activity values extracted by hand are stored, as source tables for research, with a reference for each in `docs/literature_registry.md`.
+- Vendor catalogue data, which is used under the vendor's terms and is not stored in the repository.
+
+**Experimental results.** CRO results and the blinding keys are confidential and are not committed.
+
+**Citation.** If you share this work, cite it as: <Your Name>, "Kv7.2 (KCNQ2) opener selection pipeline", 2026, <repo URL>.
