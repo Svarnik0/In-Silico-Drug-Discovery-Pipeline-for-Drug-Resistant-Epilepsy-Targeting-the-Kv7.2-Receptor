@@ -1,0 +1,2 @@
+cid,smiles,bbb_own_p,far_BBB,cyp1a2_p,far_CYP1A2,cyp2c9_p,far_CYP2C9,cyp2c19_p,far_CYP2C19,cyp2d6_p,far_CYP2D6,cyp3a4_p,far_CYP3A4,bbb_rule,bbb_votes,cyp_n_inhib
+Z9397494751,O=C(NCc1ccc(F)cc1Cl)Nc1cccc(NS(=O)(=O)C2CC2)c1,0.977,True,0.898,False,0.913,False,0.882,True,0.599,True,0.905,False,True,2/2,5

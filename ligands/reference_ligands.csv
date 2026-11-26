@@ -1,0 +1,3 @@
+name,site_hypothesis,smiles,source_note
+retigabine,pore (W236-dependent),CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)cc1N,RCSB chemical component FBX (CACTVS canonical SMILES); ChEMBL CHEMBL41355; PubChem 121892; ligand in 7CR2/7CR7
+ztz240,voltage sensor,Fc1ccc(cc1)C(=O)Nc1ccc(Cl)nc1,RCSB chemical component GB9 (CACTVS canonical SMILES); ChEMBL CHEMBL1454208; PubChem 3780776; ligand in 7CR1/7CR4

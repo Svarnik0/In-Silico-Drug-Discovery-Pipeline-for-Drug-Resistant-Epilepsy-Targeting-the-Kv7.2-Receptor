@@ -1,0 +1,51 @@
+{
+  "decoys": {
+    "scenario": "actives vs decoys",
+    "n_actives": 49,
+    "n_negatives": 490,
+    "docking": {
+      "auc": 0.5194710537276135,
+      "auc_ci95": [
+        0.4293684922948771,
+        0.6093997292794668
+      ],
+      "ef1": 0.0,
+      "ef5": 0.4074074074074074,
+      "auc_permutation_p": 0.33966033966033965
+    },
+    "baseline": {
+      "auc": 0.6683673469387755,
+      "auc_ci95": [
+        0.5776780508121616,
+        0.7539624114952101
+      ],
+      "ef1": 5.5,
+      "ef5": 4.481481481481481
+    },
+    "auc_difference_docking_minus_baseline": {
+      "value": -0.14889629321116205,
+      "ci95": [
+        -0.30290347771761766,
+        0.005268638067471909
+      ],
+      "fraction_resamples_le_0": 0.9675
+    },
+    "info_consensus_auc": 0.6465222823823407,
+    "docking_auc_per_fold": {
+      "3": 0.5194710537276135
+    },
+    "baseline_auc_per_fold": {
+      "3": 0.6683673469387755
+    }
+  },
+  "real_negatives": {
+    "scenario": "actives vs real ChEMBL negatives",
+    "n_actives": 49,
+    "n_negatives": 7,
+    "note": "fewer than 10 actives or negatives docked: not evaluated"
+  },
+  "pilot": true,
+  "folds": [
+    3
+  ]
+}

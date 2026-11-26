@@ -1,0 +1,26 @@
+{
+  "site": "vsd_7CR1",
+  "pdb_id": "7CR1",
+  "ligand": "GB9",
+  "ligand_chain": "A",
+  "chains_kept": [
+    "A"
+  ],
+  "center": [
+    88.12,
+    131.25,
+    104.36
+  ],
+  "size": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "ligand_extent_A": [
+    8.7,
+    5.9,
+    6.9
+  ],
+  "n_contact_residues": 12,
+  "note": "coordinates are in the original cryo-EM frame; do not re-center the receptor"
+}

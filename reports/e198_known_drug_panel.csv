@@ -1,0 +1,56 @@
+name,smiles,role,note,formula,mw
+retigabine (ezogabine),CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)cc1N,A,W236 pore site,C16H18FN3O2,303.3
+flupirtine,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)nc1N,A,W236 pore site,C15H17FN4O2,304.3
+azetukalner (XEN1101),Cc1cc(N2CCc3cc(F)ccc3C2)cc(C)c1NC(=O)CC(C)(C)C,A,W236 pore site,C23H29FN2O,368.5
+pynegabine (HN37),C#CCN(Cc1ccc(F)cc1)c1cc(C)c(NC(=O)OC)c(C)c1,A,W236 pore site,C20H21FN2O2,340.4
+ICA-069673,O=C(Nc1cnc(Cl)nc1)c1ccc(F)c(F)c1,A,voltage-sensor domain,C11H6ClF2N3O,269.6
+ICA-27243,O=C(Nc1ccc(Cl)nc1)c1ccc(F)c(F)c1,A,voltage-sensor domain,C12H7ClF2N2O,268.6
+ML213,Cc1cc(C)c(NC(=O)C2CC3CCC2C3)c(C)c1,A,W236 pore site,C17H23NO,257.4
+BMS-204352,COc1ccc(Cl)cc1C1(F)C(=O)Nc2cc(C(F)(F)F)ccc21,A,pore region (also BK opener),C16H10ClF4NO2,359.7
+(S)-1,CC(NC(=O)C=Cc1ccccc1)c1cccc(N2CCOCC2)c1,A,pore region,C21H24N2O2,336.4
+(S)-2,CC(NC(=O)C=Cc1ccc(F)cc1)c1ccc(F)c(N2CCOCC2)c1,A,pore region,C21H22F2N2O2,372.4
+QO-58,O=c1cc(-c2cc(F)c(Cl)nc2Cl)[nH]c2c(-c3ccccc3)c(C(F)(F)F)nn12,A,pore region,C18H8Cl2F4N4O,443.2
+diclofenac,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl,B,"VSD, EC50 about 2.6 uM on Kv7.2/3",C14H11Cl2NO2,296.2
+meclofenamic acid,Cc1ccc(Cl)c(Nc2ccccc2C(=O)O)c1Cl,B,"VSD, EC50 about 25 uM",C14H11Cl2NO2,296.2
+niflumic acid,O=C(O)c1cccnc1Nc1cccc(C(F)(F)F)c1,B,weak opener,C13H9F3N2O2,282.2
+celecoxib,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1,B,weak enhancer,C17H14F3N3O2S,381.4
+linopirdine,O=C1N(c2ccccc2)c2ccccc2C1(Cc1ccncc1)Cc1ccncc1,BLK,Kv7 blocker,C26H21N3O,391.5
+XE991,O=C1c2ccccc2C(Cc2ccncc2)(Cc2ccncc2)c2ccccc21,BLK,Kv7 blocker,C26H20N2O,376.5
+carbamazepine,NC(=O)N1c2ccccc2C=Cc2ccccc21,AED,,C15H12N2O,236.3
+oxcarbazepine,NC(=O)N1c2ccccc2CC(=O)c2ccccc21,AED,,C15H12N2O2,252.3
+phenytoin,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,AED,,C15H12N2O2,252.3
+lamotrigine,Nc1nnc(-c2cccc(Cl)c2Cl)c(N)n1,AED,,C9H7Cl2N5,256.1
+valproic acid,CCCC(CCC)C(=O)O,AED,,C8H16O2,144.2
+levetiracetam,CCC(C(N)=O)N1CCCC1=O,AED,,C8H14N2O2,170.2
+topiramate,CC1(C)OC2COC3(COS(N)(=O)=O)OC(C)(C)OC3C2O1,AED,,C12H21NO8S,339.4
+lacosamide,COCC(NC(C)=O)C(=O)NCc1ccccc1,AED,,C13H18N2O3,250.3
+zonisamide,NS(=O)(=O)Cc1noc2ccccc12,AED,,C8H8N2O3S,212.2
+perampanel,N#Cc1ccccc1-c1cc(-c2ccccn2)cn(-c2ccccc2)c1=O,AED,,C23H15N3O,349.4
+phenobarbital,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,AED,,C12H12N2O3,232.2
+ethosuximide,CCC1(C)CC(=O)NC1=O,AED,,C7H11NO2,141.2
+clobazam,CN1C(=O)CC(=O)N(c2ccccc2)c2cc(Cl)ccc21,AED,,C16H13ClN2O2,300.7
+cenobamate,NC(=O)O[C@H](Cn1ncnn1)c1ccccc1Cl,AED,,C10H10ClN5O2,267.7
+ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1,DRUG,,C13H18O2,206.3
+naproxen,COc1ccc2cc(C(C)C(=O)O)ccc2c1,DRUG,,C14H14O3,230.3
+indomethacin,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1,DRUG,,C19H16ClNO4,357.8
+aspirin,CC(=O)Oc1ccccc1C(=O)O,DRUG,,C9H8O4,180.2
+paracetamol,CC(=O)Nc1ccc(O)cc1,DRUG,,C8H9NO2,151.2
+caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,DRUG,,C8H10N4O2,194.2
+metformin,CN(C)C(=N)NC(=N)N,DRUG,,C4H11N5,129.2
+omeprazole,COc1ccc2[nH]c(S(=O)Cc3ncc(C)c(OC)c3C)nc2c1,DRUG,,C17H19N3O3S,345.4
+diazepam,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,DRUG,,C16H13ClN2O,284.7
+fluoxetine,CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1,DRUG,,C17H18F3NO,309.3
+sertraline,CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21,DRUG,,C17H17Cl2N,306.2
+haloperidol,O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1,DRUG,,C21H23ClFNO2,375.9
+propranolol,CC(C)NCC(O)COc1cccc2ccccc12,DRUG,,C16H21NO2,259.3
+amlodipine,CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl,DRUG,,C20H25ClN2O5,408.9
+losartan,CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,DRUG,,C22H23ClN6O,422.9
+sildenafil,CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12,DRUG,,C22H30N6O4S,474.6
+furosemide,NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl,DRUG,,C12H11ClN2O5S,330.7
+warfarin,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,DRUG,,C19H16O4,308.3
+tamoxifen,CC/C(=C(/c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,DRUG,,C26H29NO,371.5
+ciprofloxacin,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,DRUG,,C17H18FN3O3,331.3
+lidocaine,CCN(CC)CC(=O)Nc1c(C)cccc1C,DRUG,,C14H22N2O,234.3
+loratadine,CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1,DRUG,,C22H23ClN2O2,382.9
+ondansetron,Cc1nccn1CC1CCc2c(c3ccccc3n2C)C1=O,DRUG,,C18H19N3O,293.4
+tolbutamide,CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1,DRUG,,C12H18N2O3S,270.4

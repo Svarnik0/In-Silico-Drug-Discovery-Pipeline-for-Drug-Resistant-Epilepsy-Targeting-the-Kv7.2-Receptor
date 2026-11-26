@@ -1,0 +1,52 @@
+MODEL G: EXPERIMENTAL SHORTLIST AND LEARNING PLAN
+=================================================================
+
+Starting shortlist: 53 compounds
+Selected known opener candidates: 12
+Selected synthetic decoy controls: 3
+Total selected: 15
+
+SIMILARITY ANALYSIS
+Morgan radius: 2
+Fingerprint size: 2048
+Butina Tanimoto threshold: 0.65
+Preferred maximum active-panel Tanimoto: 0.65
+
+ACTIVE SELECTION METHOD
+1. Select the highest-ranked active from each Morgan similarity cluster.
+2. Fill remaining positions using maximum-minimum Tanimoto diversity.
+3. Prefer candidates with maximum similarity <= 0.65 to all selected actives.
+4. Relax the similarity threshold progressively only when necessary to reach the requested panel size.
+5. Prefer new Murcko scaffolds whenever available.
+
+FINAL PANEL DIVERSITY
+Active Morgan clusters represented: 9
+Active unique Murcko scaffolds: 10
+Total unique Murcko scaffolds: 13
+Maximum pairwise Tanimoto: 0.645
+Mean pairwise Tanimoto: 0.204
+Maximum active-only pairwise Tanimoto: 0.645
+Mean active-only pairwise Tanimoto: 0.258
+Pairs above 0.65: 0
+Pairs above 0.75: 0
+
+IMPORTANT INTERPRETATION
+The active candidates have prior benchmark opener labels. The decoys are synthetic controls and must not be described as experimentally confirmed inactive compounds.
+
+SUGGESTED EXPERIMENTAL PLAN
+1. Verify compound identity, purity, solubility and assay compatibility before testing.
+2. Measure KCNQ2 activity using a consistent assay and appropriate positive and negative controls.
+3. Where feasible, obtain concentration-response curves rather than relying on a single concentration.
+4. Record assay conditions, replicate measurements, uncertainty and functional direction.
+5. Distinguish KCNQ2-specific results from mixed KCNQ2/KCNQ3 or other Kv7 assay results.
+
+HOW RESULTS CAN IMPROVE MODEL G2
+- Add verified experimental measurements to the training dataset with clear provenance.
+- Examine false positives and false negatives to identify missing chemical or structural features.
+- Test whether activity differences among close analogues reveal substituent-level effects.
+- Compare the existing five-feature Model G baseline against carefully justified new features.
+- Preserve folds 0-2 as locked validation data until model-development decisions are complete.
+- Evaluate Model G2 on genuinely independent compounds or scaffolds before claiming improvement.
+
+LIMITATIONS
+This selection does not establish that the chosen compounds will be active. Similarity and diversity selection do not prove mechanistic relevance. The selected compounds should be treated as a proposed experimental panel, not a validated hit list.

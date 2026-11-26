@@ -1,0 +1,8 @@
+validation_status,recomputed_geometry_class,n_interactions
+geometry_recomputed,intermediate_orientation,3654
+ligand_ring_failed,,3009
+geometry_recomputed,parallel_displaced_plausible,2546
+geometry_recomputed,edge_to_face_candidate,2052
+geometry_recomputed,parallel_but_large_lateral_offset,2005
+geometry_recomputed,edge_or_t_but_plane_separation_large,989
+geometry_recomputed,parallel_but_large_plane_separation,4

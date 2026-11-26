@@ -1,0 +1,32 @@
+[
+  {
+    "ligand": "FBX",
+    "chain": "A",
+    "resnum": 801,
+    "n_heavy_atoms": 22,
+    "centroid_xyz": [
+      118.933,
+      135.938,
+      102.717
+    ],
+    "extent_A": [
+      7.247,
+      9.03,
+      8.45
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "A:TRP236",
+      "A:PHE240",
+      "A:LEU243",
+      "A:PHE305",
+      "A:PRO308",
+      "A:LEU312",
+      "B:LEU299",
+      "B:ILE300",
+      "B:SER303",
+      "B:PHE304",
+      "D:PHE104"
+    ]
+  }
+]

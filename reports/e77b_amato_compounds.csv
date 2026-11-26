@@ -1,0 +1,52 @@
+source,compound,label,value_printed,structure_source,smiles,formula,inchikey
+AMATO2011_T1,5,A,EC50 4.8 uM,"R-group table (6-F-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(F)nc1)c1ccc(F)c(F)c1,C12H7F3N2O,BZJXEYDCMWJKHJ-UHFFFAOYSA-N
+AMATO2011_T1,6,A,EC50 6.8 uM,"R-group table (6-CH3-pyridyl, 3,4-F2-benzoyl)",Cc1ccc(NC(=O)c2ccc(F)c(F)c2)cn1,C13H10F2N2O,FZUWJYYLDIKCHR-UHFFFAOYSA-N
+AMATO2011_T1,7,I,EC50 >10 uM,"R-group table (6-SCH3-pyridyl, 3,4-F2-benzoyl)",CSc1ccc(NC(=O)c2ccc(F)c(F)c2)cn1,C13H10F2N2OS,UGZJFNGYWIRKKT-UHFFFAOYSA-N
+AMATO2011_T1,8,I,EC50 >10 uM,"R-group table (6-CF3-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(C(F)(F)F)nc1)c1ccc(F)c(F)c1,C13H7F5N2O,HVSVOOJNAOXHRN-UHFFFAOYSA-N
+AMATO2011_T1,9,A,EC50 10.0 uM,"R-group table (6-CN-pyridyl, 3,4-F2-benzoyl)",N#Cc1ccc(NC(=O)c2ccc(F)c(F)c2)cn1,C13H7F2N3O,AOGBCHVRZBXENL-UHFFFAOYSA-N
+AMATO2011_T1,10,I,EC50 >10 uM,"R-group table (6-OH-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(O)nc1)c1ccc(F)c(F)c1,C12H8F2N2O2,JCEVNTBJIWCFIH-UHFFFAOYSA-N
+AMATO2011_T1,11,I,EC50 >10 uM,"R-group table (6-OCH3-pyridyl, 3,4-F2-benzoyl)",COc1ccc(NC(=O)c2ccc(F)c(F)c2)cn1,C13H10F2N2O2,BTTJLDMTEOGSMR-UHFFFAOYSA-N
+AMATO2011_T1,12,A,EC50 0.38 uM,"R-group table (6-Cl-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(Cl)nc1)c1ccc(F)c(F)c1,C12H7ClF2N2O,GDGUOCFTHNGPBK-UHFFFAOYSA-N
+AMATO2011_T1,13,A,EC50 2.7 uM,"R-group table (6-NHcPr-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(NC2CC2)nc1)c1ccc(F)c(F)c1,C15H13F2N3O,UPNSUDVNCSCKTP-UHFFFAOYSA-N
+AMATO2011_T1,14,A,EC50 0.48 uM,"R-group table (6-pyrrolidine-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(N2CCCC2)nc1)c1ccc(F)c(F)c1,C16H15F2N3O,GRTFUCOLNJQNAR-UHFFFAOYSA-N
+AMATO2011_T1,15,A,EC50 7.8 uM,"R-group table (6-morpholine-pyridyl, 3,4-F2-benzoyl)",O=C(Nc1ccc(N2CCOCC2)nc1)c1ccc(F)c(F)c1,C16H15F2N3O2,YCRUBKUUSPPKNO-UHFFFAOYSA-N
+AMATO2011_T2,16,A,EC50 0.38 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=Cl)",O=C(Nc1ccc(Cl)nc1)c1ccc(Cl)cc1,C12H8Cl2N2O,FOYOGIUAMYSVIT-UHFFFAOYSA-N
+AMATO2011_T2,17,A,EC50 1.6 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=H)",O=C(Nc1ccc(Cl)nc1)c1ccccc1,C12H9ClN2O,WZGWPMLQVNDIDS-UHFFFAOYSA-N
+AMATO2011_T2,18,I,EC50 >10 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=F 3=H 4=H)",O=C(Nc1ccc(Cl)nc1)c1ccccc1F,C12H8ClFN2O,WIAYVUGNHVKLTI-UHFFFAOYSA-N
+AMATO2011_T2,19,A,EC50 1.1 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=H)",O=C(Nc1ccc(Cl)nc1)c1cccc(F)c1,C12H8ClFN2O,VHMVXIMHOOHPJS-UHFFFAOYSA-N
+AMATO2011_T2,20,A,EC50 0.98 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=F)",O=C(Nc1ccc(Cl)nc1)c1ccc(F)cc1,C12H8ClFN2O,URPKVELJRWKNQS-UHFFFAOYSA-N
+AMATO2011_T2,21,A,EC50 0.39 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=CF3 4=H)",O=C(Nc1ccc(Cl)nc1)c1cccc(C(F)(F)F)c1,C13H8ClF3N2O,OHCGBIHRHBBCSP-UHFFFAOYSA-N
+AMATO2011_T2,22,A,EC50 0.32 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=CF3)",O=C(Nc1ccc(Cl)nc1)c1ccc(C(F)(F)F)cc1,C13H8ClF3N2O,CIJXLFIHAWRBFW-UHFFFAOYSA-N
+AMATO2011_T2,23,A,EC50 0.26 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=Ph)",O=C(Nc1ccc(Cl)nc1)c1ccc(-c2ccccc2)cc1,C18H13ClN2O,YOHQCNOYSLYXEJ-UHFFFAOYSA-N
+AMATO2011_T2,24,A,EC50 5.5 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=OCH3 4=H)",COc1cccc(C(=O)Nc2ccc(Cl)nc2)c1,C13H11ClN2O2,ZYRIVHRTTUIAJY-UHFFFAOYSA-N
+AMATO2011_T2,25,A,EC50 0.69 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=CH3 4=CH3)",Cc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1C,C14H13ClN2O,JHAYPBLKIFNXAV-UHFFFAOYSA-N
+AMATO2011_T2,26,A,EC50 0.67 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=Cl 4=Cl)",O=C(Nc1ccc(Cl)nc1)c1ccc(Cl)c(Cl)c1,C12H7Cl3N2O,GTWNJFURQAZUTH-UHFFFAOYSA-N
+AMATO2011_T2,27,A,EC50 0.27 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=Cl 4=H)",O=C(Nc1ccc(Cl)nc1)c1cccc(Cl)c1,C12H8Cl2N2O,RBVJTGOILWNECX-UHFFFAOYSA-N
+AMATO2011_T2,28,A,EC50 0.08 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=Cl)",O=C(Nc1ccc(Cl)nc1)c1ccc(Cl)c(F)c1,C12H7Cl2FN2O,JAJJZWDCPLWIET-UHFFFAOYSA-N
+AMATO2011_T2,29,A,EC50 0.42 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=CF3 4=F)",O=C(Nc1ccc(Cl)nc1)c1ccc(F)c(C(F)(F)F)c1,C13H7ClF4N2O,SFGNEAJHMLRNLP-UHFFFAOYSA-N
+AMATO2011_T2,30,I,EC50 >10 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=SO2NH2)",NS(=O)(=O)c1ccc(C(=O)Nc2ccc(Cl)nc2)cc1,C12H10ClN3O3S,YNCIGFJMXBJBAI-UHFFFAOYSA-N
+AMATO2011_T2,31,A,EC50 0.37 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=CF3)",O=C(Nc1ccc(Cl)nc1)c1ccc(C(F)(F)F)c(F)c1,C13H7ClF4N2O,XXQQNUNEGMOWCU-UHFFFAOYSA-N
+AMATO2011_T2,32,A,EC50 0.19 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=Cl 4=F)",O=C(Nc1ccc(Cl)nc1)c1ccc(F)c(Cl)c1,C12H7Cl2FN2O,CKJLMDNPUIQPTG-UHFFFAOYSA-N
+AMATO2011_T2,33,A,EC50 0.28 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=CH3)",Cc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C13H10ClFN2O,BNMZYBREPGXDSW-UHFFFAOYSA-N
+AMATO2011_T2,34,I,EC50 >10 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=CN 4=H)",N#Cc1cccc(C(=O)Nc2ccc(Cl)nc2)c1,C13H8ClN3O,KJPBOPQAFKVBLI-UHFFFAOYSA-N
+AMATO2011_T2,35,I,EC50 >10 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=F 3=F 4=H)",O=C(Nc1ccc(Cl)nc1)c1cccc(F)c1F,C12H7ClF2N2O,LOZNGPSGGABWPP-UHFFFAOYSA-N
+AMATO2011_T2,36,A,EC50 0.01 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=H 4=OPh)",O=C(Nc1ccc(Cl)nc1)c1ccc(Oc2ccccc2)cc1,C18H13ClN2O2,ABZXFZPQJKGLTG-UHFFFAOYSA-N
+AMATO2011_T2,37,A,EC50 1.1 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=CN)",N#Cc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C13H7ClFN3O,LPHSVGPLIZRCPP-UHFFFAOYSA-N
+AMATO2011_T2,38,A,EC50 3.2 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=OCH3)",COc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C13H10ClFN2O2,YRYLWMYMVGXKBN-UHFFFAOYSA-N
+AMATO2011_T2,39,A,EC50 0.57 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=OEt)",CCOc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C14H12ClFN2O2,QBGNVEVBMGHUIV-UHFFFAOYSA-N
+AMATO2011_T2,40,A,EC50 0.17 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=OiPr)",CC(C)Oc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C15H14ClFN2O2,NEOMABZYCJUNCC-UHFFFAOYSA-N
+AMATO2011_T2,41,A,EC50 0.03 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=OPh)",O=C(Nc1ccc(Cl)nc1)c1ccc(Oc2ccccc2)c(F)c1,C18H12ClFN2O2,HOQZTZKRHWEMOY-UHFFFAOYSA-N
+AMATO2011_T2,42,A,EC50 0.08 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=S4F)",O=C(Nc1ccc(Cl)nc1)c1ccc(Sc2ccc(F)cc2)c(F)c1,C18H11ClF2N2OS,RGODQEBGKZESJG-UHFFFAOYSA-N
+AMATO2011_T2,43,A,EC50 0.07 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=SO24F)",O=C(Nc1ccc(Cl)nc1)c1ccc(S(=O)(=O)c2ccc(F)cc2)c(F)c1,C18H11ClF2N2O3S,CBMJPJNHXKDIOW-UHFFFAOYSA-N
+AMATO2011_T2,44,A,EC50 1.6 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=CH2S4F)",O=C(Nc1ccc(Cl)nc1)c1ccc(SCc2ccc(F)cc2)c(F)c1,C19H13ClF2N2OS,GPXBJAWFLRTBCC-UHFFFAOYSA-N
+AMATO2011_T2,45,A,EC50 0.16 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=CH2SO24F)",O=C(Nc1ccc(Cl)nc1)c1ccc(S(=O)(=O)Cc2ccc(F)cc2)c(F)c1,C19H13ClF2N2O3S,QQIXWILJAULXGO-UHFFFAOYSA-N
+AMATO2011_T2,46,A,EC50 0.11 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=SiPr)",CC(C)Sc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C15H14ClFN2OS,HEHMLFODZYNREB-UHFFFAOYSA-N
+AMATO2011_T2,47,A,EC50 0.14 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=SiBu)",CC(C)CSc1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C16H16ClFN2OS,NUEYNUCOVOZUMM-UHFFFAOYSA-N
+AMATO2011_T2,48,A,EC50 0.26 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=SO2iBu)",CC(C)CS(=O)(=O)c1ccc(C(=O)Nc2ccc(Cl)nc2)cc1F,C16H16ClFN2O3S,NLUMGDHJPHUFOP-UHFFFAOYSA-N
+AMATO2011_T2,49,A,EC50 0.18 uM,"R-group table (6-Cl-pyridyl, benzoyl 2=H 3=F 4=NHPE)",O=C(Nc1ccc(Cl)nc1)c1ccc(NCCc2ccccc2)c(F)c1,C20H17ClFN3O,UCTKGDBXYMNFMF-UHFFFAOYSA-N
+AMATO2011_T3,50,A,EC50 7.2 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=F 4=H)",O=C(Nc1cnc(Cl)nc1)c1cccc(F)c1,C11H7ClFN3O,PVBHPXFLJOWZKI-UHFFFAOYSA-N
+AMATO2011_T3,51,A,EC50 0.69 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=F 4=F)",O=C(Nc1cnc(Cl)nc1)c1ccc(F)c(F)c1,C11H6ClF2N3O,IIBSHMFXVWTQSJ-UHFFFAOYSA-N
+AMATO2011_T3,52,A,EC50 1.1 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=Cl 4=H)",O=C(Nc1cnc(Cl)nc1)c1cccc(Cl)c1,C11H7Cl2N3O,JBAZNRUHVZSKCH-UHFFFAOYSA-N
+AMATO2011_T3,53,A,EC50 4.3 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=CF3 4=H)",O=C(Nc1cnc(Cl)nc1)c1cccc(C(F)(F)F)c1,C12H7ClF3N3O,VDYCLHFQPCILDP-UHFFFAOYSA-N
+AMATO2011_T3,54,A,EC50 0.41 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=F 4=Cl)",O=C(Nc1cnc(Cl)nc1)c1ccc(Cl)c(F)c1,C11H6Cl2FN3O,GDLJBJHIRTYQIG-UHFFFAOYSA-N
+AMATO2011_T3,55,A,EC50 0.6 uM,"R-group table (2-Cl-pyrimidin-5-yl, benzoyl 3=F 4=CH3)",Cc1ccc(C(=O)Nc2cnc(Cl)nc2)cc1F,C12H9ClFN3O,QDPHEMQSIMZQRG-UHFFFAOYSA-N

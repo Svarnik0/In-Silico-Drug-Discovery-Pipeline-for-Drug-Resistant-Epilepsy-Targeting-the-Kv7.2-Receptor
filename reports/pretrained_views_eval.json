@@ -1,0 +1,41 @@
+{
+  "icagen": {
+    "EN_G0": 0.5162285353535353,
+    "EN_GF": 0.8442973484848485,
+    "CTRL2": 0.7279595959595959,
+    "C2": 0.7000801767676768,
+    "G0": 0.37116982323232317,
+    "GF": 0.8582121212121212,
+    "B0": 0.5130353535353536,
+    "b0_plain": 0.558,
+    "EN_G0-C2": -0.1838516414141414,
+    "EN_G0-CTRL2": -0.2117310606060606,
+    "EN_G0-C2_lb": -0.3451363636363637,
+    "EN_G0-CTRL2_lb": -0.41703617424242423,
+    "EN_GF-C2": 0.14421717171717172,
+    "EN_GF-CTRL2": 0.11633775252525252,
+    "EN_GF-C2_lb": 0.0204050925925926,
+    "EN_GF-CTRL2_lb": 0.00852525252525251,
+    "CTRL2-C2": 0.02787941919191919
+  },
+  "gate_c": {
+    "G0": true,
+    "GF": true
+  },
+  "candidates": [
+    "G0",
+    "GF"
+  ],
+  "passed_abc": [
+    "GF"
+  ],
+  "angelini_GF": {
+    "vs_C2": 0.1661718961486403,
+    "vs_CTRL2": 0.2723121693121693,
+    "n": 144
+  },
+  "verdicts": {
+    "G0": "REJECTED: plain C2 stays (gates a-c not all passed; Angelini NOT used)",
+    "GF": "ACCEPTED as a computational result (all gates a-d passed); Angelini chemistry only; nothing adopted automatically"
+  }
+}

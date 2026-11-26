@@ -1,0 +1,17 @@
+compound_id,kind,vina_score,n_poses,seconds,status
+E57D0167,decoy,-9.529,9,38.6,ok
+E57D0109,decoy,-8.128,9,40.5,ok
+E57D0052,decoy,-7.964,9,42.3,ok
+E57D0010,decoy,-8.332,9,61.5,ok
+E57P031,active,-9.063,9,66.1,ok
+E57D0218,decoy,-6.392,9,29.3,ok
+E57D0082,decoy,-8.249,9,95.1,ok
+E57D0039,decoy,-8.718,9,97.6,ok
+E57D0192,decoy,-7.529,9,59.0,ok
+E57D0079,decoy,-8.323,9,60.7,ok
+E57P034,active,-9.175,9,58.6,ok
+E57D0285,decoy,-5.898,9,25.0,ok
+E57P066,active,-9.011,9,68.4,ok
+E57D0232,decoy,-5.815,9,134.7,ok
+E57D0248,decoy,-8.275,9,59.1,ok
+E57P062,active,-8.532,9,86.8,ok

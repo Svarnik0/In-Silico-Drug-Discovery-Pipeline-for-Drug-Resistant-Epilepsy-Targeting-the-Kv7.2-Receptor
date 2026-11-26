@@ -1,0 +1,63 @@
+MODEL G COVERAGE AND DECOY MAPPING AUDIT
+============================================================
+
+SOURCE DATA
+Benchmark rows, folds 3/4: 183
+Decoy rows, folds 3/4: 970
+Combined source rows: 1153
+
+MODEL G COVERAGE
+Prediction rows, folds 3/4: 1059
+Matched source rows: 1059
+Missing source rows: 94
+
+MISSING BY FOLD AND KIND
+fold  kind  
+3     active     7
+      decoy      6
+4     active    79
+      decoy      2
+
+IDENTIFIER AUDIT
+    dataset  rows  missing_ids  blank_ids  unique_nonmissing_ids  duplicate_nonmissing_rows
+  benchmark   183            0          0                    183                          0
+     decoys   970            0          0                    970                          0
+predictions  1059            0          0                   1059                          0
+
+DECOY ID AUDIT
+Decoy rows with missing IDs: 0
+
+DECOY PARENT MAPPING
+parent_exists_in_benchmark
+True    970
+
+DECOY PARENT FOLD MATCH
+fold_matches_parent
+True    970
+
+ACTIVE SCAFFOLD OVERLAP
+Fold 3 scaffolds: 30
+Fold 4 scaffolds: 62
+Shared scaffolds: 0
+
+PREDICTION DUPLICATES
+Rows with duplicated IDs: 0
+
+FAIR COMPARISON DATASET
+Matched rows: 1059
+fold  kind  
+3     active     49
+      decoy     484
+4     active     48
+      decoy     478
+
+OUTPUT FILES
+model_G_coverage_identifier_audit.csv
+model_G_coverage_missing_compounds.csv
+model_G_coverage_missing_actives.csv
+model_G_coverage_matched_source_compounds.csv
+model_G_coverage_decoy_parent_audit.csv
+model_G_coverage_decoy_parent_fold_audit.csv
+model_G_coverage_decoy_scaffold_counts.csv
+model_G_coverage_prediction_duplicates.csv
+model_G_coverage_fair_comparison_dataset.csv

@@ -1,0 +1,10 @@
+source,compound,label,value_printed,structure_source,smiles,formula,inchikey
+BMS_US7144881,ex9,A,EC50 0.022 uM thallium flux (Table 2),name printed in patent -> hand-written SMILES; formula checked,O=C(NC(CO)c1ccc2ccccc2c1)C1CC1c1ccccc1Cl,C22H20ClNO2,RAIUNSOEZUAUDL-UHFFFAOYSA-N
+BMS_US7144881,ex11,A,EC50 1.44 uM thallium flux (Table 2),name printed in patent -> hand-written SMILES; formula checked,O=C(NC(CO)c1ccc2ccccc2c1)C1CC1c1ccccc1F,C22H20FNO2,UKPOJKNRFLMHCP-UHFFFAOYSA-N
+BMS_US7144881,ex13,A,EC50 0.012 uM thallium flux; 0.597 uM patch -40 mV (Tables 1-2),name printed in patent -> hand-written SMILES; formula checked,O=C(NC(CO)c1ccc2ccccc2c1)C1CC1c1ccc(F)cc1,C22H20FNO2,AUKZWDYIXBXUJW-UHFFFAOYSA-N
+BMS_US7144881,ex14,A,EC50 0.001 uM thallium flux (Table 2),name printed in patent -> hand-written SMILES; formula checked,O=C(NC(CO)c1ccc2ccccc2c1)C1CC1c1cc(F)ccc1F,C22H19F2NO2,YYOQDTYHOQYDOQ-UHFFFAOYSA-N
+BMS_US7144881,ex15,A,EC50 0.001 uM thallium flux (Table 2),name printed in patent -> hand-written SMILES; formula checked,O=C(NC(CO)c1ccc2ccccc2c1)C1CC1c1ccccc1,C22H21NO2,ZSCFETLRKPSUJK-UHFFFAOYSA-N
+BMS_US7144881,ex32,A,EC50 0.001 uM thallium flux (Table 2); (S) stereo not encoded,name printed in patent -> hand-written SMILES; formula checked,CC(NC(=O)C1CC1c1ccccc1)c1cccc(-c2cccnc2)c1,C23H22N2O,LDIHSWOOWLBCDJ-UHFFFAOYSA-N
+BMS_US7144881,ex34,A,EC50 2.21 uM thallium flux (Table 2); (S) stereo not encoded,name printed in patent -> hand-written SMILES; formula checked,CC(NC(=O)C1CC1c1cccc(F)c1)c1cccc(-c2ccc(Cl)nc2)c1,C23H20ClFN2O,NTWJPYQZBONYGS-UHFFFAOYSA-N
+NEUROSEARCH_US20090291973,B16,A,60 % activation vs control at 3 uM (Kv7.2+3 patch),name printed in patent -> hand-written SMILES; formula checked,CC(C)c1nc2ccccc2c(=O)n1NC(=O)C(C)c1cccc(F)c1,C20H20FN3O2,VDFDVUDOCJHWBF-UHFFFAOYSA-N
+NEUROSEARCH_US20090291973,B20,A,87 % activation vs control at 3 uM (Kv7.2+3 patch),name printed in patent -> hand-written SMILES; formula checked,COc1ccc(C(C)C(=O)Nn2c(C(C)C)nc3cc(C(F)(F)F)ccc3c2=O)cc1,C22H22F3N3O3,WROKVAVWVKCBMB-UHFFFAOYSA-N

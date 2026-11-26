@@ -1,0 +1,9 @@
+assay_chembl_id,records,assay_type,standard_type,standard_units,target_pref_name_download,target_type_download,assay_description
+CHEMBL1070909,30,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of KCNQ2/KCNQ3 expressed in CHO cells by isotopic efflux assay
+CHEMBL1693395,19,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of KCNQ2/Q3 expressed in CHO cells by atomic absorption Rb'+ efflux assay
+CHEMBL3624288,34,B,EC50 || max activation,nM || %,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of human Kv7.2/7.3 expressed in CHOK1 cells
+CHEMBL4354740,24,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Agonist activity at human KCNQ2/3 expressed in HEK293 cells by FLIPR based thallium influx assay
+CHEMBL6093970,25,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Agonist activity at human KCNQ2/3 transfected in human HEK293 cells incubated for 30 mins by fluorimetric assay
+CHEMBL4260479,15,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of human Kv7.2/7.3 by patch clamp method
+CHEMBL4036811,3,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of KCNQ2/3 (unknown origin)
+CHEMBL6094020,1,B,EC50,nM,"Voltage-gated potassium channel, KQT; KCNQ2(Kv7.2)/KCNQ3(Kv7.3)",PROTEIN COMPLEX,Activation of KV7.2/3 channel transfected in human HEK293 cells incubated for 30 mins by fluorimetric assay

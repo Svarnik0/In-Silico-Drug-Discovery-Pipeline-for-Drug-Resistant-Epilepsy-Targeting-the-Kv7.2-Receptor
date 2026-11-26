@@ -1,0 +1,16 @@
+model,number_of_pharmacophores,pharmacophores,features
+G_plus_S303,1,S303,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb
+G_plus_L299,1,L299,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;l299_hb
+G_plus_W236,1,W236,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;w236_hb
+G_plus_F305,1,F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;f305_hb
+G_plus_S303_L299,2,S303+L299,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;l299_hb
+G_plus_S303_W236,2,S303+W236,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;w236_hb
+G_plus_S303_F305,2,S303+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;f305_hb
+G_plus_L299_W236,2,L299+W236,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;l299_hb;w236_hb
+G_plus_L299_F305,2,L299+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;l299_hb;f305_hb
+G_plus_W236_F305,2,W236+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;w236_hb;f305_hb
+G_plus_S303_L299_W236,3,S303+L299+W236,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;l299_hb;w236_hb
+G_plus_S303_L299_F305,3,S303+L299+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;l299_hb;f305_hb
+G_plus_S303_W236_F305,3,S303+W236+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;w236_hb;f305_hb
+G_plus_L299_W236_F305,3,L299+W236+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;l299_hb;w236_hb;f305_hb
+G_plus_S303_L299_W236_F305,4,S303+L299+W236+F305,similarity;vina_score;pore_favorable;vsd_favorable;ser303_feature;multipose_fraction;s303_hb;l299_hb;w236_hb;f305_hb

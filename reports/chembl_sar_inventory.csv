@@ -1,0 +1,27 @@
+document,n_positive,n_weak,n_negative,positive_clusters_0.5,candidate,year,journal,title,doi,positives_already_in_benchmark
+CHEMBL2163245,16,2,6,2,True,2012,J Med Chem,Discovery of a series of 2-phenyl-N-(2-(pyrrolidin-1-yl)phenyl)acetamides as novel molecular switches that mod,10.1021/jm300700v,16
+CHEMBL4351029,22,0,2,6,False,2019,Bioorg Med Chem Lett,Design and evaluation of pyrazolopyrimidines as KCNQ channel modulators.,10.1016/j.bmcl.2019.08.007,22
+CHEMBL5729159,15,1,1,3,False,2022,,P-phenylenediamine derivative as potassium channel regulator and preparation method and medical application th,,15
+CHEMBL4033760,2,0,1,2,False,2017,ACS Med Chem Lett,Discovery of a Series of Indazole TRPA1 Antagonists.,10.1021/acsmedchemlett.7b00140,2
+CHEMBL2069205,0,0,1,0,False,2012,Bioorg Med Chem Lett,"Identification of (R)-N-(4-(4-methoxyphenyl)thiazol-2-yl)-1-tosylpiperidine-2-carboxamide, ML277, as a novel, ",10.1016/j.bmcl.2012.07.060,0
+CHEMBL5120743,0,0,1,0,False,2021,RSC Med Chem,"Discovery, synthesis and biological characterization of a series of <i>N</i>-(1-(1,1-dioxidotetrahydrothiophen",10.1039/D1MD00129A,0
+CHEMBL2046284,43,0,0,4,False,2011,ACS Med Chem Lett,N-Pyridyl and Pyrimidine Benzamides as KCNQ2/Q3 Potassium Channel Openers for the Treatment of Epilepsy.,10.1021/ml200053x,43
+CHEMBL6109149,31,0,0,2,False,2025,J Med Chem,Lead Optimization of Positive Allosteric K&lt;sub&gt;V&lt;/sub&gt;7.2/3 Channel Modulators toward Improved Bal,10.1021/acs.jmedchem.4c03112,31
+CHEMBL1157731,28,0,0,2,False,2010,J Med Chem,Novel KCNQ2/Q3 agonists as potential therapeutics for epilepsy and neuropathic pain.,10.1021/jm901497b,28
+CHEMBL1687897,18,1,0,5,False,2011,Eur J Med Chem,"Design, synthesis and biological activity of pyrazolo[1,5-a]pyrimidin-7(4H)-ones as novel Kv7/KCNQ potassium c",10.1016/j.ejmech.2011.01.010,18
+CHEMBL3621090,17,0,0,2,False,2015,Bioorg Med Chem Lett,Discovery of a novel Kv7 channel opener as a treatment for epilepsy.,10.1016/j.bmcl.2015.04.074,17
+CHEMBL4257569,15,0,0,7,False,2018,Bioorg Med Chem Lett,Novel KV7 ion channel openers for the treatment of epilepsy and implications for detrusor tissue contraction.,10.1016/j.bmcl.2018.09.036,15
+CHEMBL4229491,13,0,0,3,False,2018,Bioorg Med Chem Lett,"Design, synthesis and evaluation of novel N-phenylbutanamide derivatives as KCNQ openers for the treatment of ",10.1016/j.bmcl.2018.05.019,13
+CHEMBL5113435,8,0,0,5,False,2022,Bioorg Med Chem Lett,Development of an automated screen for Kv7.2 potassium channels and discovery of a new agonist chemotype.,10.1016/j.bmcl.2022.128841,8
+CHEMBL6092178,7,8,0,3,False,2024,Eur J Med Chem,Discovery of a novel K<sub>V</sub>7.2/7.3 channels agonist for the treatment of neuropathic pain.,10.1016/j.ejmech.2024.116953,7
+CHEMBL4118146,5,0,0,3,False,2018,Bioorg Med Chem Lett,"Design, synthesis and evaluation of substituted piperidine based KCNQ openers as novel antiepileptic agents.",10.1016/j.bmcl.2018.04.040,5
+CHEMBL5380849,4,0,0,3,False,2023,J Med Chem,"Advances in Epilepsy: Mechanisms, Clinical Trials, and Drug Therapies.",10.1021/acs.jmedchem.2c01975,4
+CHEMBL2146429,3,0,0,2,False,2012,ACS Med Chem Lett,Potassium channel modulators as possible treatment for pain: patent highlight.,10.1021/ml300154z,3
+CHEMBL4402547,3,0,0,2,False,2020,J Med Chem,Synthesis and Pharmacological Characterization of Conformationally Restricted Retigabine Analogues as Novel Ne,10.1021/acs.jmedchem.9b00796,3
+CHEMBL5126610,3,1,0,2,False,2022,J Med Chem,"Beyond Retigabine: Design, Synthesis, and Pharmacological Characterization of a Potent and Chemically Stable N",10.1021/acs.jmedchem.2c00911,3
+CHEMBL1145064,2,0,0,1,False,2003,J Med Chem,Fluorine substitution can block CYP3A4 metabolism-dependent inhibition: identification of (S)-N-[1-(4-fluoro-3,10.1021/jm034111v,0
+CHEMBL4433246,2,0,0,1,False,2019,ACS Med Chem Lett,Synthesis and Optimization of K<sub>v</sub>7 (KCNQ) Potassium Channel Agonists: The Role of Fluorines in Poten,10.1021/acsmedchemlett.9b00097,2
+CHEMBL1141459,1,0,0,1,False,2007,J Med Chem,Kv7 (KCNQ) channel modulators and neuropathic pain.,10.1021/jm060989l,1
+CHEMBL1145847,1,0,0,1,False,2003,J Med Chem,(S)-N-[1-(3-morpholin-4-ylphenyl)ethyl]- 3-phenylacrylamide: an orally bioavailable KCNQ2 opener with signific,10.1021/jm034073f,0
+CHEMBL2321869,1,0,0,1,False,2013,J Med Chem,Ion channels as therapeutic targets: a drug discovery perspective.,10.1021/jm3011433,1
+CHEMBL5120947,1,0,0,1,False,2022,J Med Chem,General Pharmacological Activation Mechanism of K<sup>+</sup> Channels Bypassing Channel Gates.,10.1021/acs.jmedchem.1c02115,1

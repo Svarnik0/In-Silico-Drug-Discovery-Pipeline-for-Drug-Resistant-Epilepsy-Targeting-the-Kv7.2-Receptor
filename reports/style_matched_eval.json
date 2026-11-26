@@ -1,0 +1,227 @@
+{
+  "icagen/MLSMR": {
+    "n": 80,
+    "series": 8,
+    "k": 50,
+    "b0_plain": 0.558,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.7000801767676768,
+    "ci": [
+      0.5934135101010101,
+      0.7964412878787878
+    ],
+    "b0": 0.5130353535353536,
+    "nn": 0.1402667297979798,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "icagen/MEDCHEM": {
+    "n": 80,
+    "series": 8,
+    "k": 50,
+    "b0_plain": 0.35900000000000004,
+    "style_auc": 0.999996875,
+    "adequate": false,
+    "c2": 0.706155303030303,
+    "ci": [
+      0.54415625,
+      0.8366723484848484
+    ],
+    "b0": 0.35480934343434345,
+    "nn": 0.49744412878787875,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s2/MLSMR": {
+    "n": 81,
+    "series": 5,
+    "k": 50,
+    "b0_plain": 0.46592592592592597,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.6833285714285714,
+    "ci": [
+      0.48150000000000004,
+      0.8433285714285714
+    ],
+    "b0": 0.6202714285714286,
+    "nn": 0.24779285714285715,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s2/MEDCHEM": {
+    "n": 81,
+    "series": 5,
+    "k": 50,
+    "b0_plain": 0.2664197530864198,
+    "style_auc": 0.999993903368389,
+    "adequate": false,
+    "c2": 0.6203571428571428,
+    "ci": [
+      0.3875,
+      0.8448571428571429
+    ],
+    "b0": 0.2944,
+    "nn": 0.5583928571428572,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s3/MLSMR": {
+    "n": 50,
+    "series": 5,
+    "k": 50,
+    "b0_plain": 0.6916,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.6709090909090909,
+    "ci": [
+      0.5820000000000001,
+      0.7598181818181817
+    ],
+    "b0": 0.6020909090909091,
+    "nn": 0.25240909090909086,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s3/MEDCHEM": {
+    "n": 50,
+    "series": 5,
+    "k": 50,
+    "b0_plain": 0.4644,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.5503636363636364,
+    "ci": [
+      0.45199999999999996,
+      0.6390909090909092
+    ],
+    "b0": 0.37972727272727275,
+    "nn": 0.5491818181818182,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s5a/MLSMR": {
+    "n": 15,
+    "series": 1,
+    "k": 50,
+    "b0_plain": 0.6906666666666665,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.596,
+    "ci": [
+      0.596,
+      0.596
+    ],
+    "b0": 0.6906666666666665,
+    "nn": 0.04933333333333333,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s5a/MEDCHEM": {
+    "n": 15,
+    "series": 1,
+    "k": 50,
+    "b0_plain": 0.4173333333333334,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.49333333333333335,
+    "ci": [
+      0.49333333333333335,
+      0.49333333333333335
+    ],
+    "b0": 0.4173333333333334,
+    "nn": 0.1766666666666667,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s5b/MLSMR": {
+    "n": 63,
+    "series": 4,
+    "k": 50,
+    "b0_plain": 0.6546031746031744,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.713139534883721,
+    "ci": [
+      0.6262790697674419,
+      0.8
+    ],
+    "b0": 0.6790116279069767,
+    "nn": 0.15218507751937985,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "s5b/MEDCHEM": {
+    "n": 63,
+    "series": 4,
+    "k": 50,
+    "b0_plain": 0.460952380952381,
+    "style_auc": 1.0,
+    "adequate": false,
+    "c2": 0.6094040697674419,
+    "ci": [
+      0.5125581395348837,
+      0.70625
+    ],
+    "b0": 0.3632606589147287,
+    "nn": 0.5008042635658915,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "chembl_potent/MLSMR": {
+    "n": 242,
+    "series": 38,
+    "k": 50,
+    "b0_plain": 0.8114876033057851,
+    "style_auc": 0.9808752817430503,
+    "adequate": false,
+    "c2": 0.8063442410425875,
+    "ci": [
+      0.7483571775984676,
+      0.8589151304522664
+    ],
+    "b0": 0.8076244254626684,
+    "nn": 0.5733538473954694,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "chembl_potent/MEDCHEM": {
+    "n": 242,
+    "series": 38,
+    "k": 50,
+    "b0_plain": 0.6748760330578514,
+    "style_auc": 0.9874038658561574,
+    "adequate": false,
+    "c2": 0.7603217498352928,
+    "ci": [
+      0.6831998945484626,
+      0.8348419756299323
+    ],
+    "b0": 0.636155452476241,
+    "nn": 0.8057193104513235,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "chembl_far/MLSMR": {
+    "n": 147,
+    "series": 31,
+    "k": 50,
+    "b0_plain": 0.7476190476190476,
+    "style_auc": 0.9808986996159008,
+    "adequate": false,
+    "c2": 0.741825305782137,
+    "ci": [
+      0.6817709654316272,
+      0.7980353697930784
+    ],
+    "b0": 0.7772357931442373,
+    "nn": 0.484071290979735,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "chembl_far/MEDCHEM": {
+    "n": 147,
+    "series": 31,
+    "k": 50,
+    "b0_plain": 0.5926530612244897,
+    "style_auc": 0.9809884770234624,
+    "adequate": false,
+    "c2": 0.7051052699672244,
+    "ci": [
+      0.6202417356678741,
+      0.7811722446236556
+    ],
+    "b0": 0.6261153511257875,
+    "nn": 0.7498360903012231,
+    "reading": "NO VERDICT (matching/style inadequate)"
+  },
+  "Y1": "no verdict (Y2)"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "DeepChem/ChemBERTa-77M-MTR",
+  "method": "Frozen pretrained encoder + logistic regression",
+  "embedding_dimensions": 384,
+  "classifier": "StandardScaler + LogisticRegression",
+  "classifier_C": 1.0,
+  "class_weight": null,
+  "folds_used": [
+    3,
+    4
+  ],
+  "folds_locked": [
+    0,
+    1,
+    2
+  ],
+  "shared_scaffold_count": 17,
+  "shared_scaffold_compounds": 57,
+  "bootstrap_replicates_requested": 2000,
+  "original_compounds": 1059,
+  "original_actives": 97
+}

@@ -1,0 +1,131 @@
+{
+ "series": [
+  "AMATO2011",
+  "ARDP2022_T1",
+  "BIOHAVEN_US12351559",
+  "BIOHAVEN_WO2023133256",
+  "BIOHAVEN_WO2023164536",
+  "BIOHAVEN_WO2023164537",
+  "BOCK2019_CMC14_952",
+  "ML213_2011",
+  "MUSELLA2022",
+  "OSTACOLO2020_JMC63_163",
+  "QI2011_EJMC46_934"
+ ],
+ "bands": [
+  {
+   "lo": -99,
+   "hi": 2,
+   "name": "<2",
+   "lift": -0.30833333333333335,
+   "lo95": -0.30833333333333335,
+   "hi95": -0.30833333333333335,
+   "n_series": 1,
+   "lean": "UNCERTAIN",
+   "note": "too few series"
+  },
+  {
+   "lo": 2,
+   "hi": 3,
+   "name": "2-3",
+   "lift": -0.43821468481326736,
+   "lo95": -0.7169405532293736,
+   "hi95": -0.1321689331792804,
+   "n_series": 6,
+   "lean": "INACTIVE-LEANING",
+   "note": ""
+  },
+  {
+   "lo": 3,
+   "hi": 4,
+   "name": "3-4",
+   "lift": -0.11073725029856703,
+   "lo95": -0.23016925721672254,
+   "hi95": -0.018380134727919224,
+   "n_series": 10,
+   "lean": "INACTIVE-LEANING",
+   "note": ""
+  },
+  {
+   "lo": 4,
+   "hi": 5,
+   "name": "4-5",
+   "lift": 0.09335291512486212,
+   "lo95": 0.019654324217189205,
+   "hi95": 0.1734839696927456,
+   "n_series": 10,
+   "lean": "ACTIVE-LEANING",
+   "note": ""
+  },
+  {
+   "lo": 5,
+   "hi": 5.45,
+   "name": "5-5.45",
+   "lift": 0.1666453131656346,
+   "lo95": 0.015430601938737087,
+   "hi95": 0.39181471778995,
+   "n_series": 5,
+   "lean": "ACTIVE-LEANING",
+   "note": ""
+  }
+ ],
+ "zones": [
+  {
+   "lo": -99,
+   "hi": 2,
+   "lean": "UNCERTAIN",
+   "band": "MID",
+   "bands": [
+    "<2"
+   ],
+   "lift": -0.30833333333333335,
+   "n_series_min": 1
+  },
+  {
+   "lo": 2,
+   "hi": 4,
+   "lean": "INACTIVE-LEANING",
+   "band": "LOW",
+   "bands": [
+    "2-3",
+    "3-4"
+   ],
+   "lift": -0.2744759675559172,
+   "n_series_min": 6
+  },
+  {
+   "lo": 4,
+   "hi": 5.45,
+   "lean": "ACTIVE-LEANING",
+   "band": "WINDOW",
+   "bands": [
+    "4-5",
+    "5-5.45"
+   ],
+   "lift": 0.12999911414524837,
+   "n_series_min": 5
+  }
+ ],
+ "chosen_t": {
+  "AMATO2011": 4.0,
+  "ARDP2022_T1": 4.0,
+  "BIOHAVEN_US12351559": 3.75,
+  "BIOHAVEN_WO2023133256": 4.0,
+  "BIOHAVEN_WO2023164536": 4.0,
+  "BIOHAVEN_WO2023164537": 4.0,
+  "BOCK2019_CMC14_952": 4.0,
+  "ML213_2011": 3.75,
+  "MUSELLA2022": 4.0,
+  "OSTACOLO2020_JMC63_163": 4.0,
+  "QI2011_EJMC46_934": 4.0
+ },
+ "median_t": 4.0,
+ "nested_bacc": 0.6482185320143453,
+ "fixed4_bacc": 0.6582736284330782,
+ "diff": [
+  -0.010055096418732782,
+  -0.024439197166469896,
+  0.0
+ ],
+ "verdict": "CUT-OFF 4.0 CONFIRMED"
+}

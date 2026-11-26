@@ -1,0 +1,28 @@
+source,compound_id,smiles,bin,bin_rank,conc_uM,assay,note
+HUMANWELL_US20260049061,HW1,CC(C)(C)CC(=O)Nc1nc2c(n1C(C)(C)C)CCCC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 292.2; calc 292.24; OK
+HUMANWELL_US20260049061,HW3,CC(C)(C)CC(=O)Nc1nc2c(n1C1CCC1)CCCC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 290.31; calc 290.22; OK
+HUMANWELL_US20260049061,HW7,CC(C)(C)CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 398.2; calc 398.19; OK
+HUMANWELL_US20260049061,HW8,CC(C)(C)CC(=O)Nc1nn2c(c1C1CCC1)CCCC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 290.2; calc 290.22; OK
+HUMANWELL_US20260049061,HW10,CC(C)(CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2)C(F)(F)F,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 452.3; calc 452.16; OK
+HUMANWELL_US20260049061,HW11,CC(C)(C)CC(=O)Nc1nn2c(c1-c1ccc(F)cn1)CC(C(F)(F)F)CC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 399.2; calc 399.18; OK
+HUMANWELL_US20260049061,HW12,COC1CCn2nc(NC(=O)CC(C)(C)C)c(-c3ccc(F)cc3)c2C1,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 360.2; calc 360.21; OK
+HUMANWELL_US20260049061,HW14,CC(C)(C)CC(=O)Nc1nn2c(c1C1=CCCCC1)CC(C(F)(F)F)CC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 384.3; calc 384.23; OK
+HUMANWELL_US20260049061,HW15,CC(C)(C)CC(=O)Nc1nn2c(c1C1CCCCC1)CC(C(F)(F)F)CC2,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 386.3; calc 386.24; OK
+HUMANWELL_US20260049061,HW16,CC(C)(C)CC(=O)Nc1nn2c(c1-c1cccnc1)CC(C(F)(F)F)CC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 381.2; calc 381.19; OK
+HUMANWELL_US20260049061,HW17,Cc1cc(F)ccc1-c1c(NC(=O)CC(C)(C)C)nn2c1CC(C(F)(F)F)CC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 412.3; calc 412.20; OK
+HUMANWELL_US20260049061,HW20,CC(C)(C)CC(=O)Nc1nn2c(c1C1CCC1)CC(C(F)(F)F)CC2,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 358.1; calc 358.21; OK
+HUMANWELL_US20260049061,HW32,O=C(CC1CC(F)(F)C1)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 432.2; calc 432.15; OK
+HUMANWELL_US20260049061,HW33,O=C(CC12CC(C1)C2)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 408.2; calc 408.17; OK
+HUMANWELL_US20260049061,HW34,O=C(CCC(F)(F)F)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 424.2; calc 424.13; OK
+HUMANWELL_US20260049061,HW35,CC1(CC(=O)Nc2nn3c(c2-c2ccc(F)cc2)CC(C(F)(F)F)CC3)CC1,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 396.2; calc 396.17; OK
+HUMANWELL_US20260049061,HW36,CC(C)(F)CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 402.2; calc 402.16; OK
+HUMANWELL_US20260049061,HW37,O=C(CC1CSC1)Nc1nn2c(c1-c1ccc(F)cc1)CC(C(F)(F)F)CC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 414.2; calc 414.13; OK
+HUMANWELL_US20260049061,HW43,CC(C)(C)CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CN(C1CC1)CC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 371.2; calc 371.22; OK
+HUMANWELL_US20260049061,HW44,C=CCN1CCn2nc(NC(=O)CC(C)(C)C)c(-c3ccc(F)cc3)c2C1,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 371.2; calc 371.22; OK
+HUMANWELL_US20260049061,HW47,CC(C)(CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CN(C1CC1)CC2)C(F)(F)F,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 425.2; calc 425.20; OK
+HUMANWELL_US20260049061,HW53,CC(C)(C)CC(=O)Nc1nc2n(c1C1CCCCC1)CCCC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 318.3; calc 318.25; OK
+HUMANWELL_US20260049061,HW54,CC(C)(C)CC(=O)Nc1nc2n(c1-c1ccc(OC(F)(F)F)cc1)CCCC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 396.2; calc 396.19; OK
+HUMANWELL_US20260049061,HW55,CC(C)(C)CC(=O)Nc1nn2c(c1-c1ccc(F)cc1)CC1(CC2)CC(F)(F)C1,+++,3,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z None; calc 406.21; no printed MS
+HUMANWELL_US20260049061,HW60,CC(C)(C)CC(=O)Nc1cc2ncccc2n1-c1ccc(F)cc1,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z 326.2; calc 326.17; OK
+HUMANWELL_US20260049061,HW64,CCn1c(NC(=O)CC(C)(C)C(F)(F)F)nc2c1CCCC2,+,1,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z None; calc 318.18; no printed MS
+HUMANWELL_US20260049061,HW65,CCn1c(NC(=O)CC(C)(C)C)nc2c1CCCC2,++,2,1,"Kv7.2/7.3 QPatch fold-increase bin at 1 uM (+ 100-199%, ++ 200-299%, +++ >=300%)",printed m/z None; calc 264.21; no printed MS

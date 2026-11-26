@@ -1,0 +1,18 @@
+{
+  "input_rows": 1059,
+  "actives": 97,
+  "decoys": 962,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "hidden_size": 64,
+  "message_depth": 3,
+  "dropout": 0.2,
+  "epochs": 120,
+  "shared_scaffolds": 17,
+  "affected_compounds": 57,
+  "affected_actives": 5,
+  "device": "cpu"
+}

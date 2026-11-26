@@ -1,0 +1,43 @@
+{
+  "records_used": 869,
+  "structures_failed_standardization": 0,
+  "unique_compounds": 510,
+  "class_counts": {
+    "opener_potent": 242,
+    "opener_qualitative": 165,
+    "blocker": 64,
+    "opener_inactive": 22,
+    "opener_weak": 16,
+    "conflict": 1
+  },
+  "active_threshold_pEC50": 5.0,
+  "n_clusters": 51,
+  "potent_per_fold": {
+    "0": 49,
+    "1": 48,
+    "2": 48,
+    "3": 49,
+    "4": 48
+  },
+  "opener_qualitative_record_breakdown": {
+    "Activity | relation =": 62,
+    "EC2 | relation =": 14,
+    "V1/2 | relation =": 13,
+    "EC50 | relation =": 7,
+    "Emax | relation =": 5,
+    "FC | relation =": 3,
+    "EC2 | relation >": 3,
+    "EC50 | relation <": 1
+  },
+  "opener_qualitative_EC50_equal_records_unusable_because": {
+    "no_convertible_unit": 0,
+    "has_validity_comment": 7
+  },
+  "potent_with_high_spread_gt1.5log": 2,
+  "potent_from_medium_conf_assays": 15,
+  "potent_site_hint_counts": {
+    "unassigned": 233,
+    "pore-like": 9
+  },
+  "potent_similar_to_retigabine_ge_0.4": 9
+}

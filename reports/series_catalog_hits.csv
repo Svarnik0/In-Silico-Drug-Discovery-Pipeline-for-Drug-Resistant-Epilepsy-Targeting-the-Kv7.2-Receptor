@@ -1,0 +1,12 @@
+library,id,smiles,group,max_sim_to_active_series
+Enamine_Catalogue.csv,Z57907213,CCSC=1N=CC(Cl)=C(N1)C(=O)NC2=NN=C(CC)S2,S2,0.581
+Enamine_Catalogue.csv,Z1213673850,CCC1=NN=C(NC(=O)C=2N=C(N=CC2Cl)SCC=3C=CC(F)=CC3)S1,S2,0.565
+Enamine_Catalogue.csv,Z1213673826,C=CCSC=1N=CC(Cl)=C(N1)C(=O)NC2=NN=C(S2)C(C)C,S2,0.544
+Enamine_Catalogue.csv,Z1213678573,C=CCSC=1N=CC(Cl)=C(N1)C(=O)NC2=NN=C(C)S2,S2,0.523
+Enamine_Catalogue.csv,Z1213679282,CC(C)C(=O)NC1=NN=C(S1)S(=O)(=O)CC=2C=CC(F)=CC2,S4,0.485
+Enamine_Catalogue.csv,Z1213679272,CC(OC=1C=CC(F)=CC1)C(=O)NC2=NN=C(S2)S(=O)(=O)CC=3C=CC(F)=CC3,S4,0.444
+Enamine_Catalogue.csv,Z1213679262,CC(C)C(=O)NC1=NN=C(S1)S(=O)(=O)CC=2C=CC(Cl)=CC2,S4,0.426
+Enamine_Catalogue.csv,Z1213679270,O=C(CC=1C=CC(Cl)=CC1)NC2=NN=C(S2)S(=O)(=O)CC=3C=CC(Cl)=CC3,S4,0.382
+Enamine_Catalogue.csv,Z1213700122,CCS(=O)(=O)C1=NN=C(NC(=O)C(C=2C=CC=CC2)C=3C=CC=CC3)S1,S4,0.353
+Enamine_Catalogue.csv,Z1213700019,CCCS(=O)(=O)C1=NN=C(NC(=O)C(C=2C=CC=CC2)C=3C=CC=CC3)S1,S4,0.338
+Enamine_Catalogue.csv,Z1213700018,CS(=O)(=O)C1=NN=C(NC(=O)C(C=2C=CC=CC2)C=3C=CC=CC3)S1,S4,0.319

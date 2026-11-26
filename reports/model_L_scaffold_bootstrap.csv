@@ -1,0 +1,7 @@
+comparison,delta_roc_auc,ci95_low_scaffold_bootstrap,ci95_high_scaffold_bootstrap,valid_replicates,resampling_unit
+L1_G_plus_S303_L299 minus G_D_plus_VSD,-0.04577019525473125,-0.07246546078714608,-0.007195002469707443,1000,Murcko scaffold group
+L1_G_plus_S303_L299 minus J_G_plus_four_HB_frequencies,-0.034978674153931855,-0.057634325071985903,-0.002142741651336319,1000,Murcko scaffold group
+L2_G_plus_S303_L299_W236 minus G_D_plus_VSD,-0.04912446149559535,-0.0788231151330903,-0.009910111982968307,1000,Murcko scaffold group
+L2_G_plus_S303_L299_W236 minus J_G_plus_four_HB_frequencies,-0.038332940394795956,-0.062259027951992806,-0.003632977412746346,1000,Murcko scaffold group
+L3_G_plus_all_four_HB minus G_D_plus_VSD,-0.04912446149559535,-0.0788231151330903,-0.009910111982968307,1000,Murcko scaffold group
+L3_G_plus_all_four_HB minus J_G_plus_four_HB_frequencies,-0.038332940394795956,-0.062259027951992806,-0.003632977412746346,1000,Murcko scaffold group

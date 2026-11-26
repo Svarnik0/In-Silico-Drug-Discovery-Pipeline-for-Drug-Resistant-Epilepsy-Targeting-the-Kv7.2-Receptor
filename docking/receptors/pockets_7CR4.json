@@ -1,0 +1,122 @@
+[
+  {
+    "ligand": "GB9",
+    "chain": "A",
+    "resnum": 1001,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      86.38,
+      129.36,
+      104.52
+    ],
+    "extent_A": [
+      9.5,
+      3.0,
+      7.8
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "A:ILE134",
+      "A:PHE137",
+      "A:PHE168",
+      "A:ASP172",
+      "A:VAL175",
+      "A:LEU176",
+      "A:SER179",
+      "A:LEU206",
+      "A:ILE209",
+      "A:ARG210",
+      "A:ASP212"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "B",
+    "resnum": 1001,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      129.36,
+      156.8,
+      104.55
+    ],
+    "extent_A": [
+      2.9,
+      9.6,
+      7.8
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "B:ILE134",
+      "B:PHE137",
+      "B:PHE168",
+      "B:ASP172",
+      "B:VAL175",
+      "B:LEU176",
+      "B:SER179",
+      "B:LEU206",
+      "B:ILE209",
+      "B:ARG210",
+      "B:ASP212"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "D",
+    "resnum": 1001,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      114.07,
+      86.54,
+      104.62
+    ],
+    "extent_A": [
+      3.0,
+      9.5,
+      7.7
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "D:ILE134",
+      "D:PHE137",
+      "D:PHE168",
+      "D:ASP172",
+      "D:VAL175",
+      "D:LEU176",
+      "D:SER179",
+      "D:LEU206",
+      "D:ILE209",
+      "D:ARG210",
+      "D:ASP212"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "F",
+    "resnum": 1001,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      156.8,
+      114.0,
+      104.55
+    ],
+    "extent_A": [
+      9.6,
+      2.9,
+      7.8
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "F:ILE134",
+      "F:PHE137",
+      "F:PHE168",
+      "F:ASP172",
+      "F:VAL175",
+      "F:LEU176",
+      "F:SER179",
+      "F:LEU206",
+      "F:ILE209",
+      "F:ARG210",
+      "F:ASP212"
+    ]
+  }
+]

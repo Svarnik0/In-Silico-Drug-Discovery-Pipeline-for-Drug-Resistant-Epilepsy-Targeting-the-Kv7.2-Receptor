@@ -1,0 +1,14 @@
+residue,expected_native_contact,observed_native_contact_le5A,minimum_distance_A,validation
+A:GLY239,True,True,4.646,matched
+A:LEU243,True,True,3.999,matched
+A:LEU272,True,True,4.755,matched
+A:LEU312,True,True,4.457,matched
+A:PHE240,True,True,3.93,matched
+A:PHE305,True,True,3.157,matched
+A:PRO308,True,True,3.681,matched
+A:TRP236,True,True,2.966,matched
+B:ILE300,True,True,3.786,matched
+B:LEU299,True,True,3.066,matched
+B:PHE304,True,True,4.482,matched
+B:SER303,True,True,3.181,matched
+D:PHE104,True,True,4.193,matched

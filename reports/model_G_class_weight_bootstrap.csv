@@ -1,0 +1,2 @@
+comparison,delta_roc_auc,roc_auc_ci95_low,roc_auc_ci95_high,delta_pr_auc,pr_auc_ci95_low,pr_auc_ci95_high,valid_replicates,n_scaffold_groups,resampling_unit
+G_balanced minus G_unweighted,-0.001018068028377228,-0.019802274071200797,0.016928623897192834,-0.05772065109789243,-0.1012348552581805,-0.02360927111579685,2000,43,Murcko scaffold group

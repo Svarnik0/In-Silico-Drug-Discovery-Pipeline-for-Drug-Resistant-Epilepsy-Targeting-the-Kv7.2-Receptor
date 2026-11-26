@@ -1,0 +1,12 @@
+set,n,in_domain_pct,median_nn
+Icagen (BindingDB candidates),80,0.0,0.27004264392324095
+"ChEMBL benchmark, class blocker",64,4.6875,0.3223072717331875
+"ChEMBL benchmark, class conflict",1,0.0,0.38596491228070173
+"ChEMBL benchmark, class opener_inactive",22,4.545454545454546,0.367003367003367
+"ChEMBL benchmark, class opener_potent",242,7.024793388429752,0.34223002633889377
+"ChEMBL benchmark, class opener_qualitative",165,1.2121212121212122,0.30526315789473685
+"ChEMBL benchmark, class opener_weak",16,6.25,0.2998924731182796
+Angelini s2,81,0.0,0.29411764705882354
+Angelini s3,50,0.0,0.2689379520365436
+Angelini s5a,15,0.0,0.2191780821917808
+Angelini s5b,63,0.0,0.2647058823529412

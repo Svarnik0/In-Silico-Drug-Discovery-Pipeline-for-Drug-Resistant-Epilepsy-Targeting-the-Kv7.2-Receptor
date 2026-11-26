@@ -1,0 +1,53 @@
+MODEL G — EXPERIMENTAL PANEL COMPOUND READINESS AUDIT
+=================================================================
+
+Selected compounds: 15
+Active candidates: 12
+Synthetic decoys: 3
+
+STRUCTURE AND IDENTITY
+-----------------------------------------------------------------
+Valid SMILES: 15/15
+Exact source identity passes: 15/15
+Multiple-fragment structures: 0
+Duplicate structures: 0
+Structures with unassigned stereocenters: 0
+
+CHEMBL ACTIVITY PROVENANCE
+-----------------------------------------------------------------
+Selected active compounds with exact ChEMBL structure matches: 12/12
+Active compounds with KCNQ2-specific records: 12/12
+Active compounds with records mentioning KCNQ2: 12/12
+
+COMPOUND-LEVEL RESULTS
+-----------------------------------------------------------------
+BWKGKRJWSDXXOB-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=1 | KCNQ2-specific=1
+ADUWFEHREZRCTH-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+OAKPWFWTFRFLRH-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=1 | KCNQ2-specific=1
+ZPWMAOSJDRLCFE-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=3 | KCNQ2-specific=3
+PDEHAXXTSJZZTG-QWRGUYRKSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+PMRYWWPMSHYSCZ-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+JYDIFZAZOBIEIZ-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+VAIZIEAOVKTQON-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+TYLMURMAXXDJFY-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=1 | KCNQ2-specific=1
+RZADTOGEDSSOIX-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+XJZWXAGLLCHRFA-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+XFNIBZMMXGVCKP-UHFFFAOYSA-N | active | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=2 | KCNQ2-specific=2
+DECOY02241 | decoy | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=0 | KCNQ2-specific=0
+DECOY01884 | decoy | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=0 | KCNQ2-specific=0
+DECOY01894 | decoy | identity=PASS | fragments=1 | unassigned_stereo=0 | ChEMBL=0 | KCNQ2-specific=0
+
+OUTPUT FILES
+-----------------------------------------------------------------
+reports\model_G_compound_readiness_audit.csv
+reports\model_G_selected_panel_activity_evidence.csv
+reports\model_G_compound_readiness_audit.txt
+
+INTERPRETATION NOTES
+-----------------------------------------------------------------
+A ChEMBL structure match is not proof of KCNQ2 opener activity.
+KCNQ2-specific records must be interpreted with assay type,
+assay description, activity endpoint, and target identity.
+A missing ChEMBL match does not prove absence of experimental data.
+Synthetic decoys are not experimentally confirmed inactive controls.
+No structure has been neutralized, desalted, or otherwise modified.

@@ -1,0 +1,8 @@
+{
+  "G-C": "kept / generic Murcko",
+  "D1b": "no verdict (no rung k = 50/20/10 reached B0 plain AUC <= 0.58)",
+  "D2b": "STRONG style signal",
+  "fp_auc": 0.9675828182512674,
+  "prop_auc": 0.4856205292034169,
+  "c2_zinc_vs_mlsmr": 0.5754915433403806
+}

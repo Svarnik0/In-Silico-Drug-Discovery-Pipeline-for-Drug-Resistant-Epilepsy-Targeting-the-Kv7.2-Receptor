@@ -1,0 +1,5 @@
+model,overall_oof_auc
+A_similarity,0.6604633861196727
+B_similarity_vina,0.6567647996599
+C_similarity_vina_SER303,0.6801041555957063
+D_similarity_vina_multipose,0.7045063237325964

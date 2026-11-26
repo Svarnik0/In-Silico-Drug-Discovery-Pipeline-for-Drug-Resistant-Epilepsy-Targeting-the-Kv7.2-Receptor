@@ -1,0 +1,126 @@
+[
+  {
+    "ligand": "GB9",
+    "chain": "A",
+    "resnum": 801,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      88.12,
+      131.25,
+      104.36
+    ],
+    "extent_A": [
+      8.7,
+      5.9,
+      6.9
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "A:ILE134",
+      "A:PHE137",
+      "A:PHE168",
+      "A:ILE171",
+      "A:ASP172",
+      "A:VAL175",
+      "A:LEU176",
+      "A:SER179",
+      "A:LEU206",
+      "A:ARG207",
+      "A:ILE209",
+      "A:ARG210"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "B",
+    "resnum": 801,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      131.23,
+      155.23,
+      104.35
+    ],
+    "extent_A": [
+      5.9,
+      8.7,
+      6.9
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "B:ILE134",
+      "B:PHE137",
+      "B:PHE168",
+      "B:ILE171",
+      "B:ASP172",
+      "B:VAL175",
+      "B:LEU176",
+      "B:SER179",
+      "B:LEU206",
+      "B:ARG207",
+      "B:ILE209",
+      "B:ARG210"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "C",
+    "resnum": 801,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      155.22,
+      112.12,
+      104.36
+    ],
+    "extent_A": [
+      8.7,
+      5.9,
+      6.9
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "C:ILE134",
+      "C:PHE137",
+      "C:PHE168",
+      "C:ILE171",
+      "C:ASP172",
+      "C:VAL175",
+      "C:LEU176",
+      "C:SER179",
+      "C:LEU206",
+      "C:ARG207",
+      "C:ILE209",
+      "C:ARG210"
+    ]
+  },
+  {
+    "ligand": "GB9",
+    "chain": "D",
+    "resnum": 801,
+    "n_heavy_atoms": 17,
+    "centroid_xyz": [
+      112.1,
+      88.14,
+      104.35
+    ],
+    "extent_A": [
+      5.9,
+      8.7,
+      6.9
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "D:ILE134",
+      "D:PHE137",
+      "D:PHE168",
+      "D:ILE171",
+      "D:ASP172",
+      "D:VAL175",
+      "D:LEU176",
+      "D:SER179",
+      "D:LEU206",
+      "D:ARG207",
+      "D:ILE209",
+      "D:ARG210"
+    ]
+  }
+]

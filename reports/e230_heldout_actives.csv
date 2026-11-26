@@ -1,0 +1,37 @@
+source,compound_id,smiles,ec50_uM,assay,note
+ABBVIE_BMCL2019,AV3,CC(C)(C)c1ccnc2c(NC(=O)Cc3cc(F)cc(F)c3)cnn12,0.91,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV21,O=C(CC1CCCCC1)Nc1nn2cccnc2c1-c1ccccc1,0.29,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV22,O=C(CCC1CCCCC1)Nc1nn2cccnc2c1-c1ccccc1,0.13,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV23,CC(C)(C)CC(=O)Nc1nn2cccnc2c1-c1ccc(F)cc1,6.8,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV25,O=C(CC1CCCC1)Nc1nn2cccnc2c1-c1ccc(F)cc1,1.0,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV26,O=C(CCC1CCCC1)Nc1nn2cccnc2c1-c1ccc(F)cc1,0.14,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV27,CC(C)(C)CC(=O)Nc1nn2cccnc2c1-c1ccc(OC(F)(F)F)cc1,0.41,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV28,O=C(CC1CCCC1)Nc1nn2cccnc2c1-c1ccc(OC(F)(F)F)cc1,0.19,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV29,O=C(CCC1CCCC1)Nc1nn2cccnc2c1-c1ccc(OC(F)(F)F)cc1,0.31,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV30,CC(C)(C)CC(=O)Nc1nn2cccnc2c1-c1ccc(C(F)(F)F)cc1,0.14,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV32,O=C(CCC1CCCC1)Nc1nn2cccnc2c1-c1ccc(C(F)(F)F)cc1,0.05,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV35,Cc1cc(-c2c(NC(=O)CC(C)(C)C)nn3cccnc23)ccc1F,2.31,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV36,Cc1cnc2c(-c3ccc(F)c(C)c3)c(NC(=O)CC(C)(C)C)nn2c1,0.59,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV37,Cc1cc(C)n2nc(NC(=O)CC(C)(C)C)c(-c3ccc(F)c(C)c3)c2n1,0.05,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV38,Cc1cc(-c2c(NC(=O)CC3CCCC3)nn3cccnc23)ccc1F,1.17,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV39,Cc1cnc2c(-c3ccc(F)c(C)c3)c(NC(=O)CC3CCCC3)nn2c1,0.14,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV40,Cc1cc(C)n2nc(NC(=O)CC3CCCC3)c(-c3ccc(F)c(C)c3)c2n1,0.07,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV41,Cc1cc(-c2c(NC(=O)CCC3CCCC3)nn3cccnc23)ccc1F,0.18,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV42,Cc1cnc2c(-c3ccc(F)c(C)c3)c(NC(=O)CCC3CCCC3)nn2c1,0.08,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+ABBVIE_BMCL2019,AV43,Cc1cc(C)n2nc(NC(=O)CC3CCCC3)c(-c3ccc(F)c(C)c3)c2n1,0.07,"KCNQ2/3 EC50 (Table 1-3, AbbVie)",SDF structure; EC50 as printed
+CHEUNG_JMC2012,CH21,O=C(Cc1ccc(F)c(F)c1)Nc1ccccc1N1CCCC1,1.73,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)","3,4-diF"
+CHEUNG_JMC2012,CH23,O=C(Cc1cccc(F)c1)Nc1ccccc1N1CCCC1,0.49,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",3-F
+CHEUNG_JMC2012,CH25,Cc1cccc(CC(=O)Nc2ccccc2N2CCCC2)c1,1.32,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",3-Me
+CHEUNG_JMC2012,CH27,O=C(Cc1ccc(F)cc1)Nc1ccccc1N1CCCC1,0.7,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",4-F
+CHEUNG_JMC2012,CH29,O=C(Cc1ccc(Cl)c(Cl)c1)Nc1ccccc1N1CCCC1,1.07,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)","3,4-diCl"
+CHEUNG_JMC2012,CH31,O=C(Cc1ccccc1Cl)Nc1ccccc1N1CCCC1,0.95,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",2-Cl
+CHEUNG_JMC2012,CH33,O=C(Cc1cccc(C(F)(F)F)c1)Nc1ccccc1N1CCCC1,0.35,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",3-CF3
+CHEUNG_JMC2012,CH35,COc1cccc(CC(=O)Nc2ccccc2N2CCCC2)c1,2.35,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",3-OMe
+CHEUNG_JMC2012,CH37,O=C(Cc1cccc(Cl)c1)Nc1ccccc1N1CCCC1,0.17,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",3-Cl
+CHEUNG_JMC2012,CH39,COc1ccc(CC(=O)Nc2ccccc2N2CCCC2)cc1,1.75,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",4-OMe
+CHEUNG_JMC2012,CH41,O=C(Cc1ccc(Cl)cc1)Nc1ccccc1N1CCCC1,0.8,"KCNQ2 EC50 (Table 3, R1=H activator; PubChem AID 588426 format)",4-Cl
+CHEUNG_JMC2012,CH7,O=C(Cc1ccccc1)Nc1ccccc1N1CCCC1,0.743,KCNQ2 EC50 (Table 2/4),Table 2
+CHEUNG_JMC2012,CH8,O=C(Nc1ccccc1N1CCCC1)C(F)c1ccccc1,0.99,KCNQ2 EC50 (Table 2/4),"Table 2, alpha-F"
+CHEUNG_JMC2012,CH45,O=C(Cc1ccccc1)Nc1cccc(N2CCCC2)c1,1.02,KCNQ2 EC50 (Table 2/4),"Table 4, 3-pyrrolidinyl"
+CHEUNG_JMC2012,CH47,O=C(Cc1ccccc1)Nc1ccc(N2CCCC2)cc1,8.66,KCNQ2 EC50 (Table 2/4),"Table 4, 4-pyrrolidinyl"
+CHEUNG_JMC2012,CH49,O=C(Cc1ccccc1)Nc1ccccc1N1CCCCC1,7.09,KCNQ2 EC50 (Table 2/4),"Table 4, 2-piperidinyl"

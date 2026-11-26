@@ -1,0 +1,156 @@
+{
+  "n_series_entering": 1,
+  "per_series": [
+    {
+      "series": 0,
+      "n_act": 14,
+      "n_inact": 7,
+      "enters": true,
+      "BAG8": 0.7244897959183674,
+      "C2": 0.673469387755102,
+      "B0": 0.6989795918367347,
+      "NN": 0.6938775510204082
+    },
+    {
+      "series": 1,
+      "n_act": 9,
+      "n_inact": 1,
+      "enters": false,
+      "BAG8": 1.0,
+      "C2": 0.8888888888888888,
+      "B0": 0.3333333333333333,
+      "NN": 0.4444444444444444
+    },
+    {
+      "series": 2,
+      "n_act": 1,
+      "n_inact": 2,
+      "enters": false,
+      "BAG8": 1.0,
+      "C2": 1.0,
+      "B0": 0.5,
+      "NN": 1.0
+    },
+    {
+      "series": 3,
+      "n_act": 0,
+      "n_inact": 5,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 4,
+      "n_act": 1,
+      "n_inact": 0,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 5,
+      "n_act": 0,
+      "n_inact": 1,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 6,
+      "n_act": 2,
+      "n_inact": 0,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 7,
+      "n_act": 1,
+      "n_inact": 0,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 8,
+      "n_act": 0,
+      "n_inact": 1,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 9,
+      "n_act": 1,
+      "n_inact": 0,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 10,
+      "n_act": 0,
+      "n_inact": 1,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    },
+    {
+      "series": 11,
+      "n_act": 0,
+      "n_inact": 1,
+      "enters": false,
+      "BAG8": NaN,
+      "C2": NaN,
+      "B0": NaN,
+      "NN": NaN
+    }
+  ],
+  "mean": {
+    "BAG8": 0.7244897959183674,
+    "C2": 0.673469387755102,
+    "B0": 0.6989795918367347,
+    "NN": 0.6938775510204082
+  },
+  "ci": {
+    "BAG8": [
+      0.7244897959183674,
+      0.7244897959183674
+    ],
+    "C2": [
+      0.673469387755102,
+      0.673469387755102
+    ],
+    "B0": [
+      0.6989795918367347,
+      0.6989795918367347
+    ],
+    "NN": [
+      0.6938775510204082,
+      0.6938775510204082
+    ]
+  },
+  "verdict": "too few series, per-series values only",
+  "all_auc": {
+    "BAG8": 0.6152450090744102,
+    "C2": 0.5843920145190562,
+    "B0": 0.5544464609800362,
+    "NN": 0.5970961887477314
+  }
+}

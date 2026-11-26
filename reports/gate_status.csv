@@ -1,0 +1,39 @@
+gate,track,title,status,detail
+1.1,biology,KCNQ2/3 detectable (above TBP) in hippocampus and neocortex,PASS,GSE134697: all groups above TBP (KCNQ2 28.7-33.5); GSE127871: all groups above TBP (KCNQ2 29.5-38.3)
+1.2,biology,No >2-fold loss of KCNQ2/3 in epilepsy tissue,"PASS (weak: 2 controls, confounded)","log2FC vs control neocortex: KCNQ2 -0.89, KCNQ3 -0.98"
+1.3,biology,Efflux context documented,DONE,GSE134697 ABCB1-CLDN5 rho 0.85; GSE127871 ABCB1-CLDN5 rho 0.85
+1.4,biology,Genetic evidence documented,NOT RUN,missing phase1_results.md
+H.1,HTS,PubChem assay metadata verified,DONE,"assay metadata verified (AID 2239 primary, 2287 confirmatory, 2603 only 56 compounds so dropped, 2558 W236L patch clamp)"
+H.2,HTS,ChEMBL-trained descriptor model has real signal on HTS,FAIL,"ChEMBL-trained descriptor model M2_all on HTS: AUC 0.532 [0.495, 0.567] (needs > 0.55 and CI lower > 0.5)"
+H.3,HTS,ChEMBL-trained model beats similarity on HTS,FAIL,"M2_all minus similarity baseline A_full: -0.027 [-0.089, +0.039]"
+S.1,HTS,HTS split frozen (sha256 matches the log),PASS,"split file matches the frozen sha256 1a11f967d787...; 793 positives, 59916 negatives"
+S.2,HTS,"HTS models on the dev folds (C1-C3, V1, V2)",DEV-ONLY,"mean fold AUC (leave-one-fold-out): NN 0.667, D15 0.714, C1 0.793, C2 0.841, C3 0.839, V1 0.835, V2 0.821; dev results are never final"
+S.3,HTS,Candidate frozen / locked test status,DONE,"candidate C2 {'lr': 0.05, 'leaves': 15, 'iters': 300}; locked test already run (marker present)"
+P.1,HTS,Locked: AUC CI lower > 0.5 on all positives and on the novel stratum,PASS,"C2 AUC 0.843 [0.815, 0.870]; novel stratum 0.754 [0.699, 0.805]"
+P.2,HTS,Locked: beats nearest-neighbour similarity (paired CI),PASS,"C2 minus NN +0.165 [+0.122, +0.215]"
+P.3,HTS,Locked: reweighted AP >= 3 x prevalence,PASS,reweighted AP 0.0539 vs 3 x prevalence 0.0078
+P.4,HTS,Locked: AUC without PAINS within 0.03,PASS,AUC without PAINS 0.842 vs full 0.843
+P.5,HTS,Locked: shuffled-label control includes 0.5 (as written),FAIL,"one shuffled model: AUC 0.571 [0.529, 0.612]"
+P.5d,HTS,Post hoc: 20-seed shuffled-label diagnostic,POST HOC INFO,"20 shuffled models: mean AUC 0.489, sd 0.051, range [0.411, 0.566]; post hoc P.5b (mean within 0.03 of 0.5) PASS. The recorded P.5 verdict is unchanged"
+L.1,HTS,Locked-row access log,INFO,3 access(es) to the HTS locked rows logged (the single test plus any post hoc diagnostics)
+2.0,archived,Receptor integrity,PASS,pore_7CR2: PASS; vsd_7CR1: PASS
+2.1,archived,Redocking (best-of-top-3 <= 3 A in 2 of 3 seeds),PASS,pore_7CR2/retigabine: 3/3 seeds pass (best 0.96 A); pore_7CR7/retigabine: 0/3 seeds pass (best 4.57 A); vsd_7CR1/ztz240: 3/3 seeds pass (best 1.29 A)
+2.2,archived,Docking enrichment AUC >= 0.70 and EF1% >= 3 vs decoys,PILOT-FAIL,"folds [3]: AUC 0.519 [0.429, 0.609], EF1% 0.0"
+2.3,archived,Docking beats the baseline (paired CI > 0 on decoys AND real negatives),NOT EVALUABLE,"decoys: -0.149 [-0.303, +0.005]; real_negatives: not evaluated"
+2.4,archived,Pocket-assignment check (W236L / F168L / occlusion assays),NOT RUN,no script; closed with the docking track
+2.5,archived,Fold balance (potent actives per fold within 2x),PASS,"potent actives per fold {0: 49, 1: 48, 2: 48, 3: 49, 4: 48} (max/min 1.02)"
+2.6,archived,Leakage (<= 10% of test actives >= 0.7 similar),PASS,2.5% of test actives >= 0.7 similar to a training active (worst fold 8.3%; limit 10%)
+2.7,archived,"Decoy quality (|SMD| < 0.2, KS < 0.2)",PASS,capped: PASS; _uncapped: PASS
+2.8,archived,Uncertainty (AUC CI > 0.5 and permutation p < 0.01),PILOT-FAIL,"docking AUC lower bound 0.429, label-shuffle p 0.3397; baseline CIs are in baseline_metrics*.json"
+2.9,archived,Site-specific evaluation,NOT EVALUABLE,"potent actives by site hint {'unassigned': 233, 'pore-like': 9}: a voltage-sensor subset cannot be built from similarity"
+2.10,archived,Reproducibility / provenance,PARTIAL,"provenance recorded: ChEMBL release yes, PDB checksums yes, GEO checksums yes; a clean-run rebuild is not verified automatically"
+2.11,archived,Real inactives used as a second negative set,PASS,22 opener_inactive compounds in the benchmark; real negatives total 102
+2.12,archived,Locked-fold protocol (ChEMBL folds 0-2 untouched),LOCKED FOLDS ACCESSED,7 access(es) logged in test_fold_access.log
+2.13,archived,Pose-analysis pre-declared verdicts,DEV-ONLY,"pre-declared verdicts on folds [3, 4]: S303 FOLLOW UP, W236 STOP, site-occupancy STOP"
+2.14,archived,Receptor admission rule,INFO,"pore_7CR2: passes 2.1; pore_7CR7: fails 2.1 (not admitted); vsd_7CR1: passes 2.1. Admission also needs a paired AUC gain over 7CR2 alone (dev, then locked folds)."
+M.1,archived,"Benchmark-bias checks (parity, ligand-only, matched, real negatives)",SUSPECT,"processing_parity: INVESTIGATE: ['has_stereo_in_smiles', 'unassigned_stereocentres']; ligand_only_control: gain not explained by descriptors alone; real_negatives_for_chosen_model: SUPPORTED; matched_stratified: MATCHING INSUFFICIENT: the ligand-only model still reaches 0.88 on the matched decoys, so the actives differ from decoys in descriptors that were not matched; this check cannot clear or convict; ligand_only_vs_G: ligand-only models match or beat G: ['L_COMPACT', 'L_ALL_DESC']; fork_adjusted_auc: 0.924 reported, about 0.756 after a rough selection allowance"
+M.2,archived,ChEMBL chosen model: enrichment (dev folds),DEV-ONLY PASS,"G+ALL_DESC: AUC 0.924 [0.823, 0.975], EF1% 8.0; about 0.756 after the selection allowance"
+M.3,archived,ChEMBL chosen model: beats similarity baseline (dev folds),DEV-ONLY FAIL,"chosen model minus similarity baseline: decoys +0.261 [-0.062, +0.501]; real negatives +0.332 [-0.027, +0.540]"
+M.4,archived,ChEMBL locked-fold test readiness (superseded by the HTS track),NOT READY,frozen plan recorded in experiment_log.md: NO; final gates 2.2/2.3 also need docking of folds 0-2 and the real-negative comparison on all folds
+3.1,later,Efflux / BBB predictors validated,NOT RUN,Phase 3 not started
+4.1,later,MD stability of shortlisted candidates,NOT RUN,Phase 4 not started

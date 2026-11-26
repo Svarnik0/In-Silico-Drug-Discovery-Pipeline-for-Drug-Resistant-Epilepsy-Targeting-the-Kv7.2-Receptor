@@ -1,0 +1,3 @@
+scenario,delta_AUC_ChemBERTa_minus_G.mean,delta_AUC_ChemBERTa_minus_G.ci_lower,delta_AUC_ChemBERTa_minus_G.ci_upper,delta_AUC_ChemBERTa_minus_G.valid_replicates,delta_AP_ChemBERTa_minus_G.mean,delta_AP_ChemBERTa_minus_G.ci_lower,delta_AP_ChemBERTa_minus_G.ci_upper,delta_AP_ChemBERTa_minus_G.valid_replicates
+original_folds,-0.09613305907176911,-0.20421894555694603,0.025548620908961206,2000,-0.145692099013655,-0.3034770515389857,0.01341169130582942,2000
+scaffold_disjoint,-0.0992138837769326,-0.2127392550997685,0.028804269655863024,2000,-0.13437783561797656,-0.29609854784891254,0.01655600617168854,2000

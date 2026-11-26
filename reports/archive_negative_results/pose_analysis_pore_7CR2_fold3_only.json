@@ -1,0 +1,457 @@
+{
+  "folds": [
+    3,
+    4
+  ],
+  "n_actives": 49,
+  "n_decoys": 490,
+  "targets": {
+    "S303": {
+      "hit_rate_active": 0.42857142857142855,
+      "hit_rate_decoy": 0.27755102040816326,
+      "pooled": {
+        "auc": 0.5755102040816327,
+        "ci95": [
+          0.49997448979591835,
+          0.6500255102040816
+        ]
+      },
+      "matched": {
+        "n_sets": 49,
+        "mean_matched_auc": 0.5755102040816327,
+        "ci95": [
+          0.5009948979591836,
+          0.6490051020408163
+        ],
+        "p_perm": 0.016596680663867228
+      },
+      "matched_continuous": {
+        "n_sets": 49,
+        "mean_matched_auc": 0.7020408163265306,
+        "ci95": [
+          0.6367346938775511,
+          0.7632653061224488
+        ],
+        "p_perm": 0.0001999600079984003
+      },
+      "carbonyl_stratified": {
+        "has_carbonyl=True": {
+          "n_sets": 48,
+          "mean_matched_auc": 0.5688161375661376,
+          "ci95": [
+            0.5001686507936508,
+            0.6413758680555555
+          ],
+          "p_perm": 0.026194761047790442
+        },
+        "has_carbonyl=False": {
+          "n_sets": 1,
+          "note": "fewer than 10 usable sets"
+        }
+      },
+      "beats_fraction_of_other_residue_controls": 1.0,
+      "crystal_distance": 3.1808302375323465,
+      "redocked_retigabine": [
+        {
+          "file": "pore_7CR2__retigabine__seed1_out.pdbqt",
+          "top_pose_distance": 3.152068209921865,
+          "best_of_top3": 2.834037049863674
+        },
+        {
+          "file": "pore_7CR2__retigabine__seed2_out.pdbqt",
+          "top_pose_distance": 2.804479987448662,
+          "best_of_top3": 2.804479987448662
+        },
+        {
+          "file": "pore_7CR2__retigabine__seed3_out.pdbqt",
+          "top_pose_distance": 3.253637195509073,
+          "best_of_top3": 2.7928691340626877
+        }
+      ],
+      "spearman_sim_vs_hit": {
+        "rho": -0.020427532322340604,
+        "p": 0.8892006165893891
+      },
+      "similarity_bins": {
+        "sim<0.2": {
+          "n_actives": 48,
+          "n_sets": 48,
+          "mean_matched_auc": 0.5791666666666667,
+          "p_perm": 0.013997200559888023
+        },
+        "0.2<=sim<0.3": {
+          "n_actives": 1,
+          "n_sets": 1
+        },
+        "sim>=0.3": {
+          "n_actives": 0,
+          "n_sets": 0
+        }
+      },
+      "conditions": {
+        "matched_p<=0.0033": false,
+        "persists_in_carbonyl_actives": true,
+        "beats_>=90%_of_other_residue_controls": true,
+        "crystal_ligand_meets_criterion": true
+      },
+      "verdict": "STOP"
+    },
+    "W236": {
+      "hit_rate_active": 0.14285714285714285,
+      "hit_rate_decoy": 0.15918367346938775,
+      "pooled": {
+        "auc": 0.49183673469387756,
+        "ci95": [
+          0.4438520408163265,
+          0.5479591836734694
+        ]
+      },
+      "matched": {
+        "n_sets": 49,
+        "mean_matched_auc": 0.4918367346938775,
+        "ci95": [
+          0.4489795918367347,
+          0.5428571428571428
+        ],
+        "p_perm": 0.6872625474905019
+      },
+      "matched_continuous": {
+        "n_sets": 49,
+        "mean_matched_auc": 0.6795918367346938,
+        "ci95": [
+          0.6081632653061224,
+          0.7510204081632652
+        ],
+        "p_perm": 0.0003999200159968006
+      },
+      "carbonyl_stratified": {
+        "has_carbonyl=True": {
+          "n_sets": 48,
+          "mean_matched_auc": 0.4841476521164021,
+          "ci95": [
+            0.43993107225529104,
+            0.5346240492724867
+          ],
+          "p_perm": 0.68126374725055
+        },
+        "has_carbonyl=False": {
+          "n_sets": 1,
+          "note": "fewer than 10 usable sets"
+        }
+      },
+      "beats_fraction_of_other_residue_controls": 0.1,
+      "crystal_distance": 2.996455572839354,
+      "redocked_retigabine": [
+        {
+          "file": "pore_7CR2__retigabine__seed1_out.pdbqt",
+          "top_pose_distance": 3.0540941373834767,
+          "best_of_top3": 3.0540941373834767
+        },
+        {
+          "file": "pore_7CR2__retigabine__seed2_out.pdbqt",
+          "top_pose_distance": 3.3092943356552644,
+          "best_of_top3": 3.0518173274296885
+        },
+        {
+          "file": "pore_7CR2__retigabine__seed3_out.pdbqt",
+          "top_pose_distance": 3.246750221375213,
+          "best_of_top3": 3.1776554249949847
+        }
+      ],
+      "spearman_sim_vs_hit": {
+        "rho": -0.10730160352254144,
+        "p": 0.46304396576754336
+      },
+      "similarity_bins": {
+        "sim<0.2": {
+          "n_actives": 48,
+          "n_sets": 48,
+          "mean_matched_auc": 0.4927083333333333,
+          "p_perm": 0.6858628274345131
+        },
+        "0.2<=sim<0.3": {
+          "n_actives": 1,
+          "n_sets": 1
+        },
+        "sim>=0.3": {
+          "n_actives": 0,
+          "n_sets": 0
+        }
+      },
+      "conditions": {
+        "matched_p<=0.0033": false,
+        "persists_in_carbonyl_actives": false,
+        "beats_>=90%_of_other_residue_controls": false,
+        "crystal_ligand_meets_criterion": true
+      },
+      "verdict": "STOP"
+    }
+  },
+  "controls": [
+    {
+      "control": "A:TRP236",
+      "hit_rate_active": 0.14285714285714285,
+      "hit_rate_decoy": 0.36122448979591837,
+      "pooled_auc": 0.39081632653061227,
+      "matched_auc": 0.3908163265306122,
+      "matched_p": 0.9996000799840032
+    },
+    {
+      "control": "A:PHE240",
+      "hit_rate_active": 0.04081632653061224,
+      "hit_rate_decoy": 0.14285714285714285,
+      "pooled_auc": 0.4489795918367347,
+      "matched_auc": 0.4489795918367347,
+      "matched_p": 0.9808038392321535
+    },
+    {
+      "control": "A:LEU243",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.0,
+      "pooled_auc": 0.5,
+      "matched_auc": 0.5,
+      "matched_p": 1.0
+    },
+    {
+      "control": "A:PHE305",
+      "hit_rate_active": 0.14285714285714285,
+      "hit_rate_decoy": 0.09591836734693877,
+      "pooled_auc": 0.523469387755102,
+      "matched_auc": 0.523469387755102,
+      "matched_p": 0.19796040791841632
+    },
+    {
+      "control": "A:PRO308",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.01020408163265306,
+      "pooled_auc": 0.49489795918367346,
+      "matched_auc": 0.49489795918367346,
+      "matched_p": 1.0
+    },
+    {
+      "control": "A:LEU312",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.0,
+      "pooled_auc": 0.5,
+      "matched_auc": 0.5,
+      "matched_p": 1.0
+    },
+    {
+      "control": "B:LEU299",
+      "hit_rate_active": 0.2653061224489796,
+      "hit_rate_decoy": 0.1469387755102041,
+      "pooled_auc": 0.5591836734693878,
+      "matched_auc": 0.5591836734693878,
+      "matched_p": 0.01279744051189762
+    },
+    {
+      "control": "B:ILE300",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.0,
+      "pooled_auc": 0.5,
+      "matched_auc": 0.5,
+      "matched_p": 1.0
+    },
+    {
+      "control": "B:SER303",
+      "hit_rate_active": 0.42857142857142855,
+      "hit_rate_decoy": 0.27755102040816326,
+      "pooled_auc": 0.5755102040816327,
+      "matched_auc": 0.5755102040816327,
+      "matched_p": 0.016596680663867228
+    },
+    {
+      "control": "B:PHE304",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.0,
+      "pooled_auc": 0.5,
+      "matched_auc": 0.5,
+      "matched_p": 1.0
+    },
+    {
+      "control": "D:PHE104",
+      "hit_rate_active": 0.0,
+      "hit_rate_decoy": 0.0,
+      "pooled_auc": 0.5,
+      "matched_auc": 0.5,
+      "matched_p": 1.0
+    },
+    {
+      "control": "anypocket",
+      "hit_rate_active": 0.6530612244897959,
+      "hit_rate_decoy": 0.6346938775510204,
+      "pooled_auc": 0.5091836734693878,
+      "matched_auc": 0.5091836734693878,
+      "matched_p": 0.45310937812437513
+    }
+  ],
+  "occupancy": {
+    "actives": {
+      "onsite_fraction": [
+        0.9112827207140765,
+        0.9583333333333334
+      ],
+      "coverage": [
+        0.8506493506493507,
+        0.8636363636363636
+      ],
+      "centroid_dist": [
+        2.555930296054453,
+        2.337454708925049
+      ],
+      "burial": [
+        5.821315160700009,
+        5.416666666666667
+      ],
+      "n": 49,
+      "share_onsite_ge_0.5": 0.9795918367346939
+    },
+    "decoys": {
+      "onsite_fraction": [
+        0.7495291156524848,
+        0.7241379310344828
+      ],
+      "coverage": [
+        0.7346011131725417,
+        0.7272727272727273
+      ],
+      "centroid_dist": [
+        3.2170862594438105,
+        3.2396953199171454
+      ],
+      "burial": [
+        5.796994615496985,
+        5.78713768115942
+      ],
+      "n": 490,
+      "share_onsite_ge_0.5": 0.936734693877551
+    },
+    "top5pct_all": {
+      "onsite_fraction": [
+        0.7124641675393238,
+        0.7139208173690932
+      ],
+      "coverage": [
+        0.7159090909090908,
+        0.7272727272727273
+      ],
+      "centroid_dist": [
+        3.4961363719880425,
+        3.5558285975975177
+      ],
+      "burial": [
+        5.5624134680574615,
+        5.362068965517242
+      ],
+      "n": 28,
+      "share_onsite_ge_0.5": 0.8214285714285714
+    },
+    "top5pct_decoys": {
+      "onsite_fraction": [
+        0.7018146922630026,
+        0.7037037037037037
+      ],
+      "coverage": [
+        0.712121212121212,
+        0.7272727272727273
+      ],
+      "centroid_dist": [
+        3.5083925957660886,
+        3.5833845748735573
+      ],
+      "burial": [
+        5.480549993810431,
+        5.344827586206897
+      ],
+      "n": 27,
+      "share_onsite_ge_0.5": 0.8148148148148148
+    },
+    "top5pct_actives": {
+      "onsite_fraction": [
+        1.0,
+        1.0
+      ],
+      "coverage": [
+        0.8181818181818182,
+        0.8181818181818182
+      ],
+      "centroid_dist": [
+        3.1652183299808003,
+        3.1652183299808003
+      ],
+      "burial": [
+        7.7727272727272725,
+        7.7727272727272725
+      ],
+      "n": 1,
+      "share_onsite_ge_0.5": 1.0
+    },
+    "n_top5pct": 28,
+    "top5pct_active_count": 1,
+    "spearman_vina_score_vs_onsite_among_decoys": {
+      "rho": -0.08789311768619076,
+      "p": 0.051848155929213664
+    },
+    "matched_onsite_fraction": {
+      "n_sets": 49,
+      "mean_matched_auc": 0.7928571428571427,
+      "ci95": [
+        0.7336734693877551,
+        0.8479591836734693
+      ],
+      "p_perm": 0.0001999600079984003
+    },
+    "matched_coverage": {
+      "n_sets": 49,
+      "mean_matched_auc": 0.7377551020408164,
+      "ci95": [
+        0.662219387755102,
+        0.8092091836734694
+      ],
+      "p_perm": 0.0001999600079984003
+    },
+    "matched_centroid_dist": {
+      "n_sets": 49,
+      "mean_matched_auc": 0.6591836734693877,
+      "ci95": [
+        0.5917857142857141,
+        0.7244897959183674
+      ],
+      "p_perm": 0.0007998400319936012
+    },
+    "matched_burial": {
+      "n_sets": 49,
+      "mean_matched_auc": 0.4622448979591837,
+      "ci95": [
+        0.36630102040816326,
+        0.5591836734693878
+      ],
+      "p_perm": 0.792241551689662
+    },
+    "filtered_score": {
+      "raw_auc": 0.5194710537276135,
+      "filtered_auc": 0.5238442315701791,
+      "paired_difference": 0.004373177842565634,
+      "paired_ci95": [
+        0.001957517700957867,
+        0.007330279050395627
+      ],
+      "matched": {
+        "n_sets": 49,
+        "mean_matched_auc": 0.4857142857142857,
+        "ci95": [
+          0.4061224489795918,
+          0.5755102040816327
+        ],
+        "p_perm": 0.6414717056588682
+      },
+      "share_compounds_with_onsite_pose": 1.0
+    },
+    "conditions": {
+      "filtered_auc>=0.60": false,
+      "matched_p<=0.0033": false,
+      "paired_improvement_CI_above_0": true
+    },
+    "verdict": "STOP"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "family": "E199_Lundbeck",
+ "n": 21,
+ "groups": 1,
+ "matched": 21,
+ "B0_plain": 0.5238095238095238,
+ "evaluable": true,
+ "cw_Wbag": 0.9971428571428572,
+ "plain_Wbag": 0.9971428571428572,
+ "groups_Wbag": {
+  "0": 0.9971428571428572
+ },
+ "cw_Wsingle": 0.9971428571428572,
+ "plain_Wsingle": 0.9971428571428572,
+ "groups_Wsingle": {
+  "0": 0.9971428571428572
+ },
+ "cw_C": 0.9571428571428572,
+ "plain_C": 0.9571428571428572,
+ "groups_C": {
+  "0": 0.9571428571428572
+ },
+ "cw_GF": 0.8247619047619048,
+ "plain_GF": 0.8247619047619048,
+ "groups_GF": {
+  "0": 0.8247619047619048
+ },
+ "ge90_Wbag": 1.0,
+ "ge95_Wbag": 1.0,
+ "median_pct_Wbag": 0.998929742793026,
+ "ge90_C": 1.0,
+ "ge95_C": 0.9523809523809523,
+ "median_pct_C": 0.993958225444502,
+ "reading": "UNINFORMATIVE: W cw-AUC 0.997 >= 0.90, W already ranks this family; C 0.957"
+}

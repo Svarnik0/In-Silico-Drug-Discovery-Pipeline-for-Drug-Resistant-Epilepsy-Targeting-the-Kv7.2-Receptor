@@ -1,0 +1,28 @@
+AROMATIC VALIDATED FEATURE AGGREGATION
+============================================================
+Original interaction groups: 14259
+Groups with >=1 constituent cycle: 14020
+Groups without a detected cycle: 239
+Groups with multiple cycles: 756
+Cycles retained in detailed input: 14847
+Deduplicated interaction groups: 14259
+Pose records: 9991
+Unique compounds: 1111
+
+SELECTED GROUP GEOMETRY
+geometry_class
+intermediate_orientation            4401
+parallel_displaced_plausible        3301
+edge_to_face_candidate              2378
+parallel_large_lateral_offset       2374
+edge_or_t_large_plane_separation    1173
+outside_cycle_centroid_cutoff        389
+unresolved_no_cycle                  239
+parallel_large_plane_separation        4
+
+IMPORTANT:
+Each original ligand-group/protein-residue interaction contributes
+once, even when multiple constituent cycles were detected.
+Cycle-level records are preserved in the original detailed file.
+Geometry labels are exploratory geometric descriptors, not
+experimentally validated interaction energies.

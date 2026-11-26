@@ -1,0 +1,108 @@
+qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HEK293 cells
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the blue fluorescence data.
+Tox21 Assay Protocol Summary:
+
+2,000 HEK293 cells in 5 uL of culture medium containing 10% dialyzed FBS per well were dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (Thermo Scientific). The assay plates were incubated for 4-5 hr at 37C to allow cell attachment to the well bottom, followed by the transfer of 23 nL compound or DMSO vehicle by a pintool work station (Kalypsys, San Diego, CA). After the assay plates were incubated overnight at 37C and 5% CO2, fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.
+qHTS assay to test for compound auto fluorescence at 535 nm (green) in HEK293 cells
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the green fluorescence data.
+Tox21 Assay Protocol Summary:
+
+2,000 HEK293 cells in 5 uL of culture medium containing 10% dialyzed FBS per well were dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (Thermo Scientific). The assay plates were incubated for 4-5 hr at 37C to allow cell attachment to the well bottom, followed by the transfer of 23 nL compound or DMSO vehicle by a pintool work station (Kalypsys, San Diego, CA). After the assay plates were incubated overnight at 37C and 5% CO2, fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.
+qHTS assay to test for compound auto fluorescence at 590 nm (red) in HEK293 cells
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the red fluorescence data.
+Tox21 Assay Protocol Summary:
+
+2,000 HEK293 cells in 5 uL of culture medium containing 10% dialyzed FBS per well were dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (Thermo Scientific). The assay plates were incubated for 4-5 hr at 37C to allow cell attachment to the well bottom, followed by the transfer of 23 nL compound or DMSO vehicle by a pintool work station (Kalypsys, San Diego, CA). After the assay plates were incubated overnight at 37C and 5% CO2, fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.
+qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HEK293 cell free culture
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the blue fluorescence data.
+Tox21 Assay Protocol Summary:
+
+5 uL of culture medium (DMEM containing 10% FBS) per well was dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (ThermoFisher Scientific, Waltham, MA). After 23 nL compound or DMSO vehicle was transferred into assay plate by a pintool work station (Kalypsys, San Diego, CA), fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.
+qHTS assay to test for compound auto fluorescence at 535 nm (green) in HEK293 cell free culture
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the green fluorescence data.
+Tox21 Assay Protocol Summary:
+
+5 uL of culture medium (DMEM containing 10% FBS) per well was dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (ThermoFisher Scientific, Waltham, MA). After 23 nL compound or DMSO vehicle was transferred into assay plate by a pintool work station (Kalypsys, San Diego, CA), fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.
+qHTS assay to test for compound auto fluorescence at 590 nm (red) in HEK293 cell free culture
+U.S. Tox21 Program
+
+National Center for Advancing Translational Sciences [NCATS]
+NIH Chemical Genomics Center [NCGC]
+U.S. Environmental Protection Agency [EPA]
+National Institutes of Environmental Health Sciences [NIEHS]
+National Toxicology Program [NTP]
+U.S. Food and Drug Administration [FDA]
+
+Tox21 Assay Overview:
+
+Compound auto fluorescence often interferes with screening of the compound library against various biological targets and signaling pathways. Some of these compounds may have fluorophoric properties. Such properties may interfere with the assay outputs resulting in false positives and/or negatives. To decrease such complications and ensure the compound activities are relevant in terms of biological response, the Tox21 10K compound library was screened for auto fluorescence.
+
+From the fluorophores used as reporter signals in our screening assays, the auto fluorescence equivalencies of compounds against three fluorophores have been evaluated: Triamterene, Fluorescein and Rose Bengal sodium for blue, green and red fluorescence, respectively. The fluorescence intensities were measured using Excitation/Emission wavelengths at 405/460nm, 485/535nm and 540/590nm for blue, green and red labels, respectively. This assay includes the red fluorescence data.
+Tox21 Assay Protocol Summary:
+
+5 uL of culture medium (DMEM containing 10% FBS) per well was dispensed into black wall/clear bottom 1536-well plates using a Multidrop Combi Dispenser (ThermoFisher Scientific, Waltham, MA). After 23 nL compound or DMSO vehicle was transferred into assay plate by a pintool work station (Kalypsys, San Diego, CA), fluorescence intensities in the assay plates were measured by an Envision (PerkinElmer, Shelton, CT) plate reader using three labels for measuring blue, green and red fluorescence at excitations 460, 535 and 590nm respectively.

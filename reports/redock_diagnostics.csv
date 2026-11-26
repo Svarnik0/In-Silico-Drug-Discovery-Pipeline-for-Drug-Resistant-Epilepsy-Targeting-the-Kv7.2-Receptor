@@ -1,0 +1,7 @@
+site,seed,crystal_score_only,crystal_local_only,local_only_rmsd_moved,top_mode_score,n_modes,top1_rmsd,best_top3_rmsd,best_rmsd_any_mode,rank_of_best_rmsd_mode,score_gap_top_minus_best_rmsd_mode
+pore_7CR2,1,-6.44,-7.614,0.72,-8.182,20,4.36,0.94,0.94,3,0.27
+pore_7CR2,2,-6.44,-7.614,0.72,-8.057,20,5.07,0.98,0.98,2,0.01
+pore_7CR2,3,-6.44,-7.614,0.72,-7.963,20,1.87,0.95,0.95,3,0.06
+pore_7CR7,1,-5.331,-7.134,0.87,-8.14,20,5.58,4.69,1.0,14,0.69
+pore_7CR7,2,-5.331,-7.134,0.87,-8.157,20,5.48,4.85,1.36,11,0.62
+pore_7CR7,3,-5.331,-7.134,0.87,-8.1,20,5.49,4.55,1.42,9,0.59

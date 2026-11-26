@@ -1,0 +1,29 @@
+{
+  "cluster_cutoff": 0.6,
+  "seed": 2026,
+  "n_positives": 793,
+  "n_negatives": 59916,
+  "positive_clusters": 365,
+  "checks": {
+    "locked_positives>=100": {
+      "value": 317,
+      "pass": true
+    },
+    "locked_positive_clusters>=20": {
+      "value": 177,
+      "pass": true
+    },
+    "min_dev_fold_positives>=40": {
+      "value": 95,
+      "pass": true
+    },
+    "locked_positives_with_sim>=0.7_to_dev<=10%": {
+      "value": 0.04416403785488959,
+      "pass": true
+    }
+  },
+  "novel_stratum_locked": 97,
+  "prevalence": 0.0026057800336219622,
+  "all_checks_pass": true,
+  "sha256": "1a11f967d787746f80a3abfca2d7ead921cd189b2192330cfe879da7404752e6"
+}

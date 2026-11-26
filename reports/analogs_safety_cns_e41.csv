@@ -1,0 +1,3 @@
+cid,smiles,pgp_p,pgp_flag,far_PGP,herg_p,herg_flag,far_HERG,dili_p,dili_flag,far_DILI,abcb1_p,abcb1_flag,far_ABCB1,abcg2_p,abcg2_flag,far_ABCG2,efflux_votes
+Z1176895212,Cc1nn(C)cc1-c1csc(Nc2ccccn2)n1,0.004,False,True,0.112,False,False,0.999,True,True,0.626,True,True,1.0,True,True,2/3
+Z1168422669,c1ccc(Nc2nc(C3CC3)cs2)nc1,0.002,False,True,0.148,False,False,0.991,True,True,0.024,False,True,1.0,True,True,1/3

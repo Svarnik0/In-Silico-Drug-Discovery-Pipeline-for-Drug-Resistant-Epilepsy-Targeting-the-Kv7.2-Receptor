@@ -1,0 +1,40 @@
+{
+ "cap": 5.45,
+ "zones": [
+  {
+   "lo": -99,
+   "hi": 2,
+   "lean": "UNCERTAIN",
+   "band": "MID",
+   "bands": [
+    "<2"
+   ],
+   "lift": -0.30833333333333335,
+   "n_series_min": 1
+  },
+  {
+   "lo": 2,
+   "hi": 4,
+   "lean": "INACTIVE-LEANING",
+   "band": "LOW",
+   "bands": [
+    "2-3",
+    "3-4"
+   ],
+   "lift": -0.2744759675559172,
+   "n_series_min": 6
+  },
+  {
+   "lo": 4,
+   "hi": 5.45,
+   "lean": "ACTIVE-LEANING",
+   "band": "WINDOW",
+   "bands": [
+    "4-5",
+    "5-5.45"
+   ],
+   "lift": 0.12999911414524837,
+   "n_series_min": 5
+  }
+ ]
+}

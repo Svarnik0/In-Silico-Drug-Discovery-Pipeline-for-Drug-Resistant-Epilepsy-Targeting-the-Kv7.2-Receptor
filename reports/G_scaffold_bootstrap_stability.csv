@@ -1,0 +1,2 @@
+evaluation,n_compounds,n_scaffold_groups,roc_auc,roc_auc_ci95_low,roc_auc_ci95_high,pr_auc,pr_auc_ci95_low,pr_auc_ci95_high,valid_replicates,resampling_unit
+pooled_oof_3_4,1059,43,0.7220138457251859,0.6576536905529308,0.8021626718886251,0.40043116413149515,0.2710837761382225,0.5532010783632808,2000,Murcko scaffold group

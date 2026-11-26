@@ -1,0 +1,33 @@
+{
+  "input_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\model_G_class_weight_predictions.csv",
+  "folds_used": [
+    3,
+    4
+  ],
+  "features": [
+    "similarity",
+    "pore_favorable",
+    "ser303_feature",
+    "multipose_fraction",
+    "vsd_favorable"
+  ],
+  "number_of_compounds": 1059,
+  "number_of_confirmed_positives": 97,
+  "number_of_unlabeled_training_candidates": 962,
+  "bagging_repetitions": 100,
+  "nnpu_assumed_priors": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "nnpu_epochs": 500,
+  "device": "cpu",
+  "methods": [
+    "Supervised Model G",
+    "Elkan-Noto PU",
+    "Bagging PU",
+    "nnPU"
+  ],
+  "note": "Computational decoys were treated as unlabeled during PU training. Their original labels were retained for held-out evaluation only. nnPU priors are sensitivity-analysis assumptions. The standard PU population assumptions may not hold for computationally generated decoys. Folds 0-2 were not used."
+}

@@ -1,0 +1,17 @@
+model,number_of_pharmacophores,pharmacophores,features
+PV_only_Vina,0,None,vina_score
+PV_Vina_S303,1,S303,vina_score;s303_hb
+PV_Vina_L299,1,L299,vina_score;l299_hb
+PV_Vina_W236,1,W236,vina_score;w236_hb
+PV_Vina_F305,1,F305,vina_score;f305_hb
+PV_Vina_S303_L299,2,S303+L299,vina_score;s303_hb;l299_hb
+PV_Vina_S303_W236,2,S303+W236,vina_score;s303_hb;w236_hb
+PV_Vina_S303_F305,2,S303+F305,vina_score;s303_hb;f305_hb
+PV_Vina_L299_W236,2,L299+W236,vina_score;l299_hb;w236_hb
+PV_Vina_L299_F305,2,L299+F305,vina_score;l299_hb;f305_hb
+PV_Vina_W236_F305,2,W236+F305,vina_score;w236_hb;f305_hb
+PV_Vina_S303_L299_W236,3,S303+L299+W236,vina_score;s303_hb;l299_hb;w236_hb
+PV_Vina_S303_L299_F305,3,S303+L299+F305,vina_score;s303_hb;l299_hb;f305_hb
+PV_Vina_S303_W236_F305,3,S303+W236+F305,vina_score;s303_hb;w236_hb;f305_hb
+PV_Vina_L299_W236_F305,3,L299+W236+F305,vina_score;l299_hb;w236_hb;f305_hb
+PV_Vina_S303_L299_W236_F305,4,S303+L299+W236+F305,vina_score;s303_hb;l299_hb;w236_hb;f305_hb

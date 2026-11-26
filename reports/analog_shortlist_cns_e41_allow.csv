@@ -1,0 +1,4 @@
+cid,smiles,sim_ref,ref_cid,ref_chemotype,ref_tier,ref_pc_active,score_C2,n_flags,bbb_votes,dili_flag,ref_smiles
+Z1176895212,Cc1nn(C)cc1-c1csc(Nc2ccccn2)n1,0.588,556143,21,1,True,0.07936868463775323,0,2/2,True,Cc1nc(C)c(-c2csc(Nc3ccccn3)n2)s1
+Z1168422669,c1ccc(Nc2nc(C3CC3)cs2)nc1,0.521,556143,21,1,True,0.335084227550762,0,2/2,True,Cc1nc(C)c(-c2csc(Nc3ccccn3)n2)s1
+Z119815512,CC(C)c1nnc(NC(=O)c2ccccn2)s1,0.5,16014365,1,1,True,0.14130762897955834,0,2/2,True,CC(C)c1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3)ncc2Cl)s1

@@ -1,0 +1,6 @@
+source,institution,rows,compounds,ec50_le_10uM,inactive_gt_30uM,in_chembl_set,new_positives,new_murcko_scaffolds,new_clusters_0.5,kcnq2_homomer,ic50_only
+US20240101531,Xenon Pharmaceuticals,427,419,210,13,0,210,110,12,0,0
+US20240336571,Icagen,53,49,49,0,0,49,22,6,49,0
+US20240316020,Icagen,41,31,31,0,0,31,16,3,31,0
+US11365181,SHANGHAI ZHIMENG BIOPHARMA INC.,17,17,15,1,17,0,0,0,17,0
+US20240366536,Bsense Bio Therapeutics,14,14,0,0,0,0,0,0,0,14

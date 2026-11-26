@@ -1,0 +1,36 @@
+{
+  "candidate": "C2",
+  "params": {
+    "lr": 0.05,
+    "leaves": 15,
+    "iters": 300
+  },
+  "uses_chembl": false,
+  "variants_run": true,
+  "best_params": {
+    "C1": {
+      "C": 0.01
+    },
+    "C2": {
+      "lr": 0.05,
+      "leaves": 15,
+      "iters": 300
+    },
+    "C3": {
+      "lr": 0.05,
+      "leaves": 15,
+      "iters": 300,
+      "base": "C2"
+    },
+    "V1": {
+      "lr": 0.05,
+      "leaves": 15,
+      "iters": 300
+    },
+    "V2": {
+      "lr": 0.05,
+      "leaves": 15,
+      "iters": 300
+    }
+  }
+}

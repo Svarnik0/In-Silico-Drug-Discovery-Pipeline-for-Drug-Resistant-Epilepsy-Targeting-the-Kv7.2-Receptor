@@ -1,0 +1,15 @@
+source,institution,channel,compound_no,name,smiles,ec50_as_printed,ec50_uM
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",3,"N-(5-cyano-3-cyclobutylpyrazolo[1,5-a]pyridin-2-yl)-3,3-dimethylbutanamide",C(#N)C1=CC=2N(C=C1)N=C(C2C2CCC2)NC(CC(C)(C)C)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",14,"N-(3-(4-fluorophenyl)-5-(trifluoromethyl)pyrazolo[1,5-a]pyridin-2-yl)-3-hydroxy-3-methylbutanamide",FC1=CC=C(C=C1)C=1C(=NN2C1C=C(C=C2)C(F)(F)F)NC(CC(C)(C)O)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",57,"N-(3-cyclobutyl-5-(2-hydroxypropan-2-yl)pyrazolo[1,5-a]pyridin-2-yl)-3,3-dimethylbutanamide",C1(CCC1)C=1C(=NN2C1C=C(C=C2)C(C)(C)O)NC(CC(C)(C)C)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",88,"N-(3-(tert-butyl)-5-cyanopyrazolo[1,5-a]pyridin-2-yl)-3,3-dimethylbutanamide",C(C)(C)(C)C=1C(=NN2C1C=C(C=C2)C#N)NC(CC(C)(C)C)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",89,"N-(3-(tert-butyl)-5-cyanopyrazolo[1,5-a]pyridin-2-yl)-4,4,4-trifluoro-3,3-dimethylbutanamide",C(C)(C)(C)C=1C(=NN2C1C=C(C=C2)C#N)NC(CC(C(F)(F)F)(C)C)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",90,"(R)-N-(3-(tert-butyl)-5-cyanopyrazolo[1,5-a]pyridin-2-yl)-2-(2,2,3,3-tetrafluorocyclobutyl)acetamide",C(C)(C)(C)C=1C(=NN2C1C=C(C=C2)C#N)NC(C[C@H]2C(C(C2)(F)F)(F)F)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",91,"N-(3-cyanopyrazolo[1,5-a]pyridin-2-yl)-3,3-dimethylbutanamide",C(#N)C=1C(=NN2C1C=CC=C2)NC(CC(C)(C)C)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",92,"ethyl 2-(3,3-dimethylbutanamido)pyrazolo[1,5-a]pyridine-3-carboxylate",C(C)OC(=O)C=1C(=NN2C1C=CC=C2)NC(CC(C)(C)C)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",93,"N-(3-(2-hydroxypropan-2-yl)pyrazolo[1,5-a]pyridin-2-yl)-3,3-dimethylbutanamide",OC(C)(C)C=1C(=NN2C1C=CC=C2)NC(CC(C)(C)C)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",94,"(S)-N-(5-cyano-3-cyclobutylpyrazolo[1,5-a]pyridin-2-yl)-2-(2,2,3,3-tetrafluorocyclobutyl)acetamide",C(#N)C1=CC=2N(C=C1)N=C(C2C2CCC2)NC(C[C@@H]2C(C(C2)(F)F)(F)F)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",95,"(S)-N-(3-cyclobutyl-5-(2-hydroxypropan-2-yl)pyrazolo[1,5-a]pyridin-2-yl)-2-(2,2,3,3-tetrafluorocyclobutyl)acetamide",C1(CCC1)C=1C(=NN2C1C=C(C=C2)C(C)(C)O)NC(C[C@@H]2C(C(C2)(F)F)(F)F)=O,***,1.0
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",96,"(R)-N-(5-cyano-3-cyclobutylpyrazolo[1,5-a]pyridin-2-yl)-2-(2,2,3,3-tetrafluorocyclobutyl)acetamide",C(#N)C1=CC=2N(C=C1)N=C(C2C2CCC2)NC(C[C@H]2C(C(C2)(F)F)(F)F)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",97,"N-(5-cyano-3-cyclobutylpyrazolo[1,5-a]pyridin-2-yl)-2-(1-(trifluoromethyl)cyclopropyl)acetamide",C(#N)C1=CC=2N(C=C1)N=C(C2C2CCC2)NC(CC2(CC2)C(F)(F)F)=O,NC,
+WO2023133256,Biohaven,"Kv7.2/7.3 (Tl flux, HEK)",98,"(R)-N-(3-cyclobutyl-5-(2-hydroxypropan-2-yl)pyrazolo[1,5-a]pyridin-2-yl)-2-(2,2,3,3-tetrafluorocyclobutyl)acetamide",C1(CCC1)C=1C(=NN2C1C=C(C=C2)C(C)(C)O)NC(C[C@H]2C(C(C2)(F)F)(F)F)=O,***,1.0

@@ -1,0 +1,27 @@
+{
+  "experiment": "Apo TRP236 steric overlap against existing 7CR2 poses",
+  "folds": [
+    3,
+    4
+  ],
+  "descriptor": "Sum over ligand/TRP236 heavy-atom pairs of max(0, r_vdw_ligand + r_vdw_TRP236 - distance - 0.4 A)",
+  "tolerance_A": 0.4,
+  "pose_selection": "First-ranked pose in each existing Vina PDBQT file",
+  "apo_structure": "7CR0",
+  "reference_frame": "7CR2 whole-tetramer alignment",
+  "n_compounds": 1067,
+  "n_actives": 97,
+  "n_decoys": 970,
+  "mean_overlap_active": 21.804230341832803,
+  "mean_overlap_decoy": 19.70473692134222,
+  "auc_active_vs_decoy": 0.4214581783398873,
+  "auc_interpretation": "Higher means actives tend to have less apo-TRP236 overlap.",
+  "two_sided_cluster_permutation_p": 0.009198160367926415,
+  "cluster_bootstrap_ci95": [
+    0.3730363485106728,
+    0.4742237344621855
+  ],
+  "n_clusters": 11,
+  "n_permutations": 5000,
+  "n_bootstrap_valid": 2000
+}

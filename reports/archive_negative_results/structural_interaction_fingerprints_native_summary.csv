@@ -1,0 +1,2 @@
+ligand_heavy_atoms,receptor_heavy_atoms,minimum_distance_A,atom_pairs_le5A,expected_residues,observed_residues,matched_expected_residues,missing_expected_residues,additional_observed_residues
+22,6144,2.966258905763829,215,13,13,13,0,0

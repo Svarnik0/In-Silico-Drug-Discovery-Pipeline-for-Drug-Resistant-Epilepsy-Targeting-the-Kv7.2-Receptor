@@ -1,0 +1,3 @@
+comparison,delta_roc_auc,ci95_low_compound_bootstrap,ci95_high_compound_bootstrap,bootstrap_replicates,resampling_unit
+H_G_plus_7CR7 minus D_similarity_vina_multipose,-0.015081305133382905,-0.04371452864278885,0.015389786374747678,2000,compound (label-stratified; not scaffold-clustered)
+H_G_plus_7CR7 minus G_D_plus_VSD,-0.03374428738441937,-0.053154160909767344,-0.014068710808800114,2000,compound (label-stratified; not scaffold-clustered)

@@ -1,0 +1,4 @@
+comparison,delta_roc_auc,ci95_low_compound_bootstrap,ci95_high_compound_bootstrap,bootstrap_replicates,resampling_unit
+E_similarity_VSD minus D_similarity_vina_multipose,-0.04226804123711336,-0.07813928153895199,-0.007282920607928555,2000,compound (label-stratified; not scaffold-clustered)
+F_similarity_pore_VSD minus D_similarity_vina_multipose,-0.01160590923583793,-0.04936922095865673,0.027645605271548423,2000,compound (label-stratified; not scaffold-clustered)
+G_D_plus_VSD minus D_similarity_vina_multipose,0.018662982251036464,-0.007239876713784577,0.04559862897226048,2000,compound (label-stratified; not scaffold-clustered)

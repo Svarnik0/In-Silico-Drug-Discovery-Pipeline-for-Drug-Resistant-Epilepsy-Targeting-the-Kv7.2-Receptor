@@ -1,0 +1,17 @@
+{
+  "spearman_all": 0.6871685395904104,
+  "best_descriptor": 0.7475,
+  "descriptor_resid": {
+    "vsd_7CR1": 0.7851017992424242,
+    "pore_7CR2": 0.91441351010101
+  },
+  "style_cwauc": 1.0,
+  "style_tracks": {
+    "vsd_7CR1": 0.11538417509679419,
+    "pore_7CR2": 0.15980053668539826
+  },
+  "style_resid": {
+    "vsd_7CR1": 0.9442433712121213,
+    "pore_7CR2": 0.5466026672979798
+  }
+}

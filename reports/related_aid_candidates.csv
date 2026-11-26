@@ -1,0 +1,53 @@
+aid,name,source,n_active,n_inactive,query
+720551,qHTS for Inhibitors of KCHN2 3.1: Wildtype qHTS,NCGC,1267,341674,hERG thallium flux
+602410,Primary cell-based screen for identification of compounds that inhibit the two-pore domain potassium channel KCNK3,Johns Hopkins Ion Channel Center,2841,336839,ion channel fluorescence thallium primary screen
+720553,qHTS for Inhibitors of KCHN2 3.1: Mutant qHTS,NCGC,3260,336043,hERG thallium flux
+2648,Primary cell-based high-throughput screening assay for identification of compounds that potentiate/activate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,1082,304529,thallium flux Johns Hopkins Ion Channel Center
+1511,Primary cell-based high-throughput screening assay for identification of compounds that protect hERG from block by proarrhythmic agents,Johns Hopkins Ion Channel Center,1552,304058,thallium flux Johns Hopkins Ion Channel Center
+2239,Primary cell-based high-throughput screening assay for identification of compounds that potentiate KCNQ2 potassium channels,Johns Hopkins Ion Channel Center,1644,303956,thallium flux Johns Hopkins Ion Channel Center
+1672,Primary cell-based high-throughput screening assay for identification of compounds that inhibit/block inward-rectifying potassium ion channel Kir2.1,Johns Hopkins Ion Channel Center,2592,303019,thallium flux Johns Hopkins Ion Channel Center
+2156,Primary cell-based high-throughput screening assay for identification of compounds that inhibit KCNQ2 potassium channels,Johns Hopkins Ion Channel Center,3405,302205,thallium flux Johns Hopkins Ion Channel Center
+488922,Primary cell-based screen for identification of compounds that inhibit the two-pore domain potassium channel KCNK9,Johns Hopkins Ion Channel Center,3794,301819,ion channel fluorescence thallium primary screen
+2642,Primary cell-based high-throughput screening assay for identification of compounds that inhibit KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,3878,301736,thallium flux Johns Hopkins Ion Channel Center
+492993,Specificity screen against Kir2.1 for compounds that modulate the two-pore domain potassium channel (KCNK9),Johns Hopkins Ion Channel Center,197,4718,Kir2.1 thallium
+588834,qHTS Assay for Small Molecule Inhibitors of the Human hERG Channel Activity,NCGC,607,3638,hERG thallium flux
+492997,Second counter screen for compounds that modulate the two-pore domain potassium channel (KCNK9),Johns Hopkins Ion Channel Center,1981,2934,ion channel fluorescence thallium primary screen
+492992,Confirmatory screen for identification of compounds that inhibit the two-pore domain potassium channel (KCNK9),Johns Hopkins Ion Channel Center,2094,2820,ion channel fluorescence thallium primary screen
+493184,Secondary automated electrophysiology assay of compounds that potentiate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,26,2409,ion channel fluorescence thallium primary screen
+1839,Counter screen for compounds that protect hERG from block by proarrhythmic agents,Johns Hopkins Ion Channel Center,216,2189,thallium flux Johns Hopkins Ion Channel Center
+743120,Confirmed inhibitors/blockers of inward-rectifying potassium ion channel Kir2.1,1043,172,2092,Kir2.1 thallium
+493006,Counter screen assay of the parental CHO cells for identification of compounds that potentiate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,757,1678,thallium flux Johns Hopkins Ion Channel Center
+1835,Confirmatory screen for compounds that protect hERG from block by proarrhythmic agents,Johns Hopkins Ion Channel Center,749,1656,thallium flux Johns Hopkins Ion Channel Center
+493009,Specificity screen assay against KCNQ2 for identification of compounds that potentiate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,836,1599,thallium flux Johns Hopkins Ion Channel Center
+651747,Counter screen assay for identification of compounds that inhibit the two-pore domain potassium channel KCNK3 [Primary Screening] in non-induced KCNK3 cells,Johns Hopkins Ion Channel Center,950,1441,ion channel fluorescence thallium primary screen
+493007,Validation assay for identification of compounds that potentiate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,1024,1411,thallium flux Johns Hopkins Ion Channel Center
+588366,Counter screen assay of the parental CHO cells for identification of compounds that inhibit KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,326,1227,thallium flux Johns Hopkins Ion Channel Center
+493029,Counter screen against parental CHO cells for compounds that inhibit KCNQ2 potassium channels,Johns Hopkins Ion Channel Center,142,860,ion channel fluorescence thallium primary screen
+493026,Specificity screen against KCNQ1 for compounds that inhibit KCNQ2 potassium channels,Johns Hopkins Ion Channel Center,149,853,ion channel fluorescence thallium primary screen
+2558,Mode of action - Automated patch clamp assay for KCNQ2 potentiators on Retigabine insensitive KCNQ2 Mutant W236L cell line,Johns Hopkins Ion Channel Center,91,845,KCNQ2 potentiator
+493186,Specificity screen assay against KCNQ1/E1 for identification of compounds that potentiate KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,13,509,thallium flux Johns Hopkins Ion Channel Center
+651746,Specificity screen against KCNQ2 for identification of compounds that inhibit KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,1095,458,thallium flux Johns Hopkins Ion Channel Center
+493025,Confirmatory screen for compounds that inhibit KCNQ2 potassium channels,Johns Hopkins Ion Channel Center,569,434,thallium flux Johns Hopkins Ion Channel Center
+652147,Specificity screen against KCNQ1/KCNE1 for identification of compounds that inhibit KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,1203,350,thallium flux Johns Hopkins Ion Channel Center
+588353,Validation (re-confirmation) assay for identification of compounds that inhibit KCNQ1 potassium channels,Johns Hopkins Ion Channel Center,1449,104,thallium flux Johns Hopkins Ion Channel Center
+2654,Dose response of Retigabine-insensitive compounds that potentiate KCNQ2 potassium channel,Johns Hopkins Ion Channel Center,31,55,KCNQ2 potentiator
+588760,SAR Analysis for the identification of selective inhibitors of the two-pore domain potassium channel KCNK9 in Kir2.1 expressing cells: FluxOR Assay CRC 3,Johns Hopkins Ion Channel Center,1,42,Kir2.1 thallium
+540322,SAR analysis for compounds that inhibit the two-pore domain potassium channel KCNK9 II,Johns Hopkins Ion Channel Center,66,40,thallium flux Johns Hopkins Ion Channel Center
+624350,Fluorescent assay for compounds that inhibit/block inward-rectifying potassium ion channel Kir2.1,Johns Hopkins Ion Channel Center,25,39,Kir2.1 thallium
+1796865,"Acute APOL1 Thallium Assay from US Patent US20230271945A1: ""INHIBITORS OF APOL1 AND METHODS OF USING SAME""",BindingDB,106,23,thallium flux potassium channel
+2603,Mode of action assay-Automated electrophysiology assay of compounds that potentiate KCNQ2 potassium channel,Johns Hopkins Ion Channel Center,36,20,KCNQ2 potentiator
+623881,SAR Analysis for the identification of selective inhibitors of the two-pore domain potassium channel KCNK9 in Kir2.1 expressing cells: FluxOR Assay CRC 4,Johns Hopkins Ion Channel Center,6,19,Kir2.1 thallium
+651638,Confirmation assay for identification of compounds that inhibit the two-pore domain potassium channel KCNK3 [Primary Screening],Johns Hopkins Ion Channel Center,2372,19,ion channel fluorescence thallium primary screen
+493113,Mode of action assay-SAR analysis for compounds that activate KCNQ2 potassium channels on automated patch clamp,Johns Hopkins Ion Channel Center,12,17,KCNQ2 potentiator
+504837,SAR analysis for compounds that inhibit KCNQ2 potassium channels on automated electrophysiological assay,Johns Hopkins Ion Channel Center,13,17,thallium flux Johns Hopkins Ion Channel Center
+588426,"SAR analysis for compounds that inhibit KCNQ2 potassium channels on automated electrophysiological assay, CRC2",Johns Hopkins Ion Channel Center,50,14,thallium flux Johns Hopkins Ion Channel Center
+602271,SAR analysis for compounds that inhibit KCNQ2 potassium channels in an automated electrophysiological assay,Johns Hopkins Ion Channel Center,7,10,thallium flux Johns Hopkins Ion Channel Center
+588724,SAR analysis for compounds that inhibit the two-pore domain potassium channel KCNK9 III,Johns Hopkins Ion Channel Center,35,8,thallium flux Johns Hopkins Ion Channel Center
+1919391,"thallium-flux assay from US Patent US11632953B2: ""Method for controlling hematophagous or sap-feeding arthropods""",BindingDB,7,7,thallium flux potassium channel
+652152,SAR analysis for compounds that inhibit KCNQ2 potassium channels in an automated electrophysiological assay,Johns Hopkins Ion Channel Center,6,4,thallium flux Johns Hopkins Ion Channel Center
+493044,Mode of action assay-Dose response assay for the identification of selective activators of KCNQ2 potassium channels in the KCNQ1 expressing cells on automated p,Johns Hopkins Ion Channel Center,1,4,KCNQ2 potentiator
+652212,SAR Analysis for the identification of inhibitors of the two-pore domain potassium channel TASK1 (KCNK3),Johns Hopkins Ion Channel Center,94,4,ion channel fluorescence thallium primary screen
+493042,Mode of action assay-Dose response assay for the identification of selective activators of KCNQ2 potassium channels in the KCNQ1/KCNE1 expressing cells on autom,Johns Hopkins Ion Channel Center,2,3,KCNQ2 potentiator
+623887,SAR analysis for compounds that inhibit the two-pore domain potassium channel KCNK9 4,Johns Hopkins Ion Channel Center,23,2,ion channel fluorescence thallium primary screen
+504416,Mode of action assay- Specificity dose response assay for the KCNQ2 activators in the KCNQ4 expressing cells by the Tl flux,Johns Hopkins Ion Channel Center,4,1,thallium flux Johns Hopkins Ion Channel Center
+1804670,"Thallium Flux Assay from US Patent US10723723B2: ""Substituted bicycle heterocyclic derivatives useful as ROMK channel inhibitors""",BindingDB,171,1,thallium flux potassium channel

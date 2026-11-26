@@ -1,0 +1,19 @@
+run,descriptor,auc_K_vs_P,ci_low,ci_high,excludes_0.5,direction
+all K,TPSA,0.6850759261050392,0.42539928993594345,0.8289260016025641,False,higher in K
+all K,NumHAcceptors,0.7059435148466969,0.4785007763909367,0.8497755354770241,False,higher in K
+all K,MolWt,0.613816616694071,0.3496897768388184,0.7924176721364219,False,higher in K
+all K,MolLogP,0.4641648128445691,0.3671156718430602,0.6036887480736733,False,lower in K
+all K,NOCount,0.6475481187735758,0.39455096084071495,0.7933698050528892,False,higher in K
+all K,fr_sulfone,0.6892349356804333,0.4952751756440281,0.8421501031086407,False,higher in K
+all K,HeavyAtomCount,0.5986313956862366,0.36455717352647476,0.7304563500081787,False,higher in K
+all K,NumRotatableBonds,0.609754328271593,0.3991680561390541,0.7493170096650222,False,higher in K
+all K,NumAromaticRings,0.5640535835187156,0.3408295855574233,0.6973414390930278,False,higher in K
+K without its largest cluster (17 compounds),TPSA,0.5265847156398105,0.4077120201894317,0.633915678347833,False,higher in K
+K without its largest cluster (17 compounds),NumHAcceptors,0.5528361966824644,0.44984960635536336,0.6457043241394854,False,higher in K
+K without its largest cluster (17 compounds),MolWt,0.43694460900473936,0.33126880284824206,0.5523696088028766,False,lower in K
+K without its largest cluster (17 compounds),MolLogP,0.5179946682464455,0.3877883553243182,0.642276839672286,False,higher in K
+K without its largest cluster (17 compounds),NOCount,0.48359745260663506,0.37916161492128325,0.601247474922281,False,lower in K
+K without its largest cluster (17 compounds),fr_sulfone,0.5266587677725119,0.49398693943596855,0.5762888226045135,False,higher in K
+K without its largest cluster (17 compounds),HeavyAtomCount,0.44757109004739337,0.34075177453775557,0.5562547903481916,False,lower in K
+K without its largest cluster (17 compounds),NumRotatableBonds,0.4696756516587678,0.37367920116655734,0.5775731148564038,False,lower in K
+K without its largest cluster (17 compounds),NumAromaticRings,0.4350562796208531,0.31269130133489437,0.5486710836902459,False,lower in K

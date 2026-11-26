@@ -1,0 +1,3 @@
+comparison,delta_roc_auc,ci95_low_scaffold_bootstrap,ci95_high_scaffold_bootstrap,valid_replicates,resampling_unit
+K_structure_consensus minus G_D_plus_VSD,-0.004093705124632918,-0.031759321127817354,0.020315247220194625,1000,Murcko scaffold group
+K_structure_consensus minus J_G_plus_four_HB_frequencies,0.006697815976166477,-0.021417959255139465,0.028752645491654898,1000,Murcko scaffold group

@@ -1,0 +1,28 @@
+{
+  "site": "pore_7CR0",
+  "pdb_id": "7CR0",
+  "ligand": "FBX",
+  "ligand_chain": "A",
+  "chains_kept": [
+    "A",
+    "B",
+    "D"
+  ],
+  "center": [
+    118.933,
+    135.938,
+    102.717
+  ],
+  "size": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "ligand_extent_A": [
+    7.247,
+    9.03,
+    8.45
+  ],
+  "n_contact_residues": 11,
+  "note": "Transferred 7CR2 retigabine coordinates using whole-tetramer alignment. Apo receptor coordinates preserved."
+}

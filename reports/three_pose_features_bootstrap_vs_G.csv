@@ -1,0 +1,4 @@
+comparison,n_matched,n_active,delta_roc_auc,ci95_low_compound_bootstrap,ci95_high_compound_bootstrap,bootstrap_replicates,resampling_unit
+Gaussian_distance_best_pose minus Model_G,1059,97,-0.026234005615448863,-0.08580384508219575,0.039423612748354986,2000,"compound, label-stratified"
+Constrained_Vina_2plus minus Model_G,239,26,-0.30272661610689766,-0.46164454676778627,-0.14515845070422542,2000,"compound, label-stratified"
+Native_contact_Jaccard minus Model_G,1059,97,-0.03950103950103945,-0.12056966264440497,0.04323065134920796,2000,"compound, label-stratified"

@@ -1,0 +1,25 @@
+aid,role,comparison,group_a,group_b,p,bonferroni_hit
+720551,unrelated,positives vs negatives,7/476 (1.5%),149/35950 (0.4%),0.0045798188804467245,False
+720551,unrelated,patch-clamp passers vs failers (positives),0/25 (0.0%),0/9 (0.0%),1.0,False
+720551,unrelated,thiocarbonyl vs other (positives),5/120 (4.2%),2/356 (0.6%),0.012753084263724639,False
+602410,unrelated,positives vs negatives,6/476 (1.3%),309/35950 (0.9%),0.312884960766148,False
+602410,unrelated,patch-clamp passers vs failers (positives),0/25 (0.0%),0/9 (0.0%),1.0,False
+602410,unrelated,thiocarbonyl vs other (positives),0/120 (0.0%),6/356 (1.7%),0.34466250043508573,False
+2648,kcnq_family,positives vs negatives,169/476 (35.5%),74/35950 (0.2%),2.0836074911844703e-270,True
+2648,kcnq_family,patch-clamp passers vs failers (positives),1/25 (4.0%),1/9 (11.1%),0.4652406417112299,False
+2648,kcnq_family,thiocarbonyl vs other (positives),94/120 (78.3%),75/356 (21.1%),2.964148958716044e-29,True
+1511,unrelated,positives vs negatives,152/476 (31.9%),146/35950 (0.4%),5.977406693852306e-211,True
+1511,unrelated,patch-clamp passers vs failers (positives),2/25 (8.0%),0/9 (0.0%),1.0,False
+1511,unrelated,thiocarbonyl vs other (positives),85/120 (70.8%),67/356 (18.8%),6.744169995489077e-25,True
+1672,unrelated,positives vs negatives,6/476 (1.3%),292/35950 (0.8%),0.2939522457131821,False
+1672,unrelated,patch-clamp passers vs failers (positives),0/25 (0.0%),1/9 (11.1%),0.2647058823529412,False
+1672,unrelated,thiocarbonyl vs other (positives),2/120 (1.7%),4/356 (1.1%),0.6448363358785991,False
+2156,kcnq_family,positives vs negatives,0/476 (0.0%),362/35950 (1.0%),0.01697220881969464,False
+2156,kcnq_family,patch-clamp passers vs failers (positives),0/25 (0.0%),0/9 (0.0%),1.0,False
+2156,kcnq_family,thiocarbonyl vs other (positives),0/120 (0.0%),0/356 (0.0%),1.0,False
+488922,unrelated,positives vs negatives,13/476 (2.7%),463/35950 (1.3%),0.012397219327927965,False
+488922,unrelated,patch-clamp passers vs failers (positives),1/25 (4.0%),0/9 (0.0%),1.0,False
+488922,unrelated,thiocarbonyl vs other (positives),0/120 (0.0%),13/356 (3.7%),0.0453735754412936,False
+2642,kcnq_family,positives vs negatives,13/476 (2.7%),462/35950 (1.3%),0.012252321205257578,False
+2642,kcnq_family,patch-clamp passers vs failers (positives),2/25 (8.0%),0/9 (0.0%),1.0,False
+2642,kcnq_family,thiocarbonyl vs other (positives),4/120 (3.3%),9/356 (2.5%),0.745907818798532,False

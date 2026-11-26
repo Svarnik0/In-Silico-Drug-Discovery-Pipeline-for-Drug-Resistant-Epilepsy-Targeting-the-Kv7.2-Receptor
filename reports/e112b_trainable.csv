@@ -1,0 +1,111 @@
+compound_id,smiles,label,borderline,assay_type,family,class_tag,ik14,source
+S-1,C[C@H](NC(=O)/C=C/c1ccccc1)c1cccc(N2CCOCC2)c1,opener,0,oocyte_pct,oocyte,S1_acrylamide,QMIMHUDEVKGOTQ-DVQDXYAYSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+4,C[C@H](NC(=O)/C=C/c1ccc(F)cc1)c1cccc(N2CCOCC2)c1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,WMUNOHGOWCQNJA-JCVNQNCUSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+5,C[C@H](NC(=O)/C=C/c1cc(F)ccc1F)c1cccc(N2CCOCC2)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,OJNDDHFQWXLPIK-PXTSUWAFSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+7,COc1ccccc1/C=C/C(=O)N[C@@H](C)c1cccc(N2CCOCC2)c1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,DZBBKGTVQRALCG-DVQDXYAYSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+8,COc1cccc(/C=C/C(=O)N[C@@H](C)c2cccc(N3CCOCC3)c2)c1,opener,1,oocyte_pct,oocyte,S1_acrylamide,LPCFDKXQXZZAEL-FVNWOWOISA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+9,COc1ccc(/C=C/C(=O)N[C@@H](C)c2cccc(N3CCOCC3)c2)cc1,opener,0,oocyte_pct,oocyte,S1_acrylamide,WJBMWOXWUOOKSK-YRYLYKBFSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+10,COc1ccc(N2CCOCC2)cc1[C@H](C)NC(=O)/C=C/c1ccccc1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,NOAQHGWTJGRNNR-YRYLYKBFSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+11,COc1ccc([C@H](C)NC(=O)/C=C/c2ccccc2)cc1N1CCOCC1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,GTWYCCHMFNCFDP-YRYLYKBFSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+13,C[C@H](NC(=O)/C=C/c1ccc(F)cc1)c1ccc(F)c(N2CCOCC2)c1,opener,0,oocyte_pct,oocyte,S1_acrylamide,GJTBBHPPJLHWKQ-ULYATVDSSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+14,C[C@@H]1CN(c2cccc([C@H](C)NC(=O)/C=C/c3ccccc3)c2)C[C@H](C)O1,opener,1,oocyte_pct,oocyte,S1_acrylamide,HEGKZKAFNJXIBL-BATDUODBSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+15,C[C@H](NC(=O)/C=C/c1ccccc1)c1cccc(N2CCCOCC2)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,UZOYZIOFXGJPQL-DXRVJIQQSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+16,C[C@H](NC(=O)/C=C/c1ccccc1)c1cccc(N(C)C)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,QFVCOSIIKAPLCU-LHNRBYRGSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+17,C[C@H](NC(=O)/C=C/c1ccccc1)c1cccc(N2C[C@@H]3C[C@H]2CO3)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,VSHWMVWYYBOSRP-QKHSLNJRSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+18,C[C@@H]1CN(c2cccc([C@H](C)NC(=O)/C=C/c3ccccc3F)c2)C[C@H](C)O1,opener,1,oocyte_pct,oocyte,S1_acrylamide,MMTYMNYZNWKRIA-ANPJYKQMSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+19,C[C@@H]1CN(c2cccc([C@H](C)NC(=O)/C=C/c3ccc(F)cc3)c2)C[C@H](C)O1,opener,1,oocyte_pct,oocyte,S1_acrylamide,SJGNGOUFWLNZRG-UKTQYWDJSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+20,C[C@H](NC(=O)/C=C/c1ccccc1F)c1cccc(N2CCN(C)CC2)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,OFULLYFBMINNEX-DVQDXYAYSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+R-1,C[C@@H](NC(=O)/C=C/c1ccccc1)c1cccc(N2CCOCC2)c1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,QMIMHUDEVKGOTQ-SXSDINLZSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+21,C[C@H](NC/C=C/c1ccccc1)c1cccc(N2CCOCC2)c1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,DTRODZFCWIFZOS-YOCVDRLZSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+22,O=C(/C=C/c1ccccc1)NCc1cccc(N2CCOCC2)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,WBGPDGNBUAOUOJ-MDZDMXLPSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+23,C[C@H](NC(=O)CCc1ccccc1)c1cccc(N2CCOCC2)c1,inactive,1,oocyte_pct,oocyte,S1_acrylamide,VPNOWZRVJJKANX-KRWDZBQOSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+24,C[C@@H](c1cccc(N2CCOCC2)c1)N(C)C(=O)/C=C/c1ccccc1,inactive,0,oocyte_pct,oocyte,S1_acrylamide,JCCNONGEAGVFFM-DXRVJIQQSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+25,CC1=C(C(=O)N[C@@H](C)c2cccc(N3CCOCC3)c2)Cc2ccccc21,inactive,1,oocyte_pct,oocyte,S1_acrylamide,MZVVYAHOHRHRRN-KRWDZBQOSA,Wu 2004 J Med Chem 47:2887 (10.1021/jm0305826)
+11a,Nc1c(Cc2ccccc2)c2ccccc2[nH]c1=O,inactive,1,oocyte_pct,oocyte,BMS_quinolinone,UOTOLNAMQMQSHR-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+13a,O=c1[nH]c2ccccc2c(Cc2ccccc2)c1NS(=O)(=O)C(F)(F)F,opener,1,oocyte_pct,oocyte,BMS_quinolinone,IILDUBCJUYNQNN-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+13b,O=c1[nH]c2cc(C(F)(F)F)ccc2c(Cc2ccccc2)c1NS(=O)(=O)C(F)(F)F,opener,0,oocyte_pct,oocyte,BMS_quinolinone,NPHHKZGQHHFSQG-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+13c,COc1ccccc1Cc1c(NS(=O)(=O)C(F)(F)F)c(=O)[nH]c2cc(C(F)(F)F)ccc12,opener,0,oocyte_pct,oocyte,BMS_quinolinone,MJXLASBZAXDFIX-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+13d,COc1ccc(Cl)cc1Cc1c(NS(=O)(=O)C(F)(F)F)c(=O)[nH]c2ccc(C(F)(F)F)cc12,opener,0,oocyte_pct,oocyte,BMS_quinolinone,CBCGLLDRSNNYJY-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+13e,O=c1[nH]c2cc(C(F)(F)F)ccc2c(Cc2cccc(Cl)c2)c1NS(=O)(=O)C(F)(F)F,opener,0,oocyte_pct,oocyte,BMS_quinolinone,LEYHKSSLKZBJBQ-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+14a,O=c1[nH]c2cc(C(F)(F)F)ccc2c(Cc2ccccc2O)c1NS(=O)(=O)C(F)(F)F,opener,0,oocyte_pct,oocyte,BMS_quinolinone,XNROBLNPMSRSNS-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+14b,O=c1[nH]c2cc(C(F)(F)F)ccc2c(Cc2cc(Cl)ccc2O)c1NS(=O)(=O)C(F)(F)F,opener,0,oocyte_pct,oocyte,BMS_quinolinone,OPYDNDOOMCXRLX-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+14c,O=c1[nH]c2ccc(C(F)(F)F)cc2c(Cc2cc(Cl)ccc2O)c1NS(=O)(=O)C(F)(F)F,opener,0,oocyte_pct,oocyte,BMS_quinolinone,IGFJTSGNIPPHTD-UHFFFAOYSA,Hewawasam 2004 BMCL 14:1615 (10.1016/j.bmcl.2004.01.073)
+meclofenamic_acid,Cc1ccc(Cl)c(Nc2ccccc2C(=O)O)c1Cl,opener,0,mixed_fold,fold,fenamate,SBDNJUWAMKYJOX-UHFFFAOYSA,Peretz2005 MolPharm 67:1053 doi10.1124/mol.104.007112
+diclofenac,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,opener,0,mixed_fold,fold,fenamate,DCOPUUMXTXDBNB-UHFFFAOYSA,Peretz2005 MolPharm 67:1053 doi10.1124/mol.104.007112
+celecoxib,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1,opener,0,mixed_fold,fold,celecoxib,RZEKVGVHFLEQIL-UHFFFAOYSA,Du2011 BJP 164:1722 doi10.1111/j.1476-5381.2011.01483.x
+"2,5-dimethylcelecoxib",Cc1ccc(C)c(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)c1,opener,0,mixed_fold,fold,celecoxib,NTFOSUUWGCDXEF-UHFFFAOYSA,Du2011 BJP 164:1722 doi10.1111/j.1476-5381.2011.01483.x
+ztz240,O=C(Nc1ccc(Cl)nc1)c1ccc(F)cc1,opener,0,mixed_fold,fold,ztz_ICA27243,URPKVELJRWKNQS-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz233=ICA-27243,O=C(Nc1ccc(Cl)nc1)c1ccc(F)c(F)c1,opener,0,mixed_fold,fold,ztz_ICA27243,GDGUOCFTHNGPBK-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz239,O=C(Nc1ccc(Cl)nc1)c1cccc(F)c1,opener,0,mixed_fold,fold,ztz_ICA27243,VHMVXIMHOOHPJS-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz245,O=C(Nc1ccc(Br)nc1)c1cccc(F)c1,opener,0,mixed_fold,fold,ztz_ICA27243,LZUOSNPISWEWNU-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz222,O=C(Nc1ccc(Br)nc1)c1ccc(F)c(F)c1,opener,0,mixed_fold,fold,ztz_ICA27243,WQQHTMWHGQBKHF-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz250,O=C(Nc1ccc(Br)nc1)c1ccc(F)cc1,opener,1,mixed_fold,fold,ztz_ICA27243,XJXWZWASTJPHOZ-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+zls1726,O=C(Nc1cccnc1)c1ccc(F)c(F)c1,opener,1,mixed_fold,fold,ztz_ICA27243,GEALXINOAKIWDF-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+ztz252,O=C(Nc1cccnc1)c1ccc(F)cc1,inactive,0,mixed_fold,fold,ztz_ICA27243,AILCVPMYLXWTCO-UHFFFAOYSA,Gao2010 JBC 285:28322 doi10.1074/jbc.M110.116392
+retigabine,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)cc1N,opener,0,patch_dV50,patch,RL_aniline,PCOBBVZJEWWZFR-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+flupirtine,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)nc1N,opener,0,patch_dV50,patch,RL_aniline,JUUFBMODXQKSTD-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+RL-81,CCOC(=O)Nc1ccc(NCc2ccc(C(F)(F)F)cc2)c(F)c1N,opener,0,patch_dV50,patch,RL_aniline,MVSMZQRRMPUGHI-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+RL-15,O=C(OC1CC1)Nc1c(F)c(F)c(NCc2ncc(C(F)(F)F)cc2F)c(F)c1N,opener,0,patch_dV50,patch,RL_aniline,WTJDJRDSKNQFBM-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+RL-56,C3CC3OC(=O)Nc1ccc(NCc2ccc(C(F)(F)F)cc2)c(F)c1N,opener,0,patch_dV50,patch,RL_aniline,ABYIXDBMGLFCSO-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+RL-71,CCOC(=O)Nc1cc(F)c(NCc2ccc(C(F)(F)F)cc2)c(F)c1N,opener,0,patch_dV50,patch,RL_aniline,DLTUKHNOWLHZDN-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-17,CCOC(=O)Nc1ccc2[nH]c(-c3ccc(F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,UNRNEUNPCZGLCZ-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-24,CC(C)OC(=O)Nc1ccc2[nH]c(-c3ccc(C(F)(F)F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,ZGQGIJKWKPUTMR-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-44,O=C(OC1CC1)Nc1ccc2[nH]c(-c3ccc(C(F)(F)F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,RXLISWDCITVDSS-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-63,CCOC(=O)Nc1ccc2[nH]c(-c3ccc(C(F)(F)F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,BFFMKIVQZIKTCG-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-28,CC(C)(C)CC(=O)Nc1ccc2[nH]c(-c3ccc(C(F)(F)F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,JAESUTGFTUPQNN-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+PM-29,O=C(Cc1cc(F)cc(F)c1)Nc1ccc2[nH]c(-c3ccc(C(F)(F)F)cc3)cc2c1,inactive,0,patch_dV50,patch,PM_indole,IGKLCSUYRIBDAI-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+ZK-21,COc1ccc2NC(C(C)C)C(C)C(NC(=O)OCc3ccccc3)c2c1,opener,0,patch_dV50,patch,ZK_THQ,FVDDMUCFJWZERA-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+ZK-29,COc1ccc2NC(CC)C(C)C(NS(C)(=O)=O)c2c1,inactive,0,patch_dV50,patch,ZK_THQ,CLBLMUWIMFGMOL-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+ZK-16,COc1ccc2N(C(=O)Nc3ccc(C(F)(F)F)cc3)C(c3ccccc3)C(C)C(NC(C)=O)c2c1,inactive,0,patch_dV50,patch,ZK_THQ,NVQJOVLOASRUMC-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+ZK-94,COc1ccc2N(C(=O)NC(C)C)C(c3ccccc3)C(C)C(NC(=O)OCc3ccccc3)c2c1,inactive,0,patch_dV50,patch,ZK_THQ,RXCJIHABHLUPJA-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+MS-56,COc1ccc2N(C(C)=O)C(c3ccccc3)C(C)C(NC(C)=O)c2c1,inactive,0,patch_dV50,patch,ZK_THQ,FDATVWQNKUJWIS-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+DP-19,COc1ccc(CNc2cc3ccccc3c(=O)[nH]2)cc1,inactive,0,patch_dV50,patch,other,IVAZHCBVWOTYMP-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+CH-02,CCOC(=O)Nc1c(F)cc2NC(c3ccccc3)CS(=O)(=O)c2c1N,inactive,0,patch_dV50,patch,other,POMPCVNTTJUBHN-UHFFFAOYSA,Hernandez2022 BMCL (PMID 35671848)
+UMC_unmethylated,NS(=O)(=O)c1ccc(-n2nc(C(F)(F)F)cc2-c2ccccc2)cc1,opener,0,fold_hetero,fold,celecoxib,MQPLMBSDWYIIID-UHFFFAOYSA,Mi2013 PLoS ONE 8:e54797 doi10.1371/journal.pone.0054797
+YG002,COc1cccc(NC(=S)NNC(=O)C2CC2c2ccc(Cl)cc2)c1,opener,0,fold_CHO_Q2,fold,virtual_screen_YG,DBNRKLFOWDFFTQ-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG006,O=C(NN=Cc1ccncc1)c1ccc(Cl)c(Cl)c1,opener,1,fold_CHO_Q2,fold,virtual_screen_YG,OZDCVCGKXIANDG-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG007,COc1ccc(NC(=O)Nc2cccc(Cl)c2)cn1,opener,0,fold_CHO_Q2,fold,virtual_screen_YG,STJQYRIYNVFAHX-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG009,O=C(NN=Cc1ccc(Cl)cc1Cl)c1ccc(O)c(O)c1,opener,1,fold_CHO_Q2,fold,virtual_screen_YG,ISRFJSGSMHRMSJ-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG014,COc1ccc(NC(=S)NC(=O)c2cccc(Cl)c2)cc1,opener,1,fold_CHO_Q2,fold,virtual_screen_YG,LGGGFUYKXBIPAN-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG018,CC(=O)c1cccc(NC(=O)Nc2ccccc2)c1,opener,1,fold_CHO_Q2,fold,virtual_screen_YG,RADYAVHHYJPIBL-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG021,COc1cccc(C(=O)Nc2ccc3ccccc3c2)c1,opener,1,fold_CHO_Q2,fold,virtual_screen_YG,KBELRLPFPRQSNA-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG023,CCc1ccc(NC2=NS(=O)(=O)c3ccccc23)cc1,opener,0,fold_CHO_Q2,fold,virtual_screen_YG,BKQRUBPVWCQFNV-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+YG025,O=C(NN=Cc1ccc(O)cc1O)c1cccc(Br)c1,opener,0,fold_CHO_Q2,fold,virtual_screen_YG,ZTMNXOBESNFGAQ-UHFFFAOYSA,Li2013 Cell Res 23:1106 doi10.1038/cr.2013.82
+SF0034,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)c(F)c1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,JXVLPDQFZKOEPI-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR561_40,CCOC(=O)Nc1ccc(NCc2ccc(C(F)(F)F)cc2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,DXXOREOJVZZYGH-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR561_50,CCOC(=O)Nc1ccc(NCc2cccc(C(F)(F)F)c2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,NDGVPQOUHGGZPH-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR561_29,CCOC(=O)Nc1ccc(NCc2ccc(S(F)(F)(F)(F)F)cc2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,KMSHJZKELVIAMF-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR561_45,CCOC(=O)Nc1ccc(NCc2cccc(S(F)(F)(F)(F)F)c2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,KPWUYAIJCYNSAR-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR579_04,CCOC(=O)Nc1ccc(NC(c2ccccc2)C(F)(F)F)cc1N,inactive,0,patch_dV50_hetero,patch,retigabine_analog,IRCCHFZNXKENQP-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR579_46,CCOC(=O)Nc1ccc(NCc2cccs2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,CYVMSJCKTMVSRR-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR579_38,CCOC(=O)Nc1ccc(NCc2nccs2)cc1N,opener,1,patch_dV50_hetero,patch,retigabine_analog,UVAICBRITCRRBW-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR561_62,CC(C)OC(=O)Nc1ccc(NCc2ccc(F)cc2)cc1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,AAUZXYVAFCWRMI-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+NR579_45,CC1(COC(=O)Nc2ccc(NCc3ccc(F)cc3)cc2N)COC1,opener,0,patch_dV50_hetero,patch,retigabine_analog,DGRBAYCUDNTKCQ-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+RL648_73,CCOC(=O)Nc1ccc(NCc2cccc(C(F)(F)F)c2)c(F)c1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,ZFESIOMXDNWKKV-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+RL648_86,CC(C)OC(=O)Nc1ccc(NCc2ccc(F)cc2)c(F)c1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,SLEYCDNLSVDTSL-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+RL673_02,CCOC(=O)Nc1ccc(NCc2cccc(S(F)(F)(F)(F)F)c2)c(F)c1N,opener,0,patch_dV50_hetero,patch,retigabine_analog,AKYJGYNEPMATGG-UHFFFAOYSA,Kumar2016 MolPharmacol 89:667 doi10.1124/mol.115.103200 (accepted manuscript; volume/pages unverified)
+RL-72,CCOC(=O)Nc1cc(F)c(NCc2ccc(C(F)(F)F)cc2)cc1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,MOHQEPDZBAPBMD-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-073,CCOC(=O)Nc1cc(C(F)(F)F)c(NCc2ccc(C(F)(F)F)cc2)c(F)c1N,inactive,0,EC2x_hetero_IonWorks,patch,retigabine_analog,PAAFDCAVPXJUJB-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-32,CC(C)OC(=O)Nc1ccc(NCc2ccc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,VVKKYVHQVIAKFS-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-18,CCOC(=O)Nc1ccc(NCc2c(F)cc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,HTEOQKUNHVRAEB-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-35,C3CC3OC(=O)Nc1ccc(NCc2c(F)cc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,DPTLGRURUYVEOK-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-36,C3CC3OC(=O)Nc1cc(F)c(NCc2c(F)cc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,PFUDSRDKCYPOBO-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-46,C3CC3OC(=O)Nc1c(F)cc(NCc2c(F)cc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,LAAZKIYSFXBUIV-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-50,C3CC3OC(=O)Nc1c(F)c(F)c(NCc2c(F)cc(C(F)(F)F)cc2)c(F)c1N,inactive,0,EC2x_hetero_IonWorks,patch,retigabine_analog,NRBYODDCELIBAM-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-31,CCOC(=O)Nc1ccc(NCc2ncc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,TVKBNUHCZNKLTI-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-68,C3CC3OC(=O)Nc1ccc(NCc2ncc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,FVIZXTKBSGKUQQ-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-96,C3CC3OC(=O)Nc1ccc(NCc2ncc(C(F)(F)F)cc(F)2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,PJPHQSYTPAIOSF-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-01,C3CC3OC(=O)Nc1cc(F)c(NCc2ncc(C(F)(F)F)cc(F)2)c(F)c1N,inactive,0,EC2x_hetero_IonWorks,patch,retigabine_analog,RXFHWYZARXCHKU-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-12,C3CC3OC(=O)Nc1c(F)cc(NCc2ncc(C(F)(F)F)cc(F)2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,YAUVRZGKIRPKAW-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-23,CCOC(=O)Nc1ccc(NCc2nc(C#N)c(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,DWVPGHGPMISHHG-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-24,CCOC(=O)Nc1ccc(NCc2cnc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,QGMYAHJROPECLZ-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+RL-67,C3CC3OC(=O)Nc1ccc(NCc2cnc(C(F)(F)F)cc2)c(F)c1N,opener,0,EC2x_hetero_IonWorks,patch,retigabine_analog,JLYIVYBFPIUTEX-UHFFFAOYSA,Liu2019 ACS Med Chem Lett 10:929 doi10.1021/acsmedchemlett.9b00097
+peretz_2,O=C(NCCOCCO)Cc1ccccc1Nc2c(Cl)cccc2Cl,opener,0,patch_dV50_hetero_CHO,patch,diclofenac_series,PRWBZDKKXFLKAL-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_6,O=C(NCCO)Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1Nc2c(Cl)cc([N+](=O)[O-])cc2Cl,opener,0,patch_dV50_hetero_CHO,patch,diclofenac_series,FFCQVYNZGBOARL-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_7,O=C(NCCO)Cc1cc([N+](=O)[O-])ccc1Nc2c(Cl)cccc2Cl,opener,0,patch_dV50_hetero_CHO,patch,diclofenac_series,WOYRLJRMWLRELF-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_8,O=C(OCCOCCO)Cc1ccccc1Nc2c(Cl)cccc2Cl,opener,0,patch_dV50_hetero_CHO,patch,diclofenac_series,TYJGETBDTFVKAB-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_10,O=C(OCCOCCOCCOCCOC)Cc1ccccc1Nc2c(Cl)cccc2Cl,inactive,0,patch_dV50_hetero_CHO,patch,diclofenac_series,TWWZTIBQBIWDRA-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_12,O=C(OCCOCCOC)Cc1ccccc1Nc2c(Cl)cccc2Cl,inactive,0,patch_dV50_hetero_CHO,patch,diclofenac_series,RLUNNWGNXYIAMB-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_15,O=C(OCCO)Cc1cc([N+](=O)[O-])ccc1Nc2c(Cl)cccc2Cl,opener,0,patch_dV50_hetero_CHO,patch,diclofenac_series,NJFALMIUCHYKSQ-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_19,O=C(OCC(C)C)c1ccccc1Nc2c(C)c(Cl)ccc2,inactive,0,patch_dV50_hetero_CHO,patch,fenamate_derivative,DMJXZPLSKYFNMQ-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)
+peretz_20,O=C(OCC(C)C)c1ccccc1Nc2cc(C(F)(F)F)ccc2,inactive,0,patch_dV50_hetero_CHO,patch,fenamate_derivative,CTSFRFZBHYFGKX-UHFFFAOYSA,Peretz2007 PLoS ONE 2:e1332 doi10.1371/journal.pone.0001332 (Table 1 + Table S1 structures)

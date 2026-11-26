@@ -1,0 +1,64 @@
+AROMATIC INTERACTION AUDIT
+============================================================
+Pose rows: 9991
+Unique compounds: 1111
+Parsed aromatic records: 14259
+Poses with >=1 aromatic record: 8533
+Nonempty cells that failed parsing: 0
+
+MOST COMMON RECORD KEYS
+centroid_distance_A: 14259
+geometry: 14259
+ligand_ring_atoms: 14259
+ligand_ring_atoms[0]: 14259
+ligand_ring_atoms[1]: 14259
+ligand_ring_atoms[2]: 14259
+ligand_ring_atoms[3]: 14259
+ligand_ring_atoms[4]: 14259
+protein_residue: 14259
+protein_residue[0]: 14259
+protein_residue[1]: 14259
+protein_residue[2]: 14259
+ring_normal_angle_deg: 14259
+ligand_ring_atoms[5]: 14155
+ligand_ring_atoms[6]: 2855
+ligand_ring_atoms[7]: 2716
+ligand_ring_atoms[8]: 1823
+ligand_ring_atoms[9]: 1816
+ligand_ring_atoms[10]: 579
+ligand_ring_atoms[11]: 394
+ligand_ring_atoms[12]: 168
+ligand_ring_atoms[13]: 168
+ligand_ring_atoms[14]: 87
+ligand_ring_atoms[15]: 87
+ligand_ring_atoms[16]: 13
+ligand_ring_atoms[17]: 13
+
+NUMERIC FIELD RANGES
+centroid_distance_A: n=14259, min=3.5816, median=4.9268, max=5.4999
+ligand_ring_atoms[0]: n=14259, min=0.0000, median=11.0000, max=32.0000
+ligand_ring_atoms[10]: n=579, min=10.0000, median=21.0000, max=35.0000
+ligand_ring_atoms[11]: n=394, min=11.0000, median=22.0000, max=36.0000
+ligand_ring_atoms[12]: n=168, min=15.0000, median=23.5000, max=32.0000
+ligand_ring_atoms[13]: n=168, min=16.0000, median=24.5000, max=33.0000
+ligand_ring_atoms[14]: n=87, min=18.0000, median=27.0000, max=33.0000
+ligand_ring_atoms[15]: n=87, min=19.0000, median=28.0000, max=34.0000
+ligand_ring_atoms[16]: n=13, min=26.0000, median=31.0000, max=31.0000
+ligand_ring_atoms[17]: n=13, min=27.0000, median=32.0000, max=32.0000
+ligand_ring_atoms[1]: n=14259, min=1.0000, median=12.0000, max=33.0000
+ligand_ring_atoms[2]: n=14259, min=2.0000, median=13.0000, max=34.0000
+ligand_ring_atoms[3]: n=14259, min=3.0000, median=14.0000, max=35.0000
+ligand_ring_atoms[4]: n=14259, min=4.0000, median=16.0000, max=36.0000
+ligand_ring_atoms[5]: n=14155, min=5.0000, median=17.0000, max=37.0000
+ligand_ring_atoms[6]: n=2855, min=6.0000, median=17.0000, max=35.0000
+ligand_ring_atoms[7]: n=2716, min=7.0000, median=19.0000, max=36.0000
+ligand_ring_atoms[8]: n=1823, min=8.0000, median=20.0000, max=33.0000
+ligand_ring_atoms[9]: n=1816, min=9.0000, median=21.0000, max=34.0000
+protein_residue[2]: n=14259, min=100.0000, median=240.0000, max=305.0000
+ring_normal_angle_deg: n=14259, min=0.1378, median=36.7296, max=89.9863
+
+COMPOUND FEATURE RECOMPUTATION
+aromatic_record_count_mean vs aromatic_count_mean: n=1111, max_abs_difference=0.00000000
+
+IMPORTANT INTERPRETATION
+This script audits saved records and their numerical fields. It does not establish that ring assignments, aromatic atom typing, or pi-stacking/T-shaped interaction classifications are chemically valid.

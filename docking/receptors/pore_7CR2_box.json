@@ -1,0 +1,28 @@
+{
+  "site": "pore_7CR2",
+  "pdb_id": "7CR2",
+  "ligand": "FBX",
+  "ligand_chain": "A",
+  "chains_kept": [
+    "A",
+    "B",
+    "D"
+  ],
+  "center": [
+    118.63,
+    135.87,
+    102.64
+  ],
+  "size": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "ligand_extent_A": [
+    7.1,
+    9.1,
+    8.5
+  ],
+  "n_contact_residues": 11,
+  "note": "coordinates are in the original cryo-EM frame; do not re-center the receptor"
+}

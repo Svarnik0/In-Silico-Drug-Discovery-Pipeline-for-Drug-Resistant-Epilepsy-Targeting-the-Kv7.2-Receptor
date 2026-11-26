@@ -1,0 +1,480 @@
+{
+  "folds": [
+    3,
+    4
+  ],
+  "coverage": {
+    "similarity": {
+      "active": 1.0,
+      "decoy": 1.0,
+      "real_negative": 1.0
+    },
+    "pore_favorable": {
+      "active": 1.0,
+      "decoy": 1.0,
+      "real_negative": 1.0
+    },
+    "ser303_feature": {
+      "active": 1.0,
+      "decoy": 1.0,
+      "real_negative": 1.0
+    },
+    "multipose_fraction": {
+      "active": 1.0,
+      "decoy": 1.0,
+      "real_negative": 1.0
+    }
+  },
+  "parity": {
+    "verdict": "INVESTIGATE: ['has_stereo_in_smiles', 'unassigned_stereocentres']",
+    "flagged": [
+      "has_stereo_in_smiles",
+      "unassigned_stereocentres"
+    ],
+    "parse_failures": 0
+  },
+  "top_single_descriptors": [
+    {
+      "descriptor": "kappa2",
+      "auc_active_vs_decoy": 0.3988840471888617,
+      "abs_auc_minus_half": 0.10111595281113828,
+      "smd_active_minus_decoy": -0.30108341988837384,
+      "active_mean": 6.9844775034419815,
+      "decoy_mean": 7.3260903619121605,
+      "realneg_mean": 7.055354986285005
+    },
+    {
+      "descriptor": "fsp3",
+      "auc_active_vs_decoy": 0.5834573280901265,
+      "abs_auc_minus_half": 0.08345732809012651,
+      "smd_active_minus_decoy": 0.39330840150983193,
+      "active_mean": 0.37911431187912464,
+      "decoy_mean": 0.3085921020675311,
+      "realneg_mean": 0.19824895309607576
+    },
+    {
+      "descriptor": "hydrophobic_fraction",
+      "auc_active_vs_decoy": 0.5812201084068445,
+      "abs_auc_minus_half": 0.08122010840684446,
+      "smd_active_minus_decoy": 0.19885231826817767,
+      "active_mean": 0.5220807474235334,
+      "decoy_mean": 0.49554897637680545,
+      "realneg_mean": 0.5558893113524517
+    },
+    {
+      "descriptor": "hydrophobic_atoms",
+      "auc_active_vs_decoy": 0.5725847592730364,
+      "abs_auc_minus_half": 0.07258475927303643,
+      "smd_active_minus_decoy": 0.22925653754368897,
+      "active_mean": 13.804123711340207,
+      "decoy_mean": 12.875257731958763,
+      "realneg_mean": 13.67741935483871
+    },
+    {
+      "descriptor": "flex_phi",
+      "auc_active_vs_decoy": 0.42789882027845677,
+      "abs_auc_minus_half": 0.07210117972154323,
+      "smd_active_minus_decoy": -0.15891942988770433,
+      "active_mean": 4.873834598206946,
+      "decoy_mean": 5.015347143768447,
+      "realneg_mean": 4.827377321201933
+    }
+  ],
+  "ligand_only": {
+    "best_G_plus_desc": "G+ALL_DESC",
+    "best_G_plus_desc_auc": 0.9238760760973536,
+    "G_auc": 0.7074290572855776,
+    "gain_over_G": 0.21644701881177597,
+    "gain_ci": [
+      -0.0213852483692151,
+      0.3761847446206182
+    ],
+    "best_ligand_only": "L_ALL_DESC",
+    "best_ligand_only_auc": 0.8485492613455202,
+    "descriptors_explain_gain": false,
+    "S_HYD_AROM_auc": 0.6529067913699649
+  },
+  "real_negatives_by_class": {
+    "blocker": {
+      "A_similarity_only": 0.481,
+      "G": 0.508,
+      "G+ALL_DESC": 0.811,
+      "G+COMPACT": 0.685,
+      "G+HYD_AROM": 0.593,
+      "G+HYD_AROM_COUNT": 0.464,
+      "L_ALL_DESC": 0.76,
+      "L_COMPACT": 0.607,
+      "L_HYD_AROM": 0.606,
+      "L_HYD_AROM_COUNT": 0.331,
+      "L_MATCHED6": 0.284,
+      "S_HYD_AROM": 0.549
+    },
+    "opener_inactive": {
+      "A_similarity_only": 0.387,
+      "G": 0.401,
+      "G+ALL_DESC": 0.576,
+      "G+COMPACT": 0.564,
+      "G+HYD_AROM": 0.337,
+      "G+HYD_AROM_COUNT": 0.387,
+      "L_ALL_DESC": 0.769,
+      "L_COMPACT": 0.708,
+      "L_HYD_AROM": 0.421,
+      "L_HYD_AROM_COUNT": 0.451,
+      "L_MATCHED6": 0.44,
+      "S_HYD_AROM": 0.323
+    },
+    "opener_weak": {
+      "A_similarity_only": 0.329,
+      "G": 0.326,
+      "G+ALL_DESC": 0.733,
+      "G+COMPACT": 0.563,
+      "G+HYD_AROM": 0.596,
+      "G+HYD_AROM_COUNT": 0.32,
+      "L_ALL_DESC": 0.869,
+      "L_COMPACT": 0.758,
+      "L_HYD_AROM": 0.78,
+      "L_HYD_AROM_COUNT": 0.207,
+      "L_MATCHED6": 0.497,
+      "S_HYD_AROM": 0.538
+    }
+  },
+  "real_negatives": [
+    {
+      "model": "A_similarity_only",
+      "n_real_neg": 31,
+      "auc": 0.3910874625872963,
+      "ci_low": 0.23388871106905285,
+      "ci_high": 0.7296471177290142,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "G",
+      "n_real_neg": 31,
+      "auc": 0.4015630196208846,
+      "ci_low": 0.2438621825423236,
+      "ci_high": 0.7200329968944096,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "L_MATCHED6",
+      "n_real_neg": 31,
+      "auc": 0.4153641503159295,
+      "ci_low": 0.13706903701763576,
+      "ci_high": 0.6682812898033621,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "L_HYD_AROM",
+      "n_real_neg": 31,
+      "auc": 0.6426671100764882,
+      "ci_low": 0.27509157509157506,
+      "ci_high": 0.8313897837265578,
+      "reading": "INCONCLUSIVE"
+    },
+    {
+      "model": "L_COMPACT",
+      "n_real_neg": 31,
+      "auc": 0.6983704689058863,
+      "ci_low": 0.48343835851648354,
+      "ci_high": 0.8466700204091873,
+      "reading": "INCONCLUSIVE"
+    },
+    {
+      "model": "L_HYD_AROM_COUNT",
+      "n_real_neg": 31,
+      "auc": 0.30229464582640503,
+      "ci_low": 0.15421849030470913,
+      "ci_high": 0.531547143095119,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "L_ALL_DESC",
+      "n_real_neg": 31,
+      "auc": 0.8112736947123379,
+      "ci_low": 0.5980251316944689,
+      "ci_high": 0.9029236660079051,
+      "reading": "SUPPORTED"
+    },
+    {
+      "model": "S_HYD_AROM",
+      "n_real_neg": 31,
+      "auc": 0.49301629531094115,
+      "ci_low": 0.21505316340245775,
+      "ci_high": 0.7872656219160779,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "G+HYD_AROM",
+      "n_real_neg": 31,
+      "auc": 0.5367475889590955,
+      "ci_low": 0.2781592331768388,
+      "ci_high": 0.7774643017344498,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "G+COMPACT",
+      "n_real_neg": 31,
+      "auc": 0.6024276687728634,
+      "ci_low": 0.4637038730779312,
+      "ci_high": 0.7539103010691576,
+      "reading": "INCONCLUSIVE"
+    },
+    {
+      "model": "G+HYD_AROM_COUNT",
+      "n_real_neg": 31,
+      "auc": 0.38127702028599936,
+      "ci_low": 0.22989082708700764,
+      "ci_high": 0.6494782922315001,
+      "reading": "NOT SUPPORTED"
+    },
+    {
+      "model": "G+ALL_DESC",
+      "n_real_neg": 31,
+      "auc": 0.7226471566345195,
+      "ci_low": 0.5263730374396135,
+      "ci_high": 0.8658641975308642,
+      "reading": "SUPPORTED"
+    }
+  ],
+  "matched": {
+    "table": [
+      {
+        "model": "A_similarity_only",
+        "matched_auc_mean": 0.670957239522443,
+        "matched_auc_sd": 0.0029203638952929483,
+        "unmatched_auc": 0.6630779041343394,
+        "change": 0.007879335388103592
+      },
+      {
+        "model": "G",
+        "matched_auc_mean": 0.7494551316115775,
+        "matched_auc_sd": 0.0030515880562005044,
+        "unmatched_auc": 0.7074290572855776,
+        "change": 0.04202607432599992
+      },
+      {
+        "model": "L_MATCHED6",
+        "matched_auc_mean": 0.41157473341127293,
+        "matched_auc_sd": 0.003756330701568747,
+        "unmatched_auc": 0.45565947497077264,
+        "change": -0.04408474155949971
+      },
+      {
+        "model": "L_HYD_AROM",
+        "matched_auc_mean": 0.5424334856697488,
+        "matched_auc_sd": 0.003484464213305451,
+        "unmatched_auc": 0.5264799659900096,
+        "change": 0.015953519679739236
+      },
+      {
+        "model": "L_COMPACT",
+        "matched_auc_mean": 0.7568043008467071,
+        "matched_auc_sd": 0.0021264887282183243,
+        "unmatched_auc": 0.7579710915081305,
+        "change": -0.0011667906614233337
+      },
+      {
+        "model": "L_HYD_AROM_COUNT",
+        "matched_auc_mean": 0.4924256917136075,
+        "matched_auc_sd": 0.00285640322221452,
+        "unmatched_auc": 0.4261504942076735,
+        "change": 0.06627519750593402
+      },
+      {
+        "model": "L_ALL_DESC",
+        "matched_auc_mean": 0.8750848478407199,
+        "matched_auc_sd": 0.001950758138597248,
+        "unmatched_auc": 0.8485492613455202,
+        "change": 0.026535586495199714
+      },
+      {
+        "model": "S_HYD_AROM",
+        "matched_auc_mean": 0.6570193431820597,
+        "matched_auc_sd": 0.003213049679160793,
+        "unmatched_auc": 0.6529067913699649,
+        "change": 0.0041125518120948
+      },
+      {
+        "model": "G+HYD_AROM",
+        "matched_auc_mean": 0.7272480249406597,
+        "matched_auc_sd": 0.0031365845333213853,
+        "unmatched_auc": 0.7057232437028377,
+        "change": 0.021524781237821977
+      },
+      {
+        "model": "G+COMPACT",
+        "matched_auc_mean": 0.8626658872710524,
+        "matched_auc_sd": 0.0018398316810221934,
+        "unmatched_auc": 0.8602189393134233,
+        "change": 0.0024469479576291198
+      },
+      {
+        "model": "G+HYD_AROM_COUNT",
+        "matched_auc_mean": 0.7298924788323237,
+        "matched_auc_sd": 0.002829544819860344,
+        "unmatched_auc": 0.6675948559889467,
+        "change": 0.06229762284337692
+      },
+      {
+        "model": "G+ALL_DESC",
+        "matched_auc_mean": 0.9379771141106035,
+        "matched_auc_sd": 0.0008902433732724147,
+        "unmatched_auc": 0.9238760760973536,
+        "change": 0.014101038013249911
+      }
+    ],
+    "balance_smd": {
+      "aromatic_rings": 0.003826100526427156,
+      "aromatic_atom_fraction": -0.20938353577792446,
+      "hydrophobic_fraction": -0.025284628777030763,
+      "hydrophobic_atoms": -0.008829302833258564,
+      "flex_phi": -0.01115874884134697,
+      "kappa2": -0.20500587193459033
+    },
+    "descriptor_only_sanity_auc": 0.8750848478407199,
+    "adv_unmatched": 0.21644701881177597,
+    "adv_matched": 0.18852198249902596,
+    "style_bias_likely": false
+  },
+  "stratified": [
+    {
+      "model": "A_similarity_only",
+      "overall": 0.6630779041343394,
+      "within_aromatic_bins": 0.6559608822598234,
+      "within_compactness_tertiles": 0.6839074929432897,
+      "within_both": 0.6965902738960313,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "G",
+      "overall": 0.7074290572855776,
+      "within_aromatic_bins": 0.6986315826502972,
+      "within_compactness_tertiles": 0.7240184757505773,
+      "within_both": 0.7231973169368362,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "L_MATCHED6",
+      "overall": 0.45565947497077264,
+      "within_aromatic_bins": 0.5055756850881205,
+      "within_compactness_tertiles": 0.4480690274570182,
+      "within_both": 0.4775852431525992,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "L_HYD_AROM",
+      "overall": 0.5264799659900096,
+      "within_aromatic_bins": 0.6011010658880641,
+      "within_compactness_tertiles": 0.5343212727739287,
+      "within_both": 0.6053102291783119,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "L_COMPACT",
+      "overall": 0.7579710915081305,
+      "within_aromatic_bins": 0.7960037992049812,
+      "within_compactness_tertiles": 0.7569284064665127,
+      "within_both": 0.782448295136948,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "L_HYD_AROM_COUNT",
+      "overall": 0.4261504942076735,
+      "within_aromatic_bins": 0.5137545291448271,
+      "within_compactness_tertiles": 0.41916859122401845,
+      "within_both": 0.5093907210732252,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "L_ALL_DESC",
+      "overall": 0.8485492613455202,
+      "within_aromatic_bins": 0.8687163612058958,
+      "within_compactness_tertiles": 0.8466608929946112,
+      "within_both": 0.8636109558412521,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "S_HYD_AROM",
+      "overall": 0.6529067913699649,
+      "within_aromatic_bins": 0.725665740317304,
+      "within_compactness_tertiles": 0.660107133692584,
+      "within_both": 0.740134153158189,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "G+HYD_AROM",
+      "overall": 0.7057232437028377,
+      "within_aromatic_bins": 0.7592781510535759,
+      "within_compactness_tertiles": 0.7139466256094431,
+      "within_both": 0.7732811626607043,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "G+COMPACT",
+      "overall": 0.8602189393134233,
+      "within_aromatic_bins": 0.8908080346149787,
+      "within_compactness_tertiles": 0.8586733384654863,
+      "within_both": 0.8971492453884852,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "G+HYD_AROM_COUNT",
+      "overall": 0.6675948559889467,
+      "within_aromatic_bins": 0.684525275266472,
+      "within_compactness_tertiles": 0.6727610982807287,
+      "within_both": 0.695695919508105,
+      "share_actives_covered_both": 0.9072164948453608
+    },
+    {
+      "model": "G+ALL_DESC",
+      "overall": 0.9238760760973536,
+      "within_aromatic_bins": 0.9461075737854856,
+      "within_compactness_tertiles": 0.9240441365152682,
+      "within_both": 0.9481274455002795,
+      "share_actives_covered_both": 0.9072164948453608
+    }
+  ],
+  "selection": {
+    "chosen_by_rule": "G+ALL_DESC",
+    "chosen_auc": 0.9238760760973536,
+    "eligible": [
+      "G+ALL_DESC"
+    ],
+    "n_forks": 12,
+    "optimism_allowance": 0.16816976684779208
+  },
+  "chosen_vs_baseline": {
+    "decoys": [
+      0.26079817196301414,
+      -0.062097207881200774,
+      0.5009844892631784
+    ],
+    "real_negatives": [
+      0.3315596940472232,
+      -0.026569636708593858,
+      0.5403397124545879
+    ]
+  },
+  "chosen_metrics": {
+    "model": "G+ALL_DESC",
+    "n_features": 19,
+    "pooled_auc": 0.9238760760973536,
+    "ci_low": 0.8226686893686607,
+    "ci_high": 0.974657340505049,
+    "se": 0.04141574995323037,
+    "auc_fold3": 0.8946688879633486,
+    "auc_fold4": 0.9536892361111111,
+    "ef1": 8.0,
+    "ef5": 8.75925925925926
+  },
+  "verdicts": {
+    "processing_parity": "INVESTIGATE: ['has_stereo_in_smiles', 'unassigned_stereocentres']",
+    "ligand_only_control": "gain not explained by descriptors alone",
+    "real_negatives_for_chosen_model": "SUPPORTED",
+    "matched_stratified": "MATCHING INSUFFICIENT: the ligand-only model still reaches 0.88 on the matched decoys, so the actives differ from decoys in descriptors that were not matched; this check cannot clear or convict",
+    "ligand_only_vs_G": "ligand-only models match or beat G: ['L_COMPACT', 'L_ALL_DESC']",
+    "fork_adjusted_auc": "0.924 reported, about 0.756 after a rough selection allowance"
+  },
+  "overall_suspect": true,
+  "gain_statistically_resolved": false
+}

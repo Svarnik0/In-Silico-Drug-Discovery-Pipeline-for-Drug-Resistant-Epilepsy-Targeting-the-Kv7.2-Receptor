@@ -1,0 +1,28 @@
+ALTERNATIVE AROMATIC OFFSET AGGREGATION AUDIT
+============================================================
+Rows: 984
+Active: 93
+Decoy: 891
+Scaffold groups: 43
+
+METRICS
+                      model cohort   n  active  roc_auc  average_precision       ef1      ef5  baseline_auc  baseline_ap
+ G_plus_parallel_min_offset pooled 984      93 0.777392           0.433333 10.580645 6.136774      0.715567     0.405568
+ G_plus_parallel_min_offset fold_3 477      48 0.816434           0.390888  7.950000 4.968750      0.714695     0.323760
+ G_plus_parallel_min_offset fold_4 507      45 0.743963           0.485032 11.266667 7.366667      0.746368     0.514547
+G_plus_parallel_mean_offset pooled 984      93 0.791391           0.445638 10.580645 5.925161      0.715567     0.405568
+G_plus_parallel_mean_offset fold_3 477      48 0.830760           0.401330  7.950000 4.968750      0.714695     0.323760
+G_plus_parallel_mean_offset fold_4 507      45 0.755026           0.496941 11.266667 6.933333      0.746368     0.514547
+G_plus_all_cycle_min_offset pooled 984      93 0.792863           0.457662 10.580645 5.925161      0.715567     0.405568
+G_plus_all_cycle_min_offset fold_3 477      48 0.838578           0.365639  7.950000 3.726562      0.714695     0.323760
+G_plus_all_cycle_min_offset fold_4 507      45 0.754545           0.554813 11.266667 9.100000      0.746368     0.514547
+
+PAIRED SCAFFOLD BOOTSTRAP DELTAS VS REBUILT MODEL G
+                      model  delta_auc_mean  delta_auc_ci_low  delta_auc_ci_high  delta_ap_mean  delta_ap_ci_low  delta_ap_ci_high  delta_ef1_mean  delta_ef1_ci_low  delta_ef1_ci_high  delta_ef5_mean  delta_ef5_ci_low  delta_ef5_ci_high
+ G_plus_parallel_min_offset        0.060495         -0.000753           0.117187       0.027321        -0.020610          0.075733        0.002538         -1.311644           1.743868       -0.219335         -1.241581           0.816013
+G_plus_parallel_mean_offset        0.074834          0.006613           0.137643       0.040603        -0.010031          0.093776       -0.103426         -2.323042           1.951659       -0.313003         -1.313895           0.959199
+G_plus_all_cycle_min_offset        0.074659         -0.002960           0.150511       0.049546        -0.033145          0.129896        0.322154          0.000000           2.472107       -0.221443         -1.879436           1.350741
+
+All results are exploratory and restricted to the common complete-case cohort.
+Cycle descriptors are aggregated within interaction groups, then compounds.
+No folds 0-2 were used.

@@ -1,0 +1,30 @@
+{
+  "experiment": "Test 3: flexible versus rigid TRP236",
+  "site": "pore_7CR2",
+  "flexible_residue": "A:TRP236",
+  "folds": [
+    3,
+    4
+  ],
+  "seed": 1,
+  "exhaustiveness": 8,
+  "paired_compounds": 40,
+  "scaffold_clusters": 7,
+  "pooled_metrics": {
+    "n": 40,
+    "actives": 4,
+    "decoys": 36,
+    "rigid_auc": 0.4513888888888889,
+    "flexible_auc": 0.4375,
+    "delta_auc_flex_minus_rigid": -0.013888888888888895,
+    "rigid_pr_auc": 0.11781274281274282,
+    "flexible_pr_auc": 0.13241185897435898
+  },
+  "delta_auc_cluster_bootstrap_95ci": [
+    -0.1473333333333333,
+    0.14035087719298245
+  ],
+  "bootstrap_replicates_requested": 2000,
+  "bootstrap_replicates_valid": 1993,
+  "interpretation_rule": "Positive delta means flexible TRP236 improves ROC-AUC. Treat as exploratory development-fold evidence only."
+}

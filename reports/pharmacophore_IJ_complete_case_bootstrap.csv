@@ -1,0 +1,5 @@
+comparison,delta_roc_auc,ci95_low_compound_bootstrap,ci95_high_compound_bootstrap,bootstrap_replicates,resampling_unit
+I_G_plus_pharmacophore_count minus G_D_plus_VSD,-0.008412456866065066,-0.017318140900615096,0.0005047474119640374,2000,compound (label-stratified; not scaffold-clustered)
+I_G_plus_pharmacophore_count minus D_similarity_vina_multipose,0.009548406455623049,-0.016986197140836216,0.0361494523865658,2000,compound (label-stratified; not scaffold-clustered)
+J_G_plus_four_HB_frequencies minus G_D_plus_VSD,-0.009998499689221396,-0.021915521786655765,0.0032738924491500965,2000,compound (label-stratified; not scaffold-clustered)
+J_G_plus_four_HB_frequencies minus D_similarity_vina_multipose,0.007962363632466718,-0.0180463274535439,0.034177079537904276,2000,compound (label-stratified; not scaffold-clustered)

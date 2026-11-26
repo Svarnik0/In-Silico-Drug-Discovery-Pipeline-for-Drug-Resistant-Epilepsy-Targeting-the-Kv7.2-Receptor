@@ -1,0 +1,4 @@
+compound_id,pose_index,n_ligand_heavy_atoms,listed_in_contact_residues,minimum_distance_A,distance_le_5A,is_ser110_contact
+DECOY00354,8,27,True,4.639,True,True
+DECOY00354,9,27,True,4.656,True,True
+DECOY00702,7,33,True,4.768,True,True

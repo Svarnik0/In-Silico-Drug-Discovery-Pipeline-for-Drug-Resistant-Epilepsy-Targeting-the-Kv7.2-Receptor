@@ -1,0 +1,13 @@
+site,ligand,native,seed,status,best_score,n_poses,seconds,top1_rmsd,best_top3_rmsd
+pore_7CR2,retigabine,True,1,ok,-7.9,9,21.2,5.2,0.96
+pore_7CR2,retigabine,True,2,ok,-8.024,9,23.2,1.08,1.08
+pore_7CR2,retigabine,True,3,ok,-7.966,9,22.4,1.88,0.97
+pore_7CR2,ztz240,False,1,ok,-7.828,9,7.8,,
+pore_7CR2,ztz240,False,2,ok,-7.812,9,7.8,,
+pore_7CR2,ztz240,False,3,ok,-7.745,9,7.9,,
+vsd_7CR1,retigabine,False,1,ok,-8.403,9,27.0,,
+vsd_7CR1,retigabine,False,2,ok,-8.372,9,27.5,,
+vsd_7CR1,retigabine,False,3,ok,-8.38,9,24.3,,
+vsd_7CR1,ztz240,True,1,ok,-8.206,9,8.1,1.29,1.29
+vsd_7CR1,ztz240,True,2,ok,-8.332,9,7.1,1.94,1.94
+vsd_7CR1,ztz240,True,3,ok,-8.339,9,7.8,1.95,1.95

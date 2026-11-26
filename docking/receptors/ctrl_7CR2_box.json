@@ -1,0 +1,16 @@
+{
+  "site": "ctrl_7CR2",
+  "pdb_id": "7CR2",
+  "ligand": "none (control)",
+  "center": [
+    113.363,
+    80.355,
+    113.367
+  ],
+  "size": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "note": "CONTROL box on the pore_7CR2 receptor: 363 receptor atoms (real pore box 360), 56.8 A from the pore box, 57.5 A from the vsd box, nearest receptor atom 3.0 A, tolerance +-20 %"
+}

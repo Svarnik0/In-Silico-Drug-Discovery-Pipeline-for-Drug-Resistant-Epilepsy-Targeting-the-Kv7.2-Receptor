@@ -1,0 +1,118 @@
+[
+  {
+    "ligand": "FBX",
+    "chain": "A",
+    "resnum": 1001,
+    "n_heavy_atoms": 22,
+    "centroid_xyz": [
+      108.12,
+      118.46,
+      102.87
+    ],
+    "extent_A": [
+      9.4,
+      7.3,
+      7.6
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "A:TRP236",
+      "A:PHE240",
+      "A:PHE305",
+      "A:ALA306",
+      "A:PRO308",
+      "A:LEU312",
+      "G:LEU299",
+      "G:ILE300",
+      "G:SER303",
+      "G:PHE304"
+    ]
+  },
+  {
+    "ligand": "FBX",
+    "chain": "B",
+    "resnum": 1001,
+    "n_heavy_atoms": 22,
+    "centroid_xyz": [
+      118.45,
+      135.39,
+      102.94
+    ],
+    "extent_A": [
+      7.2,
+      9.4,
+      7.5
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "A:LEU299",
+      "A:ILE300",
+      "A:SER303",
+      "A:PHE304",
+      "B:TRP236",
+      "B:PHE240",
+      "B:PHE305",
+      "B:ALA306",
+      "B:PRO308",
+      "B:LEU312"
+    ]
+  },
+  {
+    "ligand": "FBX",
+    "chain": "D",
+    "resnum": 1001,
+    "n_heavy_atoms": 22,
+    "centroid_xyz": [
+      135.24,
+      124.88,
+      102.87
+    ],
+    "extent_A": [
+      9.4,
+      7.3,
+      7.6
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "B:LEU299",
+      "B:ILE300",
+      "B:SER303",
+      "B:PHE304",
+      "D:TRP236",
+      "D:PHE240",
+      "D:PHE305",
+      "D:ALA306",
+      "D:PRO308",
+      "D:LEU312"
+    ]
+  },
+  {
+    "ligand": "FBX",
+    "chain": "G",
+    "resnum": 1001,
+    "n_heavy_atoms": 22,
+    "centroid_xyz": [
+      124.81,
+      108.1,
+      102.99
+    ],
+    "extent_A": [
+      7.3,
+      9.4,
+      7.5
+    ],
+    "contact_cutoff_A": 4.5,
+    "contact_residues": [
+      "D:LEU299",
+      "D:ILE300",
+      "D:SER303",
+      "D:PHE304",
+      "G:TRP236",
+      "G:PHE240",
+      "G:PHE305",
+      "G:ALA306",
+      "G:PRO308",
+      "G:LEU312"
+    ]
+  }
+]

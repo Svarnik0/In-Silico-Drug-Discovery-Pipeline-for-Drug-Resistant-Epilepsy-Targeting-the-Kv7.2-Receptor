@@ -1,0 +1,110 @@
+{
+ "tag": "FIRST",
+ "n_pool": 77,
+ "n_actives": 8,
+ "auc": {
+  "BEST (rank_best)": 0.9945652173913043,
+  "W": 1.0,
+  "C": 0.9909420289855073,
+  "logP baseline": 0.9003623188405798,
+  "HA baseline": 0.8786231884057971
+ },
+ "reading1": "REDISCOVERY SUPPORTED",
+ "auc_ci": [
+  0.9782608695652174,
+  1.0
+ ],
+ "matching_flag": true,
+ "reading2": {
+  "top_n": 40,
+  "hits": 8,
+  "p": 0.0036548055456023815,
+  "verdict": "ENRICHED",
+  "wilson": [
+   0.10499864973166874,
+   0.34757607381856676
+  ]
+ },
+ "topfrac": {
+  "0.01": {
+   "k": 1,
+   "hits": 1,
+   "ef": 9.625
+  },
+  "0.05": {
+   "k": 4,
+   "hits": 4,
+   "ef": 9.625
+  },
+  "0.1": {
+   "k": 8,
+   "hits": 7,
+   "ef": 8.421875
+  }
+ },
+ "reading3": {
+  "NEAR (>= 0.50)": {
+   "n": 4,
+   "auc": 0.9963768115942029
+  },
+  "FAR (< 0.50)": {
+   "n": 4,
+   "auc": 0.9927536231884058
+  }
+ },
+ "reading4": {
+  "n": 0,
+  "auc": NaN
+ },
+ "per_source": {
+  "HUMANWELL_US20260049061": {
+   "n": 8,
+   "auc": 0.9945652173913043,
+   "top5pct": 4
+  }
+ },
+ "reading5_far": {
+  "diff_ci": [
+   0.0036231884057970065,
+   0.08695652173913049
+  ]
+ },
+ "reading5": {
+  "auc_nn_lit": 0.9728260869565217,
+  "auc_nn_hts": 0.1358695652173913,
+  "diff": 0.021739130434782594,
+  "diff_ci": [
+   0.0,
+   0.05797101449275366
+  ],
+  "verdict": "NOT SEPARABLE FROM SIMILARITY",
+  "nn_top_hits": 8
+ },
+ "reading6": {
+  "n": 12,
+  "top40": 12,
+  "top5pct": 12,
+  "auc_act_vs_inact": 0.125,
+  "auc_ci": [
+   0.0,
+   0.25
+  ],
+  "verdict": "RANKED AS HITS"
+ },
+ "reading7": {
+  "n": 10,
+  "top40": 10,
+  "top5pct": 8,
+  "auc_act_vs_inact": 0.29999999999999993,
+  "auc_ci": [
+   0.0625,
+   0.55
+  ],
+  "verdict": "RANKED AS HITS"
+ },
+ "reading1b": {
+  "verdict": "REDISCOVERY SUPPORTED (BINNED)",
+  "sources_eval": 1,
+  "sources_ok": 1
+ }
+}

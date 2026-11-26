@@ -1,0 +1,30 @@
+term,target_chembl_id,pref_name,n_records
+Nav1.7 sodium channel,CHEMBL4296,Sodium channel protein type 9 subunit alpha,3000
+Nav1.8 sodium channel,CHEMBL5451,Sodium channel protein type 10 subunit alpha,817
+Nav1.5 sodium channel,CHEMBL1980,Sodium channel protein type 5 subunit alpha,1706
+hERG potassium channel,CHEMBL240,Voltage-gated inwardly rectifying potassium channel KCNH2,3000
+Cav2.2 calcium channel,CHEMBL4478,Voltage-dependent N-type calcium channel subunit alpha-1B,566
+Cav3.2 calcium channel,CHEMBL1859,Voltage-dependent T-type calcium channel subunit alpha-1H,848
+Kv1.3 potassium channel,CHEMBL4633,Potassium voltage-gated channel subfamily A member 3,993
+Kv1.5 potassium channel,CHEMBL4306,Potassium voltage-gated channel subfamily A member 5,848
+KCa3.1 potassium channel,CHEMBL4305,Intermediate conductance calcium-activated potassium channel protein 4,180
+Kir potassium channel,CHEMBL5529,Voltage-gated potassium channel KCNC1,1
+TRPV1,CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,2994
+TRPA1,CHEMBL6007,Transient receptor potential cation channel subfamily A member 1,2474
+TRPM8,CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,877
+TRPC6,CHEMBL2417347,Short transient receptor potential channel 6,276
+GABA-A receptor alpha-1,CHEMBL1962,Gamma-aminobutyric acid receptor subunit alpha-1,384
+nicotinic acetylcholine receptor alpha-7,CHEMBL2492,Neuronal acetylcholine receptor subunit alpha-7,2020
+P2X3 receptor,CHEMBL2998,P2X purinoceptor 3,2999
+P2X7 receptor,CHEMBL4805,P2X purinoceptor 7,3000
+NMDA receptor GluN2B,CHEMBL1904,"Glutamate receptor ionotropic, NMDA 2B",2255
+AMPA receptor GluA2,CHEMBL4016,Glutamate receptor 2,446
+sigma opioid receptor,CHEMBL287,Sigma non-opioid intracellular receptor 1,2998
+cannabinoid CB2 receptor,CHEMBL253,Cannabinoid receptor 2,3000
+histamine H3 receptor,CHEMBL264,Histamine H3 receptor,3000
+5-HT6 receptor,CHEMBL3371,5-hydroxytryptamine receptor 6,2998
+dopamine D3 receptor,CHEMBL234,D(3) dopamine receptor,2987
+fatty acid amide hydrolase,CHEMBL2243,Fatty-acid amide hydrolase 1,2881
+monoacylglycerol lipase,CHEMBL3590,Hormone-sensitive lipase,390
+cyclooxygenase-2,CHEMBL1835,Thromboxane-A synthase,962
+p38 MAP kinase,CHEMBL3961,Mitogen-activated protein kinase 11,326

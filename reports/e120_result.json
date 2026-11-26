@@ -1,0 +1,29 @@
+{
+ "BAG8": 0.6447610401098773,
+ "BAG8_ci": [
+  0.5888107771613218,
+  0.6990907479408115
+ ],
+ "assay history -f_all": 0.4435016411760597,
+ "assay history -f_all_ci": [
+  0.3863219266877749,
+  0.49993959677220484
+ ],
+ "assay history -f_noflux": 0.4852177759154503,
+ "assay history -f_noflux_ci": [
+  0.42648630627187556,
+  0.5431786934228734
+ ],
+ "BAG8 + history (z-sum)": 0.5997858323439719,
+ "BAG8 + history (z-sum)_ci": [
+  0.5394169664690468,
+  0.654858429252186
+ ],
+ "PR_BAG8": 0.8661498708010337,
+ "PR_assay history -f_all": 0.17916020671834626,
+ "PR_BAG8 + history (z-sum)": 0.709173126614987,
+ "A1": false,
+ "A2": false,
+ "A3": false,
+ "reading": "NOT SHOWN"
+}

@@ -1,0 +1,88 @@
+{
+ "tag": "FIRST",
+ "n_pool": 153,
+ "n_actives": 3,
+ "auc": {
+  "BEST (rank_best)": 1.0,
+  "W": 0.9977777777777778,
+  "C": 1.0,
+  "logP baseline": 0.5511111111111111,
+  "HA baseline": 0.4288888888888888
+ },
+ "reading1": "REDISCOVERY SUPPORTED",
+ "auc_ci": [
+  0.9999999999999999,
+  1.0
+ ],
+ "matching_flag": false,
+ "reading2": {
+  "top_n": 40,
+  "hits": 3,
+  "p": 0.016880924555252565,
+  "verdict": "ENRICHED",
+  "wilson": [
+   0.025835556771858226,
+   0.19864530159097524
+  ]
+ },
+ "topfrac": {
+  "0.01": {
+   "k": 2,
+   "hits": 2,
+   "ef": 51.0
+  },
+  "0.05": {
+   "k": 8,
+   "hits": 3,
+   "ef": 19.125
+  },
+  "0.1": {
+   "k": 15,
+   "hits": 3,
+   "ef": 10.200000000000001
+  }
+ },
+ "reading3": {
+  "NEAR (>= 0.50)": {
+   "n": 3,
+   "auc": 1.0
+  },
+  "FAR (< 0.50)": {
+   "n": 0,
+   "auc": NaN
+  }
+ },
+ "reading4": {
+  "n": 3,
+  "auc": 1.0
+ },
+ "per_source": {
+  "CHEUNG_JMC2012": {
+   "n": 3,
+   "auc": 1.0,
+   "top5pct": 3
+  }
+ },
+ "reading5": {
+  "auc_nn_lit": 1.0,
+  "auc_nn_hts": 0.9977777777777779,
+  "diff": 0.0,
+  "diff_ci": [
+   -1.1102230246251565e-16,
+   1.1102230246251565e-16
+  ],
+  "verdict": "NOT SEPARABLE FROM SIMILARITY",
+  "nn_top_hits": 3
+ },
+ "reading6": {
+  "n": 12,
+  "top40": 12,
+  "top5pct": 12,
+  "auc_act_vs_inact": 0.16666666666666666,
+  "auc_ci": [
+   0.0,
+   0.5
+  ],
+  "verdict": "RANKED AS HITS"
+ }
+}

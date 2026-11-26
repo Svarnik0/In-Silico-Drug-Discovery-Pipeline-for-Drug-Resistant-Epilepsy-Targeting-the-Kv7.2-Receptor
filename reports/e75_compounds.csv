@@ -1,0 +1,50 @@
+source,compound,label,value_printed,name_or_drawing,structure_source,smiles,formula,inchikey
+ARDP2022_T1,14,A,6.858,2-Amino-N-(4-fluorobenzyl)-4-methyl-6-morpholinonicotinamide,name,Cc1cc(N2CCOCC2)nc(N)c1C(=O)NCc1ccc(F)cc1,C18H21FN4O2,KMAWOPGEDMPRRX-UHFFFAOYSA-N
+ARDP2022_T1,17,A,0.500,"N-(4-Fluorobenzyl)-6-methoxy-4-methyl-(2,4'-bipyridine)-5-carboxamide",name,COc1nc(-c2ccncc2)cc(C)c1C(=O)NCc1ccc(F)cc1,C20H18FN3O2,YQBSRJVAEDEVFC-UHFFFAOYSA-N
+ARDP2022_T1,18a,A,0.117,N-(4-Fluorobenzyl)-2-methoxy-4-methyl-6-morpholinonicotinamide,name,COc1nc(N2CCOCC2)cc(C)c1C(=O)NCc1ccc(F)cc1,C19H22FN3O3,HBVWYWGWWSKZHE-UHFFFAOYSA-N
+ARDP2022_T1,18b,A,0.017,N-(4-Fluorobenzyl)-2-(propan-2-yloxy)-4-methyl-6-morpholinonicotinamide,name,Cc1cc(N2CCOCC2)nc(OC(C)C)c1C(=O)NCc1ccc(F)cc1,C21H26FN3O3,RSBPQPXYVIMAQD-UHFFFAOYSA-N
+ARDP2022_T1,18c,A,0.012,"N-(4-Fluorobenzyl)-4-methyl-6-morpholino-2-(2,2,2-trifluoroethoxy)nicotinamide",name,Cc1cc(N2CCOCC2)nc(OCC(F)(F)F)c1C(=O)NCc1ccc(F)cc1,C20H21F4N3O3,CZFSLQHVARJTKP-UHFFFAOYSA-N
+ARDP2022_T1,18d,A,3.799,N-Butyl-2-methoxy-4-methyl-6-morpholinonicotinamide,name,CCCCNC(=O)c1c(C)cc(N2CCOCC2)nc1OC,C16H25N3O3,MSDGNKMGNZOAGE-UHFFFAOYSA-N
+ARDP2022_T1,18e,A,0.040,N-(4-Fluorobenzyl)-2-methoxy-4-methyl-6-(piperidin-1-yl)nicotinamide,name,COc1nc(N2CCCCC2)cc(C)c1C(=O)NCc1ccc(F)cc1,C20H24FN3O2,SCDYZPMBZUOWQY-UHFFFAOYSA-N
+ARDP2022_T1,20,A,0.143,"6-(3,6-Dihydro-2H-pyran-4-yl)-N-(4-fluorobenzyl)-2-methoxy-4-methylnicotinamide",name,COc1nc(C2=CCOCC2)cc(C)c1C(=O)NCc1ccc(F)cc1,C20H21FN2O3,QBSVAZWGZQVGFS-UHFFFAOYSA-N
+ARDP2022_T1,21,A,2.402,N-(4-Fluorobenzyl)-2-methoxy-4-methyl-6-(oxan-4-yl)nicotinamide,name,COc1nc(C2CCOCC2)cc(C)c1C(=O)NCc1ccc(F)cc1,C20H23FN2O3,VCABGENJVIXGGM-UHFFFAOYSA-N
+ARDP2022_T1,28a,A,8.632,N-(4-Fluorobenzyl)-4-methyl-6-morpholinonicotinamide,name,Cc1cc(N2CCOCC2)ncc1C(=O)NCc1ccc(F)cc1,C18H20FN3O2,VQMNQXPZCWOYOZ-UHFFFAOYSA-N
+ARDP2022_T1,40a,A,0.126,4-Ethyl-N-(4-fluorobenzyl)-6-methyl-2-morpholinopyrimidine-5-carboxamide,name,CCc1nc(N2CCOCC2)nc(C)c1C(=O)NCc1ccc(F)cc1,C19H23FN4O2,BLZYDCUYUAHDCD-UHFFFAOYSA-N
+ARDP2022_T1,40b,A,0.035,4-Ethyl-6-methyl-2-morpholino-N-[3-(trifluoromethyl)benzyl]pyrimidine-5-carboxamide,name,CCc1nc(N2CCOCC2)nc(C)c1C(=O)NCc1cccc(C(F)(F)F)c1,C20H23F3N4O2,NRBXUTIKEGSZRL-UHFFFAOYSA-N
+ARDP2022_T1,40c,A,2.134,"N-(3,3-Dimethylbutyl)-4-ethyl-6-methyl-2-morpholinopyrimidine-5-carboxamide",name,CCc1nc(N2CCOCC2)nc(C)c1C(=O)NCCC(C)(C)C,C18H30N4O2,DMPVDQNWVSJTEG-UHFFFAOYSA-N
+ARDP2022_T1,54,A,2.245,"4-{5-[5-(4-Fluorobenzyl)-1H-1,2,4-triazol-3-yl]-6-methoxy-4-methylpyridin-2-yl}morpholine",name,COc1nc(N2CCOCC2)cc(C)c1-c1n[nH]c(Cc2ccc(F)cc2)n1,C20H22FN5O2,NFLKGPJGSNJICQ-UHFFFAOYSA-N
+ARDP2022_T1,47,A,1.179,"4-[5-(5-Benzyl-1,2,4-oxadiazol-3-yl)-6-methoxy-4-methylpyridin-2-yl]morpholine",name,COc1nc(N2CCOCC2)cc(C)c1-c1noc(Cc2ccccc2)n1,C20H22N4O3,ULRZOOUWUGVQSL-UHFFFAOYSA-N
+ARDP2022_T1,18f,I,no activity up to 20 uM,N-(4-Fluorobenzyl)-2-isopropoxy-4-methyl-6-(2-oxa-6-azaspiro[3.3] heptan-6-yl)nicotinamide,name,Cc1cc(N2CC3(COC3)C2)nc(OC(C)C)c1C(=O)NCc1ccc(F)cc1,C22H26FN3O3,VIHPNQRIQOFTIC-UHFFFAOYSA-N
+ARDP2022_T1,19a,I,no activity up to 20 uM,"N-(4-Fluorobenzyl)-4-methyl-6-morpholino-2-oxo-1,2-dihydropyridine-3-carboxamide",name,Cc1cc(N2CCOCC2)[nH]c(=O)c1C(=O)NCc1ccc(F)cc1,C18H20FN3O3,LGORQGXXLBDXGD-UHFFFAOYSA-N
+ARDP2022_T1,25,I,no activity up to 20 uM,N-(4-Fluorobenzyl)-2-methoxy-6-morpholinonicotinamide,name,COc1nc(N2CCOCC2)ccc1C(=O)NCc1ccc(F)cc1,C18H20FN3O3,JNCVYAMMBDOPJV-UHFFFAOYSA-N
+ARDP2022_T1,28b,I,no activity up to 20 uM,N-(4-Fluorobenzyl)-6-morpholinonicotinamide,name,O=C(NCc1ccc(F)cc1)c1ccc(N2CCOCC2)nc1,C17H18FN3O2,WXOOPFWZGGMVPD-UHFFFAOYSA-N
+ARDP2022_T1,29,I,no activity up to 20 uM,N-(4-Fluorobenzyl)-2-isopropoxy-4-methylnicotinamide,name,Cc1ccnc(OC(C)C)c1C(=O)NCc1ccc(F)cc1,C17H19FN2O2,AJROXXBMFQJKJI-UHFFFAOYSA-N
+ARDP2022_T1,44,I,no activity up to 20 uM,"N-(4-Fluorobenzyl)-4-methyl-6-morpholinoisoxazolo[5,4-b]pyridin-3-amine",name,Cc1cc(N2CCOCC2)nc2onc(NCc3ccc(F)cc3)c12,C18H19FN4O2,LNCRWGQCTJCFDW-UHFFFAOYSA-N
+ARDP2022_T1,49,I,no activity up to 20 uM,4-Fluoro-N-[(2-methoxy-4-methyl-6-morpholinopyridin-3-yl)methyl]benzamide,name,COc1nc(N2CCOCC2)cc(C)c1CNC(=O)c1ccc(F)cc1,C19H22FN3O3,MECXGWSVIWDJFN-UHFFFAOYSA-N
+CMDC2022_T1,27,A,4.123,Isobutyl (6-{[(4-fluorophenyl)amino]methyl}-2-methylpyridin-3yl)carbamate,name,Cc1nc(CNc2ccc(F)cc2)ccc1NC(=O)OCC(C)C,C18H22FN3O2,MIKGOEOPZOVTCH-UHFFFAOYSA-N
+CMDC2022_T1,35a,A,0.143,"N-(4-{[(4-Fluorophenyl)amino]methyl}-2,6-dimethylphenyl)butyramide",name,CCCC(=O)Nc1c(C)cc(CNc2ccc(F)cc2)cc1C,C19H23FN2O,CCTAWTNROKEMMH-UHFFFAOYSA-N
+CMDC2022_T1,35b,A,0.675,N-(4-{[(4-Fluorophenyl)amino]methyl}-2-methylphenyl)butyramide,name,CCCC(=O)Nc1ccc(CNc2ccc(F)cc2)cc1C,C18H21FN2O,IMMNNWSVPCTHKC-UHFFFAOYSA-N
+CMDC2022_T1,35c,A,1.505,N-(2-Fluoro-4-{[(4-fluorophenyl)amino]methyl}phenyl)butyramide,name,CCCC(=O)Nc1ccc(CNc2ccc(F)cc2)cc1F,C17H18F2N2O,LQQRYURYOMROQB-UHFFFAOYSA-N
+CMDC2022_T1,35d,A,0.362,N-(4-{[(4-Fluorophenyl)amino]methyl}-2-(trifluoromethyl)phenyl)butyramide hydrochloride,name,CCCC(=O)Nc1ccc(CNc2ccc(F)cc2)cc1C(F)(F)F,C18H18F4N2O,WNVVFDKDXPPHDL-UHFFFAOYSA-N
+CMDC2022_T1,35f,A,7.858,N-(2-Methyl-4-{[(5-methylpyridin-2-yl)amino]methyl}phenyl)butyramide,name,CCCC(=O)Nc1ccc(CNc2ccc(C)cn2)cc1C,C18H23N3O,NPWAWFNOZDQBSZ-UHFFFAOYSA-N
+CMDC2022_T1,42a,A,5.454,N-(3-Bromo-5-{[(4-fluorophenyl)amino]methyl}pyridin-2yl)butyramide,name,CCCC(=O)Nc1ncc(CNc2ccc(F)cc2)cc1Br,C16H17BrFN3O,OPOQDFXEMSNOJM-UHFFFAOYSA-N
+CMDC2022_T1,43a,A,4.840,N-(5-{[(4-Fluorophenyl)amino]methyl}-3-methylpyridin-2yl)butyramide,name,CCCC(=O)Nc1ncc(CNc2ccc(F)cc2)cc1C,C17H20FN3O,NMCPIXJUJOWSDA-UHFFFAOYSA-N
+CMDC2022_T1,43b,A,0.677,"N-(5-{[(4-Fluorophenyl)amino]methyl}-3-methylpyridin-2-yl)-3,3dimethylbutanamide",name,Cc1cc(CNc2ccc(F)cc2)cnc1NC(=O)CC(C)(C)C,C19H24FN3O,MWIUJHLSUSBSPG-UHFFFAOYSA-N
+CMDC2022_T1,43c,A,2.015,N-(3-Cyclopropyl-5-{[(4-fluorophenyl)amino]methyl}pyridin-2yl)butyramide,name,CCCC(=O)Nc1ncc(CNc2ccc(F)cc2)cc1C1CC1,C19H22FN3O,ZKENXKSLMKTZPC-UHFFFAOYSA-N
+CMDC2022_T1,53,A,2.361,N-(4-{[(4-Fluorophenyl)amino]methyl}-2-methylphenyl)-3-(1H-pyrazol-1-yl)propanamide,name,Cc1cc(CNc2ccc(F)cc2)ccc1NC(=O)CCn1cccn1,C20H21FN4O,QNVOYJXSSCMZME-UHFFFAOYSA-N
+CMDC2022_T1,21,I,inactive up to 20 uM,Ethyl [2-amino-6-(phenylethynyl)pyridin-3-yl]carbamate,name,CCOC(=O)Nc1ccc(C#Cc2ccccc2)nc1N,C16H15N3O2,BXVQZABLMNZTGU-UHFFFAOYSA-N
+CMDC2022_T1,35e,I,inactive up to 20 uM,"N-(4-{[(2,4-Difluorophenyl)amino]methyl}-2-methylphenyl)nicotinamide",name,Cc1cc(CNc2ccc(F)cc2F)ccc1NC(=O)c1cccnc1,C20H17F2N3O,GUODCRDNJZXCLH-UHFFFAOYSA-N
+CMDC2022_T1,48,I,inactive up to 20 uM,N-(4-{[(4-Fluorophenyl)amino]methyl}-2-methylphenyl)-2(hydroxymethyl)benzamide,name,Cc1cc(CNc2ccc(F)cc2)ccc1NC(=O)c1ccccc1CO,C22H21FN2O2,LDMQQMLZFCCTNE-UHFFFAOYSA-N
+OMEGA2022_T2,36a,A,3.515,N-Butyl-6-[(4-fluorobenzyl)amino]-2-methoxy-4methylnicotinamide,name,CCCCNC(=O)c1c(C)cc(NCc2ccc(F)cc2)nc1OC,C19H24FN3O2,QOKQJDULCPFFEC-UHFFFAOYSA-N
+OMEGA2022_T2,36b,A,0.310,N-(4-Fluorobenzyl)-6-[(4-fluorobenzyl)amino]-2-methoxy-4-methylnicotinamide,name,COc1nc(NCc2ccc(F)cc2)cc(C)c1C(=O)NCc1ccc(F)cc1,C22H21F2N3O2,FGIQSZQFNBHZSO-UHFFFAOYSA-N
+OMEGA2022_T2,17,I,inactive up to 10 uM,2-Amino-4-[(4-fluorobenzyl)amino]-N-isobutylbenzamide,name,CC(C)CNC(=O)c1ccc(NCc2ccc(F)cc2)cc1N,C18H22FN3O,XLMSYJGOHWCETI-UHFFFAOYSA-N
+OMEGA2022_T2,21,I,inactive up to 10 uM,2-Amino-N-butyl-6-[(4-fluorobenzyl)amino]nicotinamide,name,CCCCNC(=O)c1ccc(NCc2ccc(F)cc2)nc1N,C17H21FN4O,QBXXIWRDXUMOLZ-UHFFFAOYSA-N
+OMEGA2022_T2,28a,I,inactive up to 10 uM,4-[(4-Fluorobenzyl)amino]-N-isobutyl-2-methoxybenzamide,name,COc1cc(NCc2ccc(F)cc2)ccc1C(=O)NCC(C)C,C19H23FN2O2,QOYLSQWFJANPSX-UHFFFAOYSA-N
+OMEGA2022_T2,28b,I,inactive up to 10 uM,N-(4-Fluorobenzyl)-4-[(4-fluorobenzyl)amino]-2-methoxybenzamide,name,COc1cc(NCc2ccc(F)cc2)ccc1C(=O)NCc1ccc(F)cc1,C22H20F2N2O2,ODEVFAFBYWWTIJ-UHFFFAOYSA-N
+OMEGA2022_T2,47,I,inactive up to 10 uM,2-Ethyl-4-[(4-fluorobenzyl)amino]-N-propylbenzamide hydrochloride,name,CCCNC(=O)c1ccc(NCc2ccc(F)cc2)cc1CC,C19H23FN2O,PVLMCZRZTVTVTK-UHFFFAOYSA-N
+OMEGA2022_T2,55a,I,inactive up to 10 uM,"4-Fluoro-N-[(4-methyl-2,6-dimorpholinopyridin-3-yl)methyl]benzamide",name,Cc1cc(N2CCOCC2)nc(N2CCOCC2)c1CNC(=O)c1ccc(F)cc1,C22H27FN4O3,ZUKJZXACERFXBE-UHFFFAOYSA-N
+OMEGA2022_T2,55b,I,inactive up to 10 uM,"2-(3,5-Difluorophenyl)-N-[(4-methyl-2,6-dimorpholinopyridin-3-yl)methyl]acetamide",name,Cc1cc(N2CCOCC2)nc(N2CCOCC2)c1CNC(=O)Cc1cc(F)cc(F)c1,C23H28F2N4O3,TWJLBFMKPQUALI-UHFFFAOYSA-N
+OMEGA2022_T2,61,I,inactive up to 10 uM,"N-[(2-Amino-4-methyl-6-morpholinopyridin-3-yl)methyl]-2-(3,5-difluorophenyl)acetamide",name,Cc1cc(N2CCOCC2)nc(N)c1CNC(=O)Cc1cc(F)cc(F)c1,C19H22F2N4O2,LNJNCLKUYHDFAO-UHFFFAOYSA-N
+OMEGA2022_T2,66,I,inactive up to 10 uM,Isobutyl ({6-[(4-Fluorobenzyl)amino]-4-methyl-2morpholinopyridin-3-yl}methyl)carbamate,name,Cc1cc(NCc2ccc(F)cc2)nc(N2CCOCC2)c1CNC(=O)OCC(C)C,C23H31FN4O3,HOWOWADCCWUONK-UHFFFAOYSA-N
+ARDP2022_T1,6,A,0.310 (previously published; = OMEGA 36b),N-(4-Fluorobenzyl)-6-[(4-fluorobenzyl)amino]-2-methoxy-4-methylnicotinamide,name,COc1nc(NCc2ccc(F)cc2)cc(C)c1C(=O)NCc1ccc(F)cc1,C22H21F2N3O2,FGIQSZQFNBHZSO-UHFFFAOYSA-N
+ARDP2022_T1,10,A,0.011 (previously published; Omega 49),DRAWING:O=C(Cc1cc(F)cc(F)c1)Nc1ccc(N2CCOCC2)nc1N1CCOCC1,drawing,O=C(Cc1cc(F)cc(F)c1)Nc1ccc(N2CCOCC2)nc1N1CCOCC1,C21H24F2N4O3,ATUDDHLVOKQDMU-UHFFFAOYSA-N

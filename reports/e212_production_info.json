@@ -1,0 +1,21 @@
+{
+ "heldout_W_share_ge90": 1.0,
+ "heldout_C_share_ge90": 1.0,
+ "heldout_reading": "NOT LEARNED (held-out W share >= 0.90 is > 0.50)",
+ "families": 27,
+ "pool_positives": 1414,
+ "vkey": "s",
+ "w_ranking": "bag8",
+ "w_for_C": "single",
+ "u_bag": false,
+ "coef": {
+  "logitW": 0.4264098707512277,
+  "logitGF": 0.7505779321184307,
+  "maxsim_HTS": -0.60425340767863,
+  "maxsim_lit": 0.9222191859789369,
+  "u": -0.17669656857030042,
+  "logitW*maxsim_lit": 0.6534651599670749,
+  "logitGF*(HTS-lit)": 0.10030320385438607
+ },
+ "status": "C NOT CONFIRMED"
+}

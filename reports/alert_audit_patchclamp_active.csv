@@ -1,0 +1,34 @@
+cid,smiles,w236,cross,alerts
+16445308,CCCCC1CCC(C(=O)NCC(c2ccco2)N2CCOCC2)CC1,inactive,False,
+17266820,CCOc1ccccc1NC(=O)NC(C)c1ccc2c(c1)OCO2,inactive,False,
+135512343,Oc1c(Cl)cc(Cl)cc1/C=N/c1nccs1,active,True,"schiff_base, phenol_chelator"
+1415822,Cc1oc2cc([N+](=O)[O-])c(O)c([N+](=O)[O-])c2c1C(=O)c1ccc(Cl)cc1,active,False,"nitro_aromatic, phenol_chelator"
+16014337,CCc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccc(C)cc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16014365,CC(C)c1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16014492,CCc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3cccc(C)c3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446302,CC(C)c1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3F)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446305,CSc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3F)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446382,CSc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccc(C)cc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446399,CC(C)c1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccc(F)cc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446678,CCc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16446868,CCSc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccc(F)cc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16447014,CCCc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3cccc(C)c3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16447016,CSc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3cccc(C)c3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+16452961,Cc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccccc3C)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+2854424,CC1=C(C(=O)OC2CCCCCCC2)C(c2cccc(O)c2)NC(=O)N1,active,False,michael_acceptor
+2932429,Cc1ccc(NC(=O)C2CC2c2ccccc2)c([N+](=O)[O-])c1,active,False,nitro_aromatic
+3490356,C#CCn1c(=NC(=O)CSC(C)=O)sc2cc(F)ccc21,active,False,thioester
+556143,Cc1nc(C)c(-c2csc(Nc3ccccn3)n2)s1,active,False,
+750417,COC(=O)CSc1[nH]c2ccc(F)cc2c1[N+](=O)[O-],active,False,nitro_aromatic
+762535,O=C(Nc1cccnc1)c1ccc(Cl)c(Cl)c1,active,False,
+2953827,Cc1cc(Cl)c(S(=O)(=O)N2CCN(c3ccccn3)CC2)cc1OCC(=O)NC1CCCCC1,inactive,False,
+135458746,O=C(Cc1ccccc1)N/N=C/c1cc(Br)cc(Cl)c1O,active,False,"acyl_hydrazone, phenol_chelator"
+16014339,CCCc1nnc(NC(=O)c2nc(S(=O)(=O)Cc3ccc(C)cc3)ncc2Cl)s1,active,False,sulfonyl_azine_SNAr
+3693244,CC(C)n1c(O)c(N=Nc2ccc(Cl)c(C(=O)O)c2)c2ccccc21,active,False,
+902659,O=C(Nc1ccc(Oc2ccc3ccccc3c2)cc1)c1ccco1,active,False,
+1870641,S=C(Nc1ccc(Oc2ccccc2)cc1)Nc1cccnc1,active,False,
+24980930,CC(C)(C)c1ccc(OCCC(=O)NCC(c2cccs2)N2CCOCC2)cc1,inactive,False,
+617439,Clc1ccc(Nc2ccc(Cl)nn2)cc1,active,True,
+1251205,CCOC(=O)c1c(-c2ccc(C)o2)csc1NC(=S)NC(=O)N(C)C,active,True,
+6023693,Cc1ccccc1NC1=C/C(=N\S(=O)(=O)c2ccc(C(=O)O)cc2)c2ccccc2C1=O,active,True,michael_acceptor
+1767613,CCCCn1c(-c2csc(C(C)C)c2)n[nH]c1=S,active,True,

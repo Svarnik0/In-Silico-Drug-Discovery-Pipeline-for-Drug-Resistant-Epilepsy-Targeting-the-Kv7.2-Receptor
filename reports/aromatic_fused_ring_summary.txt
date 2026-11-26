@@ -1,0 +1,45 @@
+FUSED AROMATIC RING VALIDATION
+=======================================================
+Pose CSV rows: 9991
+Interaction groups processed: 14259
+Groups with constituent cycles: 14020
+Total constituent cycles: 14847
+Missing pose files: 0
+Missing pose models: 0
+
+CYCLE SEARCH STATUS
+cycle_search_status
+constituent_cycles_found        14020
+no_5_or_6_member_cycle_found      239
+
+ORIGINAL GROUP SIZES
+n_group_atoms
+5       104
+6     11300
+7       139
+8       893
+9         7
+10     1237
+11      185
+12      226
+14       81
+16       74
+18       13
+
+CONSTITUENT CYCLE SIZES
+cycle_size
+6    14847
+
+GEOMETRY CLASSIFICATIONS
+geometry_class
+intermediate_orientation            4490
+parallel_displaced_plausible        3319
+parallel_large_lateral_offset       2545
+edge_to_face_candidate              2413
+edge_or_t_large_plane_separation    1185
+outside_cycle_centroid_cutoff        891
+parallel_large_plane_separation        4
+
+Interpretation: cycles are inferred from PDBQT atom types and
+coordinate distances. These are candidate ring geometries, not
+definitive bond-order-aware aromaticity assignments.

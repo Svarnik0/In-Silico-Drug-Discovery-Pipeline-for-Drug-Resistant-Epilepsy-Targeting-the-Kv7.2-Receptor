@@ -1,0 +1,18 @@
+{
+ "families": 24,
+ "pool_positives": 1030,
+ "vkey": "s",
+ "w_ranking": "bag8",
+ "w_for_C": "single",
+ "u_bag": false,
+ "coef": {
+  "logitW": 0.3778057181650804,
+  "logitGF": 0.7665384162319314,
+  "maxsim_HTS": -0.46617894792904274,
+  "maxsim_lit": 0.9344342519080615,
+  "u": -0.1799130494734675,
+  "logitW*maxsim_lit": 0.6004896545366442,
+  "logitGF*(HTS-lit)": 0.06985900969775423
+ },
+ "status": "C NOT CONFIRMED"
+}

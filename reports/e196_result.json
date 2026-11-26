@@ -1,0 +1,9 @@
+{
+ "w_input": "single",
+ "u_source": "sub5",
+ "g1": true,
+ "g2": false,
+ "g3": true,
+ "g4": true,
+ "reading": "BAGGED W NOT ACCEPTED UNDER C: production C on single-W features; u from 5 subsample members; C supported at bag level (G4)"
+}

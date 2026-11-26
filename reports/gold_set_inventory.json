@@ -1,0 +1,25 @@
+{
+  "G-A": {
+    "n_pos": 25,
+    "n_neg": 9,
+    "n_pos_clusters": 12,
+    "usable": false,
+    "auc_half_width": {
+      "0.6": 0.211,
+      "0.7": 0.188,
+      "0.8": 0.153
+    }
+  },
+  "G-B_failed_confirmation": 384,
+  "G-C": {
+    "n_pos": 46,
+    "n_neg": 2420,
+    "n_pos_clusters": 15,
+    "usable": true,
+    "auc_half_width": {
+      "0.6": 0.087,
+      "0.7": 0.085,
+      "0.8": 0.077
+    }
+  }
+}

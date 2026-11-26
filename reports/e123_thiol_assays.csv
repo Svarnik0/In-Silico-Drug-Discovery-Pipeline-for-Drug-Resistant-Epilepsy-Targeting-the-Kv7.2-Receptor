@@ -1,0 +1,22 @@
+aid,name,n_sulfone,act_sulfone,n_ctrl,act_ctrl,p,T1
+1974,Fluorescence polarization-based counterscreen for RBBP9 inhibitors: primary biochemical hi,57,0,332,1,1.0,False
+588456,qHTS Assay for Substrates of Mammalian Selenoprotein Thioredoxin Reductase 1 (TrxR1): qHTS,57,0,336,0,1.0,False
+485364,qHTS Assay for the Inhibitors of Schistosoma Mansoni Peroxiredoxins,54,52,306,8,1.5922465328987663e-51,True
+743238,High Content Cell-Based Imaging Primary HTS to Identify Small Molecules Involved in X-Chro,53,0,216,0,1.0,False
+588453,qHTS Assay for Inhibitors of Mammalian Selenoprotein Thioredoxin Reductase 1 (TrxR1): qHTS,50,45,322,4,1.714289598461488e-47,True
+449750,Fluorescence Cell-Free Homogeneous Secondary Screen to Identify Non-Covalent Inhibitors of,42,13,1,0,1.0,False
+878,NIH Compound Library Profiling: Compound and DTT Dependent Redox Cycling H2O2 Generation.,2,0,204,0,1.0,False
+1776,Profiling compound fluorescence on GSH Beads with 488 nm excitation and 530 nm emission,2,0,204,1,1.0,False
+448,Schistosoma Mansoni Peroxiredoxins (Prx2),1,0,64,0,1.0,False
+1805526,"Fluorescence MPro inhibition assay from Article 10.1101/2020.10.29.339317: ""Open Science D",1,1,0,0,,False
+1919861,"Fluorescence Mpro inhibition assay (S1) from Article : ""Open science discovery of potent n",1,1,0,0,,False
+743394,High Content Cell-Based Imaging Primary HTS to Identify Small Molecules Involved in X-Chro,1,0,1,0,1.0,False
+1752860,Inhibition of Schistosoma mansoni thioredoxin glutathione reductase incubated for 30 mins ,1,1,0,0,,False
+1805525,"RapidFire MPro inhibition assay from Article 10.1101/2020.10.29.339317: ""Open Science Disc",1,1,0,0,,False
+1324,Profiling Assay to determine GST-GSH interactions in multiplex bead-based assays (HPSMTB b,0,0,2,0,,False
+1769,Profiling Assay to determine GST-GSH interactions in multiplex bead-based assays,0,0,1,1,,False
+488772,qHTS Assay for Substrates of Mammalian Selenoprotein Thioredoxin Reductase 1 (TrxR1),0,0,1,0,,False
+624156,Fluorescence Cell-Based Primary  HTS to Identify Reactive Oxygen Species Inducers in Cance,0,0,10,0,,False
+488773,qHTS Assay for Inhibitors of Mammalian Selenoprotein Thioredoxin Reductase 1 (TrxR1),0,0,1,0,,False
+1845191,Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 1 (G,0,0,1,0,,False
+1845192,Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 4 (G,0,0,1,0,,False

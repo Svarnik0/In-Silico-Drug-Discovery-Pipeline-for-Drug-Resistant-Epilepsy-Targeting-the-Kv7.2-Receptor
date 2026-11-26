@@ -1,0 +1,43 @@
+{
+ "family": "E207_Ono",
+ "n": 46,
+ "groups": 3,
+ "matched": 14,
+ "B0_plain": 0.5828571428571429,
+ "evaluable": false,
+ "cw_Wbag": 0.7815384615384616,
+ "plain_Wbag": 0.7314285714285714,
+ "groups_Wbag": {
+  "0": 0.7230769230769233,
+  "1": 0.84,
+  "2": null
+ },
+ "cw_Wsingle": 0.8,
+ "plain_Wsingle": 0.8171428571428573,
+ "groups_Wsingle": {
+  "0": 0.8200000000000001,
+  "1": 0.78,
+  "2": null
+ },
+ "cw_C": 0.7715384615384615,
+ "plain_C": 0.8842857142857142,
+ "groups_C": {
+  "0": 0.9030769230769231,
+  "1": 0.64,
+  "2": null
+ },
+ "cw_GF": 0.4792307692307692,
+ "plain_GF": 0.6671428571428571,
+ "groups_GF": {
+  "0": 0.6984615384615384,
+  "1": 0.26,
+  "2": null
+ },
+ "ge90_Wbag": 0.9130434782608695,
+ "ge95_Wbag": 0.7608695652173914,
+ "median_pct_Wbag": 0.974469186949767,
+ "ge90_C": 1.0,
+ "ge95_C": 0.8695652173913043,
+ "median_pct_C": 0.993008803728638,
+ "reading": "NOT EVALUABLE (too few matched decoys or B0 check outside [0.42, 0.58]): percentiles only; no cw-AUC reading"
+}

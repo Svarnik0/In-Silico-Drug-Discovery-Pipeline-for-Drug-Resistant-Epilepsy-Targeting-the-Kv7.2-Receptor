@@ -1,0 +1,79 @@
+AROMATIC GEOMETRY VALIDATION SUMMARY
+=======================================================
+Validated interaction records: 14259
+Compounds represented: 1066
+Pose files missing: 0
+Pose models missing: 0
+
+VALIDATION STATUS
+validation_status
+geometry_recomputed    11250
+ligand_ring_failed      3009
+
+RECOMPUTED GEOMETRY CLASS
+recomputed_geometry_class
+intermediate_orientation                3654
+NaN                                     3009
+parallel_displaced_plausible            2546
+edge_to_face_candidate                  2052
+parallel_but_large_lateral_offset       2005
+edge_or_t_but_plane_separation_large     989
+parallel_but_large_plane_separation        4
+
+LIGAND RING GEOMETRY
+ligand_ring_validation
+noncanonical_ring_size                      2855
+geometry_consistent_max_plane_dev_0.001A    1583
+geometry_consistent_max_plane_dev_0.002A     998
+geometry_consistent_max_plane_dev_0.007A     863
+geometry_consistent_max_plane_dev_0.006A     842
+geometry_consistent_max_plane_dev_0.004A     840
+geometry_consistent_max_plane_dev_0.005A     828
+geometry_consistent_max_plane_dev_0.003A     815
+geometry_consistent_max_plane_dev_0.008A     703
+geometry_consistent_max_plane_dev_0.010A     572
+geometry_consistent_max_plane_dev_0.000A     552
+geometry_consistent_max_plane_dev_0.009A     510
+geometry_consistent_max_plane_dev_0.011A     321
+geometry_consistent_max_plane_dev_0.012A     236
+geometry_consistent_max_plane_dev_0.015A     167
+geometry_consistent_max_plane_dev_0.016A     158
+ring_atom_degree_below_two                   154
+geometry_consistent_max_plane_dev_0.013A     139
+geometry_consistent_max_plane_dev_0.018A     131
+geometry_consistent_max_plane_dev_0.019A     109
+geometry_consistent_max_plane_dev_0.020A     109
+geometry_consistent_max_plane_dev_0.017A     104
+geometry_consistent_max_plane_dev_0.014A      91
+geometry_consistent_max_plane_dev_0.022A      72
+geometry_consistent_max_plane_dev_0.027A      68
+geometry_consistent_max_plane_dev_0.021A      61
+geometry_consistent_max_plane_dev_0.025A      51
+geometry_consistent_max_plane_dev_0.024A      45
+geometry_consistent_max_plane_dev_0.030A      44
+geometry_consistent_max_plane_dev_0.032A      39
+geometry_consistent_max_plane_dev_0.023A      36
+geometry_consistent_max_plane_dev_0.034A      31
+geometry_consistent_max_plane_dev_0.033A      23
+geometry_consistent_max_plane_dev_0.029A      21
+geometry_consistent_max_plane_dev_0.028A      20
+geometry_consistent_max_plane_dev_0.036A      19
+geometry_consistent_max_plane_dev_0.026A      17
+geometry_consistent_max_plane_dev_0.031A       9
+geometry_consistent_max_plane_dev_0.062A       8
+geometry_consistent_max_plane_dev_0.039A       8
+geometry_consistent_max_plane_dev_0.035A       6
+geometry_consistent_max_plane_dev_0.061A       1
+
+Centroid distance difference (recorded vs recomputed):
+count    1.125000e+04
+mean     1.135290e-06
+std      6.612470e-07
+min      2.859224e-11
+25%      6.578818e-07
+50%      1.009809e-06
+75%      1.732260e-06
+max      3.544001e-06
+
+Important: this is a geometric consistency audit, not a complete
+bond-order-aware aromaticity assignment or experimental validation.

@@ -1,0 +1,12 @@
+chemotype,dev_all,dev_pos,dev_rate_pct,locked_pos,chembl_rows
+"retigabine_carbamate (N-linker, any acyl)",1,1,100.0,1,73
+retigabine_carbamate with ortho-NH2,0,0,,0,27
+ICA benzamide (N-halo/alkyl-pyridinyl or pyrimidinyl),2,0,0.0,0,44
+"ML213-type, broad (N-aryl cycloalkyl carboxamide)",811,10,1.2330456226880395,11,14
+"ML213-type, strict (N-aryl norbornane carboxamide)",12,7,58.333333333333336,0,1
+acrylamide (N-(1-arylethyl) cinnamamide),2,2,100.0,0,0
+"cinnamamide, broad (N-alkyl)",75,3,4.0,0,0
+3-aryl-3-substituted oxindole (BMS-204352 type),15,0,0.0,0,1
+fenamate / diclofenac-type diarylamine acid,4,0,0.0,0,0
+"QO-58-type pyrazolo[1,5-a]pyrimidin-7(4H)-one",3,0,0.0,0,23
+2-sulfonylpyrimidine (screen series),31,18,58.064516129032256,0,0

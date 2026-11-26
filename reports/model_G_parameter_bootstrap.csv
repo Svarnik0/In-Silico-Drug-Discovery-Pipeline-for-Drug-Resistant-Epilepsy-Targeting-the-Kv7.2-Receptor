@@ -1,0 +1,9 @@
+comparison,delta_roc_auc,ci95_low_compound_bootstrap,ci95_high_compound_bootstrap,bootstrap_replicates,resampling_unit
+G_C0p01_l1 minus G_D_plus_VSD,-0.22316930598363283,-0.3060410245509618,-0.13633475927303643,2000,compound (label-stratified; not scaffold-clustered)
+G_C0p01_l2 minus G_D_plus_VSD,-0.005941120204060124,-0.02914257625677545,0.017306302476352363,2000,compound (label-stratified; not scaffold-clustered)
+G_C0p1_l1 minus G_D_plus_VSD,-0.042002338186842514,-0.07514640238069918,-0.010175364013178811,2000,compound (label-stratified; not scaffold-clustered)
+G_C0p1_l2 minus G_D_plus_VSD,-0.0019768306940165514,-0.013009618450419725,0.009364438303751717,2000,compound (label-stratified; not scaffold-clustered)
+G_C1p0_l1 minus G_D_plus_VSD,-0.0026038898926560305,-0.004527579976618015,-0.0009777872249971953,2000,compound (label-stratified; not scaffold-clustered)
+G_C1p0_l2 minus G_D_plus_VSD,0.0,0.0,0.0,2000,compound (label-stratified; not scaffold-clustered)
+G_C10p0_l1 minus G_D_plus_VSD,-0.00019130619619522893,-0.0027853650759910504,0.0024657243065150406,2000,compound (label-stratified; not scaffold-clustered)
+G_C10p0_l2 minus G_D_plus_VSD,2.1256244021605752e-05,-0.002540652566691534,0.0027526836008077175,2000,compound (label-stratified; not scaffold-clustered)

@@ -1,0 +1,41 @@
+STRUCTURAL FEATURE ABLATION
+===========================
+Compounds: 1059
+Actives: 97
+Decoys: 962
+Scaffold groups: 43
+Scaffold source: scaffold_group
+Bootstrap replicates requested: 2000
+
+POOLED METRICS (sorted by average precision)
+---------------------------------------------
+                        candidate  roc_auc  average_precision  ef1_percent  ef5_percent
+            G_COMPACT_minus_hbond 0.806974           0.503839    10.917526     6.385723
+               G_COMPACT_all_four 0.804199           0.502364    10.917526     6.385723
+        G_HYD_plus_aromatic_count 0.811829           0.493230    10.917526     5.973741
+G_COMPACT_minus_aromatic_fraction 0.807853           0.491850    10.917526     6.179732
+                  G_AROMATIC_only 0.767270           0.470238    10.917526     6.797705
+      G_COMPACT_minus_hydrophobic 0.765448           0.469664    10.917526     6.797705
+     G_HYD_plus_aromatic_fraction 0.838545           0.469374    10.917526     5.767749
+   G_COMPACT_minus_aromatic_count 0.833723           0.465889    10.917526     5.355767
+                       G_HYD_only 0.803588           0.417227    10.917526     5.355767
+                 Model_G_baseline 0.722014           0.400431    10.917526     6.179732
+                        G_HB_only 0.714330           0.392457     9.925023     6.179732
+
+PAIRED SCAFFOLD BOOTSTRAP VS MODEL G
+------------------------------------
+                        candidate  delta_auc  delta_auc_ci95_low  delta_auc_ci95_high  delta_ap  delta_ap_ci95_low  delta_ap_ci95_high  valid_replicates
+            G_COMPACT_minus_hbond   0.081915           -0.020166             0.170180  0.100873           0.007146            0.194088              2000
+               G_COMPACT_all_four   0.079306           -0.021560             0.166753  0.099094           0.001196            0.194404              2000
+        G_HYD_plus_aromatic_count   0.087083           -0.001235             0.165639  0.091300           0.007026            0.175376              2000
+G_COMPACT_minus_aromatic_fraction   0.083210           -0.004528             0.160275  0.089619           0.006817            0.170434              2000
+                  G_AROMATIC_only   0.042813           -0.056301             0.124507  0.067871           0.000894            0.129878              2000
+      G_COMPACT_minus_hydrophobic   0.040928           -0.057443             0.121353  0.067344           0.000797            0.130943              2000
+     G_HYD_plus_aromatic_fraction   0.112181            0.035857             0.179143  0.066880          -0.007755            0.140575              2000
+   G_COMPACT_minus_aromatic_count   0.107530            0.031468             0.175377  0.062799          -0.010726            0.138604              2000
+                       G_HYD_only   0.080200            0.021747             0.126187  0.017210          -0.027103            0.062848              2000
+                        G_HB_only  -0.008249           -0.018548             0.000750 -0.008422          -0.018358            0.001077              2000
+
+Model G source files were not modified.
+Only folds 3 and 4 were used.
+Folds 0, 1 and 2 were not used for fitting.

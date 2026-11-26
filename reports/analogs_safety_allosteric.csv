@@ -1,0 +1,2 @@
+cid,smiles,pgp_p,pgp_flag,far_PGP,herg_p,herg_flag,far_HERG,dili_p,dili_flag,far_DILI,abcb1_p,abcb1_flag,far_ABCB1,abcg2_p,abcg2_flag,far_ABCG2,efflux_votes
+Z9397494751,O=C(NCc1ccc(F)cc1Cl)Nc1cccc(NS(=O)(=O)C2CC2)c1,0.025,False,True,0.316,False,True,1.0,True,True,0.287,False,True,0.996,True,True,1/3

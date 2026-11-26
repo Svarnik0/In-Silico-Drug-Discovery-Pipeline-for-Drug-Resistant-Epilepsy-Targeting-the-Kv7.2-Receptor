@@ -1,0 +1,12 @@
+cid,group,smi,dev
+2406,H_art,Oc1c(Cl)cc(Cl)cc1Sc1cc(Cl)cc(Cl)c1O,False
+3598,H_art,Oc1c(Cl)cc(Cl)c(Cl)c1Cc1c(O)c(Cl)cc(Cl)c1Cl,True
+5265,H_art,O=C(CCCN1CCC2(CC1)C(=O)NCN2c1ccccc1)c1ccc(F)cc1,True
+5803,H_art,O=C(O)Cc1cc(I)c(Oc2ccc(O)c(I)c2)c(I)c1,True
+7594,H_art,NC(=Nc1ccccc1)Nc1ccccc1,True
+17520,H_art,O=c1[nH]sc2ccccc12,False
+19910,H_art,O=[N+]([O-])c1ccc(O)c2ncccc12,False
+84677,H_art,Oc1ccc(C(=C(Cl)Cl)c2ccc(O)cc2)cc1,False
+9552079,H_art,NC(=NCCCCCCN=C(N)N=C(N)Nc1ccc(Cl)cc1)N=C(N)Nc1ccc(Cl)cc1,True
+23724220,H_art,O=C(Nc1ncc([N+](=O)[O-])s1)c1cccs1,False
+2722,P,Oc1c(Cl)cc(Cl)c2cccnc12,True

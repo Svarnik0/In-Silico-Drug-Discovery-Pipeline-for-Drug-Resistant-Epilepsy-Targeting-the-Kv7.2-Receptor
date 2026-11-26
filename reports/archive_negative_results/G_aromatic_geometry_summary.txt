@@ -1,0 +1,36 @@
+MODEL G + AROMATIC GEOMETRY COMPARISON
+============================================================
+Complete-case compounds: 1007
+Active: 97
+Decoys: 910
+Bootstrap groups: 43
+Bootstrap replicates requested: 2000
+
+METRICS
+                   model               cohort    n  active   roc_auc  average_precision       ef1       ef5
+              G_baseline               pooled 1007      97  0.711975           0.394377  9.437676  5.903174
+              G_baseline               fold_3  490      49  0.702161           0.309646  8.000000  4.400000
+              G_baseline               fold_4  517      48  0.745736           0.516588 10.770833  7.870994
+   G_plus_lateral_offset               pooled 1007      97  0.816574           0.477669 10.381443  6.310289
+   G_plus_lateral_offset               fold_3  490      49  0.846962           0.349319  8.000000  4.000000
+   G_plus_lateral_offset               fold_4  517      48  0.785892           0.575548 10.770833  9.113782
+G_plus_centroid_distance               pooled 1007      97  0.779506           0.423764  9.437676  5.496058
+G_plus_centroid_distance               fold_3  490      49  0.795224           0.355936  8.000000  4.000000
+G_plus_centroid_distance               fold_4  517      48  0.766569           0.494807 10.770833  7.042468
+G_plus_ring_normal_angle               pooled 1007      97  0.622646           0.294381  7.550141  4.681827
+G_plus_ring_normal_angle               fold_3  490      49  0.616919           0.175330  2.000000  2.400000
+G_plus_ring_normal_angle               fold_4  517      48  0.671686           0.464222 10.770833  7.456731
+   G_plus_lateral_offset bootstrap_delta_vs_G 1007      97  0.101638           0.080106  0.699770  0.293783
+G_plus_centroid_distance bootstrap_delta_vs_G 1007      97  0.066620           0.029828  0.089019 -0.308914
+G_plus_ring_normal_angle bootstrap_delta_vs_G 1007      97 -0.092077          -0.099780 -1.788727 -1.126906
+
+PAIRED SCAFFOLD BOOTSTRAP DELTAS VS REBUILT BASELINE
+{'model': 'G_plus_lateral_offset', 'delta_auc_mean': np.float64(0.10163752654056614), 'delta_auc_ci_low': np.float64(0.019583809687508457), 'delta_auc_ci_high': np.float64(0.1855001589778839), 'delta_ap_mean': np.float64(0.0801057369143404), 'delta_ap_ci_low': np.float64(-0.008301353131221332), 'delta_ap_ci_high': np.float64(0.17241078781889704), 'delta_ef1_mean': np.float64(0.6997704456510292), 'delta_ef1_ci_low': np.float64(0.0), 'delta_ef1_ci_high': np.float64(3.397971703327068), 'delta_ef5_mean': np.float64(0.29378326178193404), 'delta_ef5_ci_low': np.float64(-1.278335378681627), 'delta_ef5_ci_high': np.float64(1.7021749925606304)}
+{'model': 'G_plus_centroid_distance', 'delta_auc_mean': np.float64(0.06661966530280818), 'delta_auc_ci_low': np.float64(0.011716254193226461), 'delta_auc_ci_high': np.float64(0.11742379798956308), 'delta_ap_mean': np.float64(0.02982809439955868), 'delta_ap_ci_low': np.float64(-0.018736861925106464), 'delta_ap_ci_high': np.float64(0.07281816433961223), 'delta_ef1_mean': np.float64(0.08901894449379856), 'delta_ef1_ci_low': np.float64(-2.3356508875739634), 'delta_ef1_ci_high': np.float64(2.6217758846657904), 'delta_ef5_mean': np.float64(-0.3089144457402876), 'delta_ef5_ci_low': np.float64(-1.3829758666081606), 'delta_ef5_ci_high': np.float64(0.6463651463332575)}
+{'model': 'G_plus_ring_normal_angle', 'delta_auc_mean': np.float64(-0.09207715006762572), 'delta_auc_ci_low': np.float64(-0.16293629020329226), 'delta_auc_ci_high': np.float64(-0.018004543828581857), 'delta_ap_mean': np.float64(-0.09977997117615987), 'delta_ap_ci_low': np.float64(-0.17095894234087056), 'delta_ap_ci_high': np.float64(-0.03812480850059288), 'delta_ef1_mean': np.float64(-1.788726626494897), 'delta_ef1_ci_low': np.float64(-5.603823317018374), 'delta_ef1_ci_high': np.float64(0.0), 'delta_ef5_mean': np.float64(-1.1269063055761808), 'delta_ef5_ci_low': np.float64(-2.295098900171089), 'delta_ef5_ci_high': np.float64(0.0038404133180042917)}
+
+All models use identical complete-case compounds.
+Folds 3 and 4 are reciprocal train/test folds.
+Folds 0-2 were not used.
+Matched scaffold_group labels used for paired bootstrap.
+These comparisons are exploratory, not independent validation.

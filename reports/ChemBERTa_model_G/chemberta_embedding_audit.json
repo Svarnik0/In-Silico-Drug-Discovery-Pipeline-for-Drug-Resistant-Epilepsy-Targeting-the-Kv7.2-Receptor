@@ -1,0 +1,19 @@
+{
+  "model_name": "DeepChem/ChemBERTa-77M-MTR",
+  "hidden_size": 384,
+  "pooling": "attention_mask_weighted_mean",
+  "max_length": 128,
+  "batch_size": 16,
+  "device": "cpu",
+  "encoder_frozen": true,
+  "n_compounds": 1059,
+  "n_active": 97,
+  "n_decoy": 962,
+  "embedding_shape": [
+    1059,
+    384
+  ],
+  "all_values_finite": true,
+  "embedding_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\ChemBERTa_model_G\\chemberta_embeddings.npy",
+  "metadata_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\ChemBERTa_model_G\\chemberta_embedding_metadata.csv"
+}

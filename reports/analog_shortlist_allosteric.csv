@@ -1,0 +1,2 @@
+cid,smiles,sim_ref,ref_cid,ref_chemotype,ref_tier,ref_pc_active,score_C2,n_flags,bbb_votes,dili_flag,ref_smiles
+Z9397494751,O=C(NCc1ccc(F)cc1Cl)Nc1cccc(NS(=O)(=O)C2CC2)c1,0.5,2164816,3,2,False,0.5504677618278827,0,2/2,True,O=C(NCc1ccc(F)cc1)Nc1cccc(Cl)c1

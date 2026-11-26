@@ -1,0 +1,31 @@
+aid,assay,group,tested,active,pct_active_of_tested,group_size
+493006,"parental CHO, potentiator counter screen",cross-active positives,160,145,90.6,187
+493006,"parental CHO, potentiator counter screen",other positives,13,5,38.5,289
+493006,"parental CHO, potentiator counter screen",thiocarbonyl positives,91,82,90.1,120
+493006,"parental CHO, potentiator counter screen",non-thiocarbonyl positives,82,68,82.9,356
+493006,"parental CHO, potentiator counter screen","cross-active, no thiocarbonyl",71,63,88.7,86
+493006,"parental CHO, potentiator counter screen",negatives,246,48,19.5,35950
+1839,hERG protect counter screen,cross-active positives,158,91,57.6,187
+1839,hERG protect counter screen,other positives,20,1,5.0,289
+1839,hERG protect counter screen,thiocarbonyl positives,94,53,56.4,120
+1839,hERG protect counter screen,non-thiocarbonyl positives,84,39,46.4,356
+1839,hERG protect counter screen,"cross-active, no thiocarbonyl",67,38,56.7,86
+1839,hERG protect counter screen,negatives,241,5,2.1,35950
+493007,KCNQ1 potentiator validation,cross-active positives,160,147,91.9,187
+493007,KCNQ1 potentiator validation,other positives,13,6,46.2,289
+493007,KCNQ1 potentiator validation,thiocarbonyl positives,91,85,93.4,120
+493007,KCNQ1 potentiator validation,non-thiocarbonyl positives,82,68,82.9,356
+493007,KCNQ1 potentiator validation,"cross-active, no thiocarbonyl",71,63,88.7,86
+493007,KCNQ1 potentiator validation,negatives,246,77,31.3,35950
+1835,hERG protect confirmation,cross-active positives,158,143,90.5,187
+1835,hERG protect confirmation,other positives,20,4,20.0,289
+1835,hERG protect confirmation,thiocarbonyl positives,94,82,87.2,120
+1835,hERG protect confirmation,non-thiocarbonyl positives,84,65,77.4,356
+1835,hERG protect confirmation,"cross-active, no thiocarbonyl",67,62,92.5,86
+1835,hERG protect confirmation,negatives,241,53,22.0,35950
+493009,KCNQ1 hits re-tested on KCNQ2,cross-active positives,160,145,90.6,187
+493009,KCNQ1 hits re-tested on KCNQ2,other positives,13,7,53.8,289
+493009,KCNQ1 hits re-tested on KCNQ2,thiocarbonyl positives,91,83,91.2,120
+493009,KCNQ1 hits re-tested on KCNQ2,non-thiocarbonyl positives,82,69,84.1,356
+493009,KCNQ1 hits re-tested on KCNQ2,"cross-active, no thiocarbonyl",71,62,87.3,86
+493009,KCNQ1 hits re-tested on KCNQ2,negatives,246,61,24.8,35950

@@ -1,0 +1,54 @@
+# ---------- Python / IDE ----------
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# ---------- PRIVATE / BLINDED: never commit ----------
+reports/*_PRIVATE.*
+reports/*_master.csv
+reports/*_master_*.csv
+reports/e229*_calls*
+reports/e229*_readout_*
+reports/e229*_hits_*
+reports/e229*_model_readout_*
+LAB*.csv
+lab*.csv
+*results_TEMPLATE*
+*_PRIVATE.*
+
+# ---------- Large caches (rebuild takes hours: back up separately) ----------
+*.pkl
+*.joblib
+models/*.joblib
+
+# ---------- Raw / downloaded data (large, or licensed) ----------
+data/raw/
+data/processed/
+data/**/*.sdf
+data/**/*.sdf.gz
+data/**/*.csv.gz
+*.sdf
+*.sdf.gz
+*.parquet
+*.db
+*.sqlite
+
+# ---------- Copyrighted or licensed source material ----------
+*.pdf
+*.zip
+*.7z
+*.rar
+vendor_catalogue*/
+catalogue*/
+
+# ---------- Temporary ----------
+*.tmp
+*.log
+*.bak
+~$*

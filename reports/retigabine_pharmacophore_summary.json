@@ -1,0 +1,52 @@
+{
+  "benchmark_compounds": 1067,
+  "successfully_processed": 1059,
+  "pose_detail_rows": 9531,
+  "expected_poses_per_compound": 9,
+  "missing_pose_count": 0,
+  "missing_pose_examples": [],
+  "invalid_pose_count": 8,
+  "invalid_pose_examples": [
+    {
+      "compound_id": "DECOY00101",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY01689",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY01472",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY00342",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY00308",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY02417",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY01630",
+      "reason": "Expected 9 poses; found 8"
+    },
+    {
+      "compound_id": "DECOY01521",
+      "reason": "Expected 9 poses; found 8"
+    }
+  ],
+  "criteria": {
+    "donor_acceptor_max_A": 3.5,
+    "hydrogen_acceptor_max_A": 2.6,
+    "minimum_DHA_angle_deg": 120.0
+  },
+  "receptor": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\docking\\receptors\\pore_7CR2_receptor.pdbqt",
+  "pose_directory": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\docking\\results\\pore_7CR2\\poses",
+  "features_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\retigabine_pharmacophore_features.csv",
+  "details_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\retigabine_pharmacophore_pose_details.csv"
+}

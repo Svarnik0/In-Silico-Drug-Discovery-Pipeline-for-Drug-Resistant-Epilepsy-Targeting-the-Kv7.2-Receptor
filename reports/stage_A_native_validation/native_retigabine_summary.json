@@ -1,0 +1,63 @@
+{
+  "stage": "A_native_crystal_pose_validation",
+  "native_ligand_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\data\\raw\\pdb\\7CR2.cif",
+  "native_ligand_chain": "A",
+  "native_ligand_resname": "FBX",
+  "native_ligand_resid": 801,
+  "receptor_file": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\docking\\receptors\\pore_7CR2_receptor.pdbqt",
+  "criteria": {
+    "maximum_donor_acceptor_A": 3.5,
+    "maximum_hydrogen_acceptor_A": 2.6,
+    "minimum_DHA_angle_degrees": 120.0
+  },
+  "ligand_donor_pairs": [
+    {
+      "donor": "N4",
+      "hydrogen": "H15"
+    },
+    {
+      "donor": "N5",
+      "hydrogen": "H16"
+    },
+    {
+      "donor": "N6",
+      "hydrogen": "H17"
+    },
+    {
+      "donor": "N6",
+      "hydrogen": "H18"
+    }
+  ],
+  "ligand_acceptors": [
+    "O2",
+    "O3"
+  ],
+  "w236_HE1_to_O3_A": 2.398282496164713,
+  "features": {
+    "w236_hb": 0,
+    "w236_passing_pairs": 0,
+    "w236_best_DA_A": null,
+    "w236_best_HA_A": null,
+    "w236_best_DHA_deg": null,
+    "s303_hb": 1,
+    "s303_passing_pairs": 1,
+    "s303_best_DA_A": 3.1808319180567644,
+    "s303_best_HA_A": 2.4783419418565256,
+    "s303_best_DHA_deg": 140.03926461438795,
+    "l299_hb": 1,
+    "l299_passing_pairs": 1,
+    "l299_best_DA_A": 3.0663207031561788,
+    "l299_best_HA_A": 2.4523729092443367,
+    "l299_best_DHA_deg": 130.21452080814862,
+    "f305_hb": 1,
+    "f305_passing_pairs": 1,
+    "f305_best_DA_A": 3.15705557241867,
+    "f305_best_HA_A": 2.3158252210330588,
+    "f305_best_DHA_deg": 169.43614635633304,
+    "pharmacophore_count": 3,
+    "total_tested_pairs": 16,
+    "total_passing_pairs": 3
+  },
+  "details_csv": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\stage_A_native_validation\\native_retigabine_interactions.csv",
+  "features_csv": "C:\\Users\\Nick\\PycharmProjects\\pythonProject5\\reports\\stage_A_native_validation\\native_retigabine_features.csv"
+}
