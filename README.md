@@ -79,7 +79,7 @@ Full order, inputs and outputs: **[docs/RUNNING.md](docs/RUNNING.md)**. In short
 | ALL (15 openers, 40 non-openers) | W | 0.988 | 0.87 | 0.00 |
 | | C | 0.973 | 0.80 | 0.05 |
 
-Reading: the NOT_TRAINED rows are the honest ones; ALL includes training compounds. With 7 openers, the W-C difference (0.03 AUC, about 9 of 280 pairs) is within noise. GF is the weakest and works only as an input to C. The panel is a recognition check, easier than ranking hits against decoys inside a library.
+Reading: the NOT_TRAINED rows are the honest ones; ALL includes training compounds. With 7 openers, the W-C difference (0.03 AUC, about 9 of 280 pairs) is within noise. The panel is a recognition check, easier than ranking hits against decoys inside a library.
 
 **Layer A (grouped 60/40 splits, E179 rule, 5 repeats) and Layer B (leave-one-family-out)**, recomputed on the current pool (1,414 positives, 27 families). Metric: cluster-weighted share of 50 property-matched MLSMR decoys that a compound outscores (0.5 = chance, 1.0 = perfect).
 
