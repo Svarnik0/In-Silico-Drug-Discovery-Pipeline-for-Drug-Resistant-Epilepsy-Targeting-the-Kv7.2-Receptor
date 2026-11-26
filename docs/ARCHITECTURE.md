@@ -34,9 +34,9 @@ Rank commercially available compounds (vendor catalogue) for the chance of openi
 
 **Plain model C2 (frozen).** Built on the PubChem HTS benchmark with a single frozen split; the locked test was run once (`locked_hts_test`). Applicability domain thresholds come from `applicability_domain` (IN / BORDER / OUT).
 
-**W (production).** An 8-member stratified-bootstrap bag of the within-pool model (`bagged_c2`, seeds `SEED+700+i`), trained on the medchem pool by `e212_retrain_pool`. Output: `models\w_production_v3.joblib`.
+**W (production).** Per `e212_production_info.json` (`w_ranking: bag8`, `w_for_C: single`, `u_bag: false`, feature variant `s`): the W used for ranking (`rank_W` in the vendor table) is an 8-member bagged model (`bagged_c2`, stratified bootstrap, seeds `SEED+700+i`), while the **single** (unbagged) W supplies the inputs to C, because E196 did not accept the bagged W under C. Trained on the pool by `e212_retrain_pool`; output `models\w_production_v3.joblib`.
 
-**C (production).** A logistic meta-model against 3,000 MLSMR decoys, trained on `[logit W, logit GF, maxsim_HTS, maxsim_lit, u, logit W x maxsim_lit, logit GF x (maxsim_HTS - maxsim_lit)]`. GF is a chemprop network initialised from CheMeleon (called as an external program; checkpoints in `reports\e69_work`). Feature set choice comes from `e196_result.json`. Output: `models\c_production_v2.joblib`.
+**C (production).** A logistic meta-model against 3,000 MLSMR decoys, trained on `[logit W, logit GF, maxsim_HTS, maxsim_lit, u, logit W x maxsim_lit, logit GF x (maxsim_HTS - maxsim_lit)]` (fitted coefficients 0.43, 0.75, -0.60, 0.92, -0.18, 0.65, 0.10), with W the single model and `u` not bagged. GF is a chemprop network initialised from CheMeleon (called as an external program; checkpoints in `reports\e69_work`). Feature set from `e196_result.json`. Output: `models\c_production_v2.joblib`.
 
 **Combination.** `phase3_table_newC2.csv` holds `rank_W`, `rank_C`, percentiles and `rank_best = min(rank_W, rank_C)`. CRO selection uses `rank_best`; `e229g_per_model_scores` adds the per-model view without changing the selection.
 
