@@ -2,7 +2,7 @@
 
 In silico ranking of vendor-catalogue compounds as potential **Kv7.2 (KCNQ2) openers** for drug-resistant focal epilepsy, plus a blinded, pre-registered experimental test of the ranking.
 
-> **Status (read first).** The models are frozen and the first CRO package is built but **not yet tested in the lab**. Nothing here is prospectively validated. Model **C** is **NOT CONFIRMED**; production ranking uses **W** and **C** through `rank_best`. A retrospective rediscovery run (E230) showed that the models recognise known chemical families but do not order compounds within a family. This repository documents a method and its test design, not a validated discovery platform.
+> **Status (read first).** The models are frozen and the first CRO package is built but **not yet tested in the lab**. Nothing here is prospectively validated. Model **C** is **NOT CONFIRMED**; production ranking uses **W** and **C** through `rank_best`. A retrospective rediscovery run (E230) showed that the models recognise known chemical families but do not order compounds within a family, for that reason logP predictions are implemented as mentioned in the results section. This repository documents a method and its test design, not a validated discovery platform.
 
 ## What it does
 1. Builds training pools from public HTS data (PubChem), ChEMBL, and hand-extracted patent and paper tables (Kv7 openers and inactives).
