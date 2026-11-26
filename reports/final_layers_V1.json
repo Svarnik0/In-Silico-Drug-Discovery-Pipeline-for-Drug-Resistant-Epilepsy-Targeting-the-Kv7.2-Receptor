@@ -1,0 +1,421 @@
+{
+ "tag": "V1",
+ "created": "2026-11-26T03:55:31",
+ "production_variant": "s",
+ "production_W": "W_single",
+ "e196_reading": "BAGGED W NOT ACCEPTED UNDER C: production C on single-W features; u from 5 subsample members; C supported at bag level (G4)",
+ "n_pool_positives": 1414,
+ "n_families": 27,
+ "layer_B": {
+  "headline": {
+   "n_families": 27,
+   "n_evaluable": 26,
+   "W": {
+    "median": 0.973452380952381,
+    "mean": 0.9279547296933759,
+    "min": 0.641875,
+    "share_ge_065": 0.9615384615384616,
+    "share_ge_070": 0.9615384615384616,
+    "n": 26
+   },
+   "C": {
+    "median": 0.9778741965105602,
+    "mean": 0.9502253358425989,
+    "min": 0.7993586622717058,
+    "share_ge_065": 1.0,
+    "share_ge_070": 1.0,
+    "n": 26
+   },
+   "C_minus_W": {
+    "median": 0.004260828541943151,
+    "mean": 0.02227060614922292,
+    "worst": -0.034285714285714475,
+    "n_better": 17,
+    "n": 26,
+    "mean_ci95": [
+     0.005678553462092243,
+     0.04171715106966335
+    ]
+   },
+   "informative_W_lt_090": {
+    "n": 9,
+    "families": [
+     "Biohaven2023c",
+     "Knopp",
+     "LOCKED_Biohaven2023b",
+     "LOCKED_Legacy",
+     "chembl_g0",
+     "chembl_g6",
+     "chembl_g7",
+     "chembl_small",
+     "paper_OSTACOLO2020_JMC63_163"
+    ],
+    "mean_C_minus_W": 0.048720817345384325
+   }
+  },
+  "per_family": [
+   {
+    "family": "Angelini",
+    "n": 200,
+    "matched": 200,
+    "B0_plain": 0.4985000000000001,
+    "evaluable": true,
+    "W": 0.9953594427244582,
+    "C": 0.9991191950464398,
+    "C_minus_W": 0.0037597523219815576
+   },
+   {
+    "family": "Biohaven2023c",
+    "n": 317,
+    "matched": 317,
+    "B0_plain": 0.5224605678233438,
+    "evaluable": true,
+    "W": 0.806099568386525,
+    "C": 0.7993586622717058,
+    "C_minus_W": -0.006740906114819145
+   },
+   {
+    "family": "E185_ALL",
+    "n": 66,
+    "matched": 65,
+    "B0_plain": 0.5303076923076923,
+    "evaluable": true,
+    "W": 0.9805316804407713,
+    "C": 0.9779706152433426,
+    "C_minus_W": -0.0025610651974287135
+   },
+   {
+    "family": "Icagen",
+    "n": 76,
+    "matched": 76,
+    "B0_plain": 0.5023684210526316,
+    "evaluable": true,
+    "W": 0.9295,
+    "C": 0.9860806451612902,
+    "C_minus_W": 0.056580645161290244
+   },
+   {
+    "family": "Knopp",
+    "n": 91,
+    "matched": 91,
+    "B0_plain": 0.5142857142857143,
+    "evaluable": true,
+    "W": 0.897146118721461,
+    "C": 0.9701484018264841,
+    "C_minus_W": 0.0730022831050231
+   },
+   {
+    "family": "LOCKED_Biohaven2023",
+    "n": 56,
+    "matched": 56,
+    "B0_plain": 0.5228571428571429,
+    "evaluable": true,
+    "W": 0.9966666666666666,
+    "C": 0.9984313725490197,
+    "C_minus_W": 0.0017647058823531125
+   },
+   {
+    "family": "LOCKED_Biohaven2023b",
+    "n": 154,
+    "matched": 154,
+    "B0_plain": 0.5080519480519481,
+    "evaluable": true,
+    "W": 0.855365296803653,
+    "C": 0.8418264840182648,
+    "C_minus_W": -0.013538812785388266
+   },
+   {
+    "family": "LOCKED_Hansoh2024",
+    "n": 17,
+    "matched": 17,
+    "B0_plain": 0.5411764705882354,
+    "evaluable": true,
+    "W": 0.98875,
+    "C": 0.999375,
+    "C_minus_W": 0.010624999999999996
+   },
+   {
+    "family": "LOCKED_Legacy",
+    "n": 9,
+    "matched": 9,
+    "B0_plain": 0.47111111111111115,
+    "evaluable": true,
+    "W": 0.8711111111111111,
+    "C": 0.9688888888888889,
+    "C_minus_W": 0.09777777777777785
+   },
+   {
+    "family": "LOCKED_Valeant2008",
+    "n": 30,
+    "matched": 22,
+    "B0_plain": 0.5345454545454547,
+    "evaluable": true,
+    "W": 0.9972727272727273,
+    "C": 1.0,
+    "C_minus_W": 0.0027272727272726893
+   },
+   {
+    "family": "Lundbeck",
+    "n": 21,
+    "matched": 21,
+    "B0_plain": 0.5200000000000001,
+    "evaluable": true,
+    "W": 0.9961904761904763,
+    "C": 0.9619047619047618,
+    "C_minus_W": -0.034285714285714475
+   },
+   {
+    "family": "Ono",
+    "n": 46,
+    "matched": 14,
+    "B0_plain": 0.5814285714285715,
+    "evaluable": false,
+    "W": 0.6461538461538462,
+    "C": 0.6992307692307693,
+    "C_minus_W": 0.05307692307692313
+   },
+   {
+    "family": "SMALL_POOLED",
+    "n": 14,
+    "matched": 14,
+    "B0_plain": 0.5657142857142857,
+    "evaluable": true,
+    "W": 0.9933333333333333,
+    "C": 0.998095238095238,
+    "C_minus_W": 0.004761904761904745
+   },
+   {
+    "family": "Simcere2014",
+    "n": 28,
+    "matched": 27,
+    "B0_plain": 0.5133333333333334,
+    "evaluable": true,
+    "W": 1.0,
+    "C": 0.9992000000000001,
+    "C_minus_W": -0.0007999999999999119
+   },
+   {
+    "family": "chembl_g0",
+    "n": 43,
+    "matched": 43,
+    "B0_plain": 0.5153488372093024,
+    "evaluable": true,
+    "W": 0.7865116279069767,
+    "C": 0.8297674418604651,
+    "C_minus_W": 0.04325581395348843
+   },
+   {
+    "family": "chembl_g1",
+    "n": 32,
+    "matched": 23,
+    "B0_plain": 0.5634782608695652,
+    "evaluable": true,
+    "W": 1.0,
+    "C": 1.0,
+    "C_minus_W": 0.0
+   },
+   {
+    "family": "chembl_g2",
+    "n": 29,
+    "matched": 29,
+    "B0_plain": 0.5151724137931035,
+    "evaluable": true,
+    "W": 0.9006896551724137,
+    "C": 0.9868965517241379,
+    "C_minus_W": 0.0862068965517242
+   },
+   {
+    "family": "chembl_g3",
+    "n": 28,
+    "matched": 28,
+    "B0_plain": 0.5328571428571428,
+    "evaluable": true,
+    "W": 0.977857142857143,
+    "C": 0.9564285714285715,
+    "C_minus_W": -0.021428571428571463
+   },
+   {
+    "family": "chembl_g4",
+    "n": 19,
+    "matched": 19,
+    "B0_plain": 0.49894736842105264,
+    "evaluable": true,
+    "W": 0.996842105263158,
+    "C": 1.0,
+    "C_minus_W": 0.0031578947368420263
+   },
+   {
+    "family": "chembl_g5",
+    "n": 16,
+    "matched": 16,
+    "B0_plain": 0.50875,
+    "evaluable": true,
+    "W": 0.9937499999999999,
+    "C": 0.96125,
+    "C_minus_W": -0.03249999999999986
+   },
+   {
+    "family": "chembl_g6",
+    "n": 17,
+    "matched": 17,
+    "B0_plain": 0.5247058823529411,
+    "evaluable": true,
+    "W": 0.8705882352941177,
+    "C": 0.8847058823529411,
+    "C_minus_W": 0.014117647058823457
+   },
+   {
+    "family": "chembl_g7",
+    "n": 16,
+    "matched": 16,
+    "B0_plain": 0.5075000000000001,
+    "evaluable": true,
+    "W": 0.8975,
+    "C": 0.895,
+    "C_minus_W": -0.0024999999999999467
+   },
+   {
+    "family": "chembl_g8",
+    "n": 9,
+    "matched": 9,
+    "B0_plain": 0.4955555555555555,
+    "evaluable": true,
+    "W": 0.991111111111111,
+    "C": 1.0,
+    "C_minus_W": 0.008888888888888946
+   },
+   {
+    "family": "chembl_small",
+    "n": 29,
+    "matched": 28,
+    "B0_plain": 0.5128571428571428,
+    "evaluable": true,
+    "W": 0.8448351648351647,
+    "C": 0.8779487179487181,
+    "C_minus_W": 0.03311355311355335
+   },
+   {
+    "family": "paper_BOCK2019_CMC14_952",
+    "n": 24,
+    "matched": 24,
+    "B0_plain": 0.5433333333333333,
+    "evaluable": true,
+    "W": 0.969047619047619,
+    "C": 0.9938095238095239,
+    "C_minus_W": 0.024761904761904874
+   },
+   {
+    "family": "paper_HN37_JMC64_5816",
+    "n": 9,
+    "matched": 9,
+    "B0_plain": 0.5222222222222223,
+    "evaluable": true,
+    "W": 0.9488888888888888,
+    "C": 0.9777777777777779,
+    "C_minus_W": 0.028888888888889075
+   },
+   {
+    "family": "paper_OSTACOLO2020_JMC63_163",
+    "n": 18,
+    "matched": 18,
+    "B0_plain": 0.5322222222222222,
+    "evaluable": true,
+    "W": 0.641875,
+    "C": 0.841875,
+    "C_minus_W": 0.20000000000000007
+   }
+  ]
+ },
+ "layer_A": {
+  "split": "60/40",
+  "repeats": 5,
+  "per_repeat": [
+   {
+    "repeat": 0,
+    "n_train": 815,
+    "n_test": 518,
+    "test_share": 0.36633663366336633,
+    "matched": 517,
+    "W": 0.9457819236971003,
+    "C": 0.9517801362042527,
+    "BASE": 0.606117794744342,
+    "C_minus_W": 0.005998212507152378
+   },
+   {
+    "repeat": 1,
+    "n_train": 761,
+    "n_test": 553,
+    "test_share": 0.3910891089108911,
+    "matched": 521,
+    "W": 0.9008206646299178,
+    "C": 0.9461984186967931,
+    "BASE": 0.637283471847825,
+    "C_minus_W": 0.045377754066875275
+   },
+   {
+    "repeat": 2,
+    "n_train": 1012,
+    "n_test": 331,
+    "test_share": 0.2340876944837341,
+    "matched": 280,
+    "W": 0.9660416156139874,
+    "C": 0.9823255230537963,
+    "BASE": 0.5824507973746683,
+    "C_minus_W": 0.016283907439808898
+   },
+   {
+    "repeat": 3,
+    "n_train": 792,
+    "n_test": 562,
+    "test_share": 0.39745403111739747,
+    "matched": 531,
+    "W": 0.94710292084305,
+    "C": 0.9739851963585404,
+    "BASE": 0.6353154662557703,
+    "C_minus_W": 0.026882275515490384
+   },
+   {
+    "repeat": 4,
+    "n_train": 823,
+    "n_test": 485,
+    "test_share": 0.342998585572843,
+    "matched": 482,
+    "W": 0.9451175415874228,
+    "C": 0.9547950898687266,
+    "BASE": 0.5935323066476823,
+    "C_minus_W": 0.00967754828130385
+   }
+  ],
+  "W": {
+   "mean": 0.9409729332742958,
+   "sd": 0.021533807959056434,
+   "min": 0.9008206646299178,
+   "max": 0.9660416156139874
+  },
+  "C": {
+   "mean": 0.9618168728364218,
+   "sd": 0.013875521316751906,
+   "min": 0.9461984186967931,
+   "max": 0.9823255230537963
+  },
+  "BASE": {
+   "mean": 0.6109399673740576,
+   "sd": 0.022027519069478738,
+   "min": 0.5824507973746683,
+   "max": 0.637283471847825
+  },
+  "C_minus_W": {
+   "mean": 0.020843939562126157,
+   "sd": 0.014172137130460595,
+   "min": 0.005998212507152378,
+   "max": 0.045377754066875275
+  }
+ },
+ "elapsed_hours": 6.668196371992429,
+ "caveats": [
+  "Recomputed on the CURRENT pool (E212): the numbers are not comparable one-to-one with E179 (single-W recipe, older pool) or E196 (pool of that date).",
+  "Layer A: C's meta-model is trained on inner grouped-fold out-of-fold signals of the training side only; the test side never enters W or C training. Splits follow the E179 rule (whole Butina 0.60 groups until the training share reaches 60 %); the actual test share is printed per repeat.",
+  "Layer B: nested leave-one-group-out meta-model as E196; the E208 trained inactives (E212 NEG_X) are part of every W fit, including folds for the Biohaven families (same recipe as E212; a possible small same-series negative leak for those families).",
+  "No gate is applied; no verdict is assigned; C remains NOT CONFIRMED."
+ ]
+}

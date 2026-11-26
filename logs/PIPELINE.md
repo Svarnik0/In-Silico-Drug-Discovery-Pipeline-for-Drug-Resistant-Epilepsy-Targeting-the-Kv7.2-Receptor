@@ -56,6 +56,7 @@ Pre-lab (all from `scripts\`, project root):
 | 26 | `python scripts\e231_logp_calibration.py retro` | `e231_logp_zones.json`, `e231_result.json` (retrospective) |
 | 27 | `python scripts\e229f_flag_report.py --package e229e` | `e229e_flags_PRIVATE.csv` (BBB, efflux, hERG, PAINS, SA, DILI, CYP, availability) |
 | 29 | `python scripts\e229g_per_model_scores.py scores --package e229e` | `e229e_model_scores_PRIVATE.csv` (rank_W, rank_C, pctW, pctC, source per compound; selection unchanged) |
+| 30 | `final_model_evaluation.py layers / panel / report --tag V1` (not an experiment; recomputes Layer A 60/40 and Layer B LOFO for bagged W and C on the current pool, re-scores the drug panel, stamps the files; layers takes hours and is resumable) | `final_evaluation_V1.json/.md` |
 | 28 | `python scripts\e230_rediscovery_dryrun.py template/build/score/readout [--variant binned]` | retrospective rediscovery dry run (not a power test) |
 
 After the lab: use the **`Post_CRO\`** folder; `Post_CRO\HOW_TO_RUN_POST_CRO.md` has the order (intake check `00_check_lab_file.py`, the three/four readouts, `e231 fit`, `hit_followup.py`, E228 per hit). Exclusively post-CRO: `00_check_lab_file.py`, `hit_followup.py`, `e228_make_analogue_file.py`, E228 `rank`/`evaluate`. `Post_CRO\` holds copies; recopy after editing `scripts\`.

@@ -52,3 +52,7 @@ catalogue*/
 *.log
 *.bak
 ~$*
+
+reports/e69_work/
+reports/*_cache.json
+*.ckpt
