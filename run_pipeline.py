@@ -4,15 +4,15 @@ run_pipeline.py: the whole Kv7.2 pipeline as one modular, skippable driver (data
 
 Run from the project root. Nothing runs unless it is selected AND not already done.
 
-  python scripts\\run_pipeline.py --status                 table of every step: DONE / TODO / BLOCKED / ONE-TIME and why (default if no other option)
-  python scripts\\run_pipeline.py --dry-run                print what a run would execute, run nothing
-  python scripts\\run_pipeline.py --run                    execute every TODO step in order (done steps are skipped)
-  python scripts\\run_pipeline.py --run --stages 4,5       only stages 4 and 5 (see STAGES below)
-  python scripts\\run_pipeline.py --run --only 5.1         exactly one step (skips the "already done" test only with --rerun)
-  python scripts\\run_pipeline.py --run --from 3.1 --to 5.1   a contiguous range
-  python scripts\\run_pipeline.py --run --skip 1.5,2.2     leave named steps out
-  python scripts\\run_pipeline.py --run --rerun 1.8 --reason "text"   rerun a step although its outputs exist (reason is written to the run log)
-  python scripts\\run_pipeline.py --list                   the steps, one line each
+  python run_pipeline.py --status                 table of every step: DONE / TODO / BLOCKED / ONE-TIME and why (default if no other option)
+  python run_pipeline.py --dry-run                print what a run would execute, run nothing
+  python run_pipeline.py --run                    execute every TODO step in order (done steps are skipped)
+  python run_pipeline.py --run --stages 4,5       only stages 4 and 5 (see STAGES below)
+  python run_pipeline.py --run --only 5.1         exactly one step (skips the "already done" test only with --rerun)
+  python run_pipeline.py --run --from 3.1 --to 5.1   a contiguous range
+  python run_pipeline.py --run --skip 1.5,2.2     leave named steps out
+  python run_pipeline.py --run --rerun 1.8 --reason "text"   rerun a step although its outputs exist (reason is written to the run log)
+  python run_pipeline.py --list                   the steps, one line each
 
 STAGES  0 setup | 1 benchmark + HTS data | 2 literature/patent pool | 3 pass-1 caches | 4 vendor library | 5 production fit | 6 CRO design + follow-up modules | 7 round 1 order sheet + lab readout
 
@@ -39,7 +39,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+if (HERE / "scripts" / "run.py").exists():   # driver kept in the project root
+    ROOT = HERE
+    HERE = HERE / "scripts"
+else:                                           # driver kept in scripts\
+    ROOT = HERE.parent
 
 
 @dataclass

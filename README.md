@@ -22,23 +22,23 @@ In silico ranking of vendor-catalogue compounds as potential **Kv7.2 (KCNQ2) ope
 | Path | Contents |
 |---|---|
 | `scripts/` | all pipeline and experiment scripts (`e<number>_*.py` = declared experiments) |
-| `run_pipeline.py` | step driver: `python run_pipeline.py --status` |
+| `run_pipeline.py` | step driver (project root): `python run_pipeline.py --status` |
 | `Post_CRO/` | everything to run after the lab results arrive, with `HOW_TO_RUN_POST_CRO.md` |
 | `reports/` | tables, results, hand-extracted source tables (**irreplaceable inputs**) |
 | `models/` | frozen production models (not in git; see below) |
-| `docs/` | `experiment_log.md`, `literature_registry.md/.csv`, `PIPELINE.md` |
+| `docs/` | `ARCHITECTURE.md`, `RUNNING.md`, `SCRIPTS.md`, `ARCHIVE.md`, `experiment_log.md`, `literature_registry.md/.csv` |
 
 ## Setup
 - Windows, Python via conda (env `kcnq2_project`). Main libraries: scikit-learn (logistic regression, ridge, histogram gradient boosting, grouped cross-validation), RDKit (fingerprints, Crippen logP, clustering), pandas, NumPy, SciPy (exact and rank tests), joblib, requests.
-- Optional: chemprop / PyTorch for the E69 and E103 graph-model experiments (called as a separate program; not used by the production models).
-- Run everything **from the project root**, e.g. `python scripts\run_pipeline.py --status`.
+- chemprop / PyTorch (CheMeleon initialisation), called as a separate program: needed for the graph-model input (GF) of the production model C and for the E69 / E103 experiments.
+- Run everything **from the project root**, e.g. `python run_pipeline.py --status`.
 - Export your environment with `conda env export --no-builds > environment.yml` and commit it.
 
 ## Not in the repository
 Large or restricted files are git-ignored: trained models (`*.joblib`), long caches (`*.pkl`, `reports/*_cache.json`, `reports/e69_work/`), raw and processed data, vendor catalogues, and copyrighted PDFs (patents, papers). The source tables extracted from them are kept in `reports/`. Blinded and private files (`*_PRIVATE.*`, `*_master.csv`, lab results) are never committed. See `.gitignore`.
 
 ## Pipeline overview
-Full order, inputs and outputs: **`docs/PIPELINE.md`**. In short:
+Full order, inputs and outputs: **[docs/RUNNING.md](docs/RUNNING.md)**. In short:
 - **Build** (steps 1-13): data download, benchmark, pools, model training, vendor scoring, production retrain (`e212_retrain_pool.py`). Largely one-time; on a finished project `run_pipeline.py --run` executes nothing.
 - **Design the CRO package** (steps 23-29): `e229e_top100_package.py build`, `e229c_precro_calls.py call --rank-col all`, `e229d_logp_predictions.py predict`, `e229g_per_model_scores.py scores`, `e229f_flag_report.py`.
 - **After the lab:** follow `Post_CRO/HOW_TO_RUN_POST_CRO.md`: intake check of the lab file, readouts, W vs C comparison, hit follow-up.
@@ -48,6 +48,13 @@ Full order, inputs and outputs: **`docs/PIPELINE.md`**. In short:
 - W and C rank compounds almost independently (Spearman 0.00 in the model arm), so `rank_best` is a union of two different shortlists.
 - The predicted-active sets under `rank_best`, `rank_W` and `rank_C` overlap strongly (Jaccard 0.87-0.93); the four-point call is driven by logP, AD and flags, not by the ranking.
 - Rediscovery dry run (E230): the family is recognised; there is no within-family ordering; it is not a test of discovery power.
+
+## Documentation
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): data flow, models W and C, filters, pre-CRO call, evaluation rules
+- [docs/RUNNING.md](docs/RUNNING.md): run order, one-time steps, post-lab workflow
+- [docs/SCRIPTS.md](docs/SCRIPTS.md): reference for every core script (options, inputs, outputs)
+- [docs/ARCHIVE.md](docs/ARCHIVE.md): index of the 196 archived experiments
+- [docs/experiment_log.md](docs/experiment_log.md), [docs/literature_registry.md](docs/literature_registry.md)
 
 ## Limitations
 - No prospective validation yet; small expected hit counts give wide intervals.
