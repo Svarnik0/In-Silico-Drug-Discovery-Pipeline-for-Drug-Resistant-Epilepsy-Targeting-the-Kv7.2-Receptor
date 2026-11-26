@@ -76,4 +76,4 @@ Do not rerun steps marked ONE-TIME (frozen splits, locked tests, declared experi
 
 **Experimental results.** CRO results and the blinding keys are confidential and are not committed.
 
-**Citation.** If you share this work, cite it as: <Svarnik0>, "In Silico Drug Discovery Pipeline for Drug Resistant Epilepsy Targeting the Kv7.2 Receptor", 2026, <https://github.com/Svarnik0/In-Silico-Drug-Discovery-Pipeline-for-Drug-Resistant-Epilepsy-Targeting-the-Kv7.2-Receptor/edit/main/README.md>.
+**Citation.** If you share this work, cite it as: <Svarnik0>, "In Silico Drug Discovery Pipeline for Drug Resistant Epilepsy Targeting the Kv7.2 Receptor", 2026, <https://github.com/Svarnik0/In-Silico-Drug-Discovery-Pipeline-for-Drug-Resistant-Epilepsy-Targeting-the-Kv7.2-Receptor>.
