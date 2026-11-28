@@ -126,7 +126,7 @@ Do not rerun steps marked ONE-TIME (frozen splits, locked tests, declared experi
 
 ## Licence and data
 
-**Code.** Copyright (c) 2026 <Your Name>. All rights reserved. This repository is private and shared only with the people you invite. No licence is granted to copy, modify or redistribute the code unless a separate agreement says so.
+**Code.** Copyright (c) 2026 Svarnik0. All rights reserved.
 
 **Third-party data and literature.** The following are not covered by any licence on this repository and are not redistributed here:
 - PubChem HTS data and ChEMBL records, which are public databases used under their own terms (ChEMBL is CC BY-SA 3.0; check the PubChem source's terms).
